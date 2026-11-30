@@ -2,11 +2,11 @@ date,location,completed
 2026-06-17,13th St,FALSE
 2026-06-17,Asheville,TRUE
 2026-06-17,Boston,TRUE
-2026-06-17,Boynton Beach (Churned),TRUE
 2026-06-17,CLEAR eye doctors,FALSE
 2026-06-17,Chilton Family Eye Care,TRUE
 2026-06-17,Citrus Heights,TRUE
 2026-06-17,Colchester,TRUE
+2026-06-17,Colchester (Package changed),TRUE
 2026-06-17,Dallas,TRUE
 2026-06-17,Downtown,TRUE
 2026-06-17,East Northport,TRUE
@@ -62,11 +62,11 @@ date,location,completed
 2026-06-18,13th St,FALSE
 2026-06-18,Asheville,TRUE
 2026-06-18,Boston,TRUE
-2026-06-18,Boynton Beach (Churned),TRUE
 2026-06-18,CLEAR eye doctors,TRUE
 2026-06-18,Chilton Family Eye Care,TRUE
 2026-06-18,Citrus Heights,TRUE
 2026-06-18,Colchester,TRUE
+2026-06-18,Colchester (Package changed),TRUE
 2026-06-18,Dallas,TRUE
 2026-06-18,Downtown,TRUE
 2026-06-18,East Northport,TRUE
@@ -122,11 +122,11 @@ date,location,completed
 2026-06-19,13th St,TRUE
 2026-06-19,Asheville,TRUE
 2026-06-19,Boston,TRUE
-2026-06-19,Boynton Beach (Churned),TRUE
 2026-06-19,CLEAR eye doctors,FALSE
 2026-06-19,Chilton Family Eye Care,TRUE
 2026-06-19,Citrus Heights,FALSE
 2026-06-19,Colchester,TRUE
+2026-06-19,Colchester (Package changed),TRUE
 2026-06-19,Dallas,TRUE
 2026-06-19,Downtown,TRUE
 2026-06-19,East Northport,TRUE
@@ -182,11 +182,11 @@ date,location,completed
 2026-06-20,13th St,TRUE
 2026-06-20,Asheville,TRUE
 2026-06-20,Boston,TRUE
-2026-06-20,Boynton Beach (Churned),TRUE
 2026-06-20,CLEAR eye doctors,TRUE
 2026-06-20,Chilton Family Eye Care,TRUE
 2026-06-20,Citrus Heights,TRUE
 2026-06-20,Colchester,TRUE
+2026-06-20,Colchester (Package changed),TRUE
 2026-06-20,Dallas,TRUE
 2026-06-20,Downtown,TRUE
 2026-06-20,East Northport,TRUE
@@ -242,11 +242,11 @@ date,location,completed
 2026-06-21,13th St,TRUE
 2026-06-21,Asheville,TRUE
 2026-06-21,Boston,TRUE
-2026-06-21,Boynton Beach (Churned),TRUE
 2026-06-21,CLEAR eye doctors,FALSE
 2026-06-21,Chilton Family Eye Care,TRUE
 2026-06-21,Citrus Heights,TRUE
 2026-06-21,Colchester,TRUE
+2026-06-21,Colchester (Package changed),TRUE
 2026-06-21,Dallas,TRUE
 2026-06-21,Downtown,TRUE
 2026-06-21,East Northport,TRUE
@@ -302,11 +302,11 @@ date,location,completed
 2026-06-22,13th St,TRUE
 2026-06-22,Asheville,TRUE
 2026-06-22,Boston,TRUE
-2026-06-22,Boynton Beach (Churned),TRUE
 2026-06-22,CLEAR eye doctors,TRUE
 2026-06-22,Chilton Family Eye Care,TRUE
 2026-06-22,Citrus Heights,TRUE
 2026-06-22,Colchester,TRUE
+2026-06-22,Colchester (Package changed),TRUE
 2026-06-22,Dallas,TRUE
 2026-06-22,Downtown,TRUE
 2026-06-22,East Northport,TRUE
@@ -362,11 +362,11 @@ date,location,completed
 2026-06-23,13th St,TRUE
 2026-06-23,Asheville,TRUE
 2026-06-23,Boston,TRUE
-2026-06-23,Boynton Beach (Churned),TRUE
 2026-06-23,CLEAR eye doctors,FALSE
 2026-06-23,Chilton Family Eye Care,TRUE
 2026-06-23,Citrus Heights,TRUE
 2026-06-23,Colchester,TRUE
+2026-06-23,Colchester (Package changed),TRUE
 2026-06-23,Dallas,TRUE
 2026-06-23,Downtown,TRUE
 2026-06-23,East Northport,TRUE
@@ -422,11 +422,11 @@ date,location,completed
 2026-06-24,13th St,TRUE
 2026-06-24,Asheville,TRUE
 2026-06-24,Boston,TRUE
-2026-06-24,Boynton Beach (Churned),TRUE
 2026-06-24,CLEAR eye doctors,FALSE
 2026-06-24,Chilton Family Eye Care,TRUE
 2026-06-24,Citrus Heights,TRUE
 2026-06-24,Colchester,TRUE
+2026-06-24,Colchester (Package changed),TRUE
 2026-06-24,Dallas,TRUE
 2026-06-24,Downtown,TRUE
 2026-06-24,East Northport,TRUE
@@ -482,11 +482,11 @@ date,location,completed
 2026-06-25,13th St,TRUE
 2026-06-25,Asheville,TRUE
 2026-06-25,Boston,TRUE
-2026-06-25,Boynton Beach (Churned),TRUE
 2026-06-25,CLEAR eye doctors,TRUE
 2026-06-25,Chilton Family Eye Care,TRUE
 2026-06-25,Citrus Heights,TRUE
 2026-06-25,Colchester,TRUE
+2026-06-25,Colchester (Package changed),TRUE
 2026-06-25,Dallas,TRUE
 2026-06-25,Downtown,TRUE
 2026-06-25,East Northport,TRUE
@@ -542,11 +542,11 @@ date,location,completed
 2026-06-26,13th St,TRUE
 2026-06-26,Asheville,TRUE
 2026-06-26,Boston,TRUE
-2026-06-26,Boynton Beach (Churned),TRUE
 2026-06-26,CLEAR eye doctors,TRUE
 2026-06-26,Chilton Family Eye Care,TRUE
 2026-06-26,Citrus Heights,TRUE
 2026-06-26,Colchester,TRUE
+2026-06-26,Colchester (Package changed),TRUE
 2026-06-26,Dallas,TRUE
 2026-06-26,Downtown,TRUE
 2026-06-26,East Northport,TRUE
@@ -602,11 +602,11 @@ date,location,completed
 2026-06-27,13th St,TRUE
 2026-06-27,Asheville,TRUE
 2026-06-27,Boston,TRUE
-2026-06-27,Boynton Beach (Churned),TRUE
 2026-06-27,CLEAR eye doctors,TRUE
 2026-06-27,Chilton Family Eye Care,TRUE
 2026-06-27,Citrus Heights,TRUE
 2026-06-27,Colchester,TRUE
+2026-06-27,Colchester (Package changed),TRUE
 2026-06-27,Dallas,TRUE
 2026-06-27,Downtown,TRUE
 2026-06-27,East Northport,TRUE
@@ -662,11 +662,11 @@ date,location,completed
 2026-06-28,13th St,TRUE
 2026-06-28,Asheville,TRUE
 2026-06-28,Boston,TRUE
-2026-06-28,Boynton Beach (Churned),TRUE
 2026-06-28,CLEAR eye doctors,FALSE
 2026-06-28,Chilton Family Eye Care,TRUE
 2026-06-28,Citrus Heights,TRUE
 2026-06-28,Colchester,TRUE
+2026-06-28,Colchester (Package changed),TRUE
 2026-06-28,Dallas,TRUE
 2026-06-28,Downtown,TRUE
 2026-06-28,East Northport,TRUE
@@ -722,11 +722,11 @@ date,location,completed
 2026-06-29,13th St,TRUE
 2026-06-29,Asheville,TRUE
 2026-06-29,Boston,TRUE
-2026-06-29,Boynton Beach (Churned),TRUE
 2026-06-29,CLEAR eye doctors,TRUE
 2026-06-29,Chilton Family Eye Care,TRUE
 2026-06-29,Citrus Heights,TRUE
 2026-06-29,Colchester,TRUE
+2026-06-29,Colchester (Package changed),TRUE
 2026-06-29,Dallas,TRUE
 2026-06-29,Downtown,TRUE
 2026-06-29,East Northport,TRUE
@@ -782,11 +782,11 @@ date,location,completed
 2026-06-30,13th St,FALSE
 2026-06-30,Asheville,TRUE
 2026-06-30,Boston,TRUE
-2026-06-30,Boynton Beach (Churned),TRUE
 2026-06-30,CLEAR eye doctors,TRUE
 2026-06-30,Chilton Family Eye Care,TRUE
 2026-06-30,Citrus Heights,TRUE
 2026-06-30,Colchester,TRUE
+2026-06-30,Colchester (Package changed),TRUE
 2026-06-30,Dallas,TRUE
 2026-06-30,Downtown,TRUE
 2026-06-30,East Northport,TRUE
@@ -842,11 +842,11 @@ date,location,completed
 2026-07-01,13th St,TRUE
 2026-07-01,Asheville,FALSE
 2026-07-01,Boston,TRUE
-2026-07-01,Boynton Beach (Churned),TRUE
 2026-07-01,CLEAR eye doctors,FALSE
 2026-07-01,Chilton Family Eye Care,FALSE
 2026-07-01,Citrus Heights,TRUE
 2026-07-01,Colchester,FALSE
+2026-07-01,Colchester (Package changed),FALSE
 2026-07-01,Dallas,FALSE
 2026-07-01,Downtown,FALSE
 2026-07-01,East Northport,FALSE
@@ -861,7 +861,7 @@ date,location,completed
 2026-07-01,Geneva,FALSE
 2026-07-01,Glen Mills,FALSE
 2026-07-01,Grafton Family Eye Care,FALSE
-2026-07-01,Hebron,FALSE
+2026-07-01,Hebron,TRUE
 2026-07-01,Irving,TRUE
 2026-07-01,Lake Mills,FALSE
 2026-07-01,Lancaster,FALSE
@@ -902,11 +902,11 @@ date,location,completed
 2026-07-02,13th St,TRUE
 2026-07-02,Asheville,TRUE
 2026-07-02,Boston,FALSE
-2026-07-02,Boynton Beach (Churned),FALSE
 2026-07-02,CLEAR eye doctors,TRUE
 2026-07-02,Chilton Family Eye Care,TRUE
 2026-07-02,Citrus Heights,TRUE
 2026-07-02,Colchester,TRUE
+2026-07-02,Colchester (Package changed),TRUE
 2026-07-02,Dallas,TRUE
 2026-07-02,Downtown,TRUE
 2026-07-02,East Northport,TRUE
@@ -921,7 +921,7 @@ date,location,completed
 2026-07-02,Geneva,FALSE
 2026-07-02,Glen Mills,TRUE
 2026-07-02,Grafton Family Eye Care,TRUE
-2026-07-02,Hebron,TRUE
+2026-07-02,Hebron,FALSE
 2026-07-02,Irving,TRUE
 2026-07-02,Lake Mills,TRUE
 2026-07-02,Lancaster,TRUE
@@ -962,11 +962,11 @@ date,location,completed
 2026-07-03,13th St,FALSE
 2026-07-03,Asheville,TRUE
 2026-07-03,Boston,TRUE
-2026-07-03,Boynton Beach (Churned),TRUE
 2026-07-03,CLEAR eye doctors,TRUE
 2026-07-03,Chilton Family Eye Care,TRUE
 2026-07-03,Citrus Heights,TRUE
 2026-07-03,Colchester,TRUE
+2026-07-03,Colchester (Package changed),TRUE
 2026-07-03,Dallas,TRUE
 2026-07-03,Downtown,TRUE
 2026-07-03,East Northport,TRUE
@@ -1022,11 +1022,11 @@ date,location,completed
 2026-07-04,13th St,FALSE
 2026-07-04,Asheville,TRUE
 2026-07-04,Boston,TRUE
-2026-07-04,Boynton Beach (Churned),TRUE
 2026-07-04,CLEAR eye doctors,FALSE
 2026-07-04,Chilton Family Eye Care,TRUE
 2026-07-04,Citrus Heights,TRUE
 2026-07-04,Colchester,TRUE
+2026-07-04,Colchester (Package changed),TRUE
 2026-07-04,Dallas,TRUE
 2026-07-04,Downtown,TRUE
 2026-07-04,East Northport,TRUE
@@ -1082,11 +1082,11 @@ date,location,completed
 2026-07-05,13th St,FALSE
 2026-07-05,Asheville,TRUE
 2026-07-05,Boston,TRUE
-2026-07-05,Boynton Beach (Churned),TRUE
 2026-07-05,CLEAR eye doctors,TRUE
 2026-07-05,Chilton Family Eye Care,TRUE
 2026-07-05,Citrus Heights,TRUE
 2026-07-05,Colchester,TRUE
+2026-07-05,Colchester (Package changed),TRUE
 2026-07-05,Dallas,TRUE
 2026-07-05,Downtown,TRUE
 2026-07-05,East Northport,TRUE
@@ -1142,11 +1142,11 @@ date,location,completed
 2026-07-06,13th St,TRUE
 2026-07-06,Asheville,TRUE
 2026-07-06,Boston,TRUE
-2026-07-06,Boynton Beach (Churned),TRUE
 2026-07-06,CLEAR eye doctors,FALSE
 2026-07-06,Chilton Family Eye Care,TRUE
 2026-07-06,Citrus Heights,TRUE
 2026-07-06,Colchester,TRUE
+2026-07-06,Colchester (Package changed),TRUE
 2026-07-06,Dallas,TRUE
 2026-07-06,Downtown,TRUE
 2026-07-06,East Northport,TRUE
@@ -1202,11 +1202,11 @@ date,location,completed
 2026-07-07,13th St,TRUE
 2026-07-07,Asheville,TRUE
 2026-07-07,Boston,TRUE
-2026-07-07,Boynton Beach (Churned),TRUE
 2026-07-07,CLEAR eye doctors,TRUE
 2026-07-07,Chilton Family Eye Care,TRUE
 2026-07-07,Citrus Heights,TRUE
 2026-07-07,Colchester,TRUE
+2026-07-07,Colchester (Package changed),TRUE
 2026-07-07,Dallas,TRUE
 2026-07-07,Downtown,TRUE
 2026-07-07,East Northport,TRUE
@@ -1262,11 +1262,11 @@ date,location,completed
 2026-07-08,13th St,FALSE
 2026-07-08,Asheville,TRUE
 2026-07-08,Boston,TRUE
-2026-07-08,Boynton Beach (Churned),TRUE
 2026-07-08,CLEAR eye doctors,FALSE
 2026-07-08,Chilton Family Eye Care,TRUE
 2026-07-08,Citrus Heights,TRUE
 2026-07-08,Colchester,TRUE
+2026-07-08,Colchester (Package changed),TRUE
 2026-07-08,Dallas,TRUE
 2026-07-08,Downtown,TRUE
 2026-07-08,East Northport,TRUE
@@ -1322,11 +1322,11 @@ date,location,completed
 2026-07-09,13th St,TRUE
 2026-07-09,Asheville,TRUE
 2026-07-09,Boston,TRUE
-2026-07-09,Boynton Beach (Churned),TRUE
 2026-07-09,CLEAR eye doctors,FALSE
 2026-07-09,Chilton Family Eye Care,TRUE
 2026-07-09,Citrus Heights,FALSE
 2026-07-09,Colchester,TRUE
+2026-07-09,Colchester (Package changed),TRUE
 2026-07-09,Dallas,TRUE
 2026-07-09,Downtown,TRUE
 2026-07-09,East Northport,TRUE
@@ -1382,11 +1382,11 @@ date,location,completed
 2026-07-10,13th St,FALSE
 2026-07-10,Asheville,TRUE
 2026-07-10,Boston,TRUE
-2026-07-10,Boynton Beach (Churned),TRUE
 2026-07-10,CLEAR eye doctors,TRUE
 2026-07-10,Chilton Family Eye Care,TRUE
 2026-07-10,Citrus Heights,TRUE
 2026-07-10,Colchester,TRUE
+2026-07-10,Colchester (Package changed),TRUE
 2026-07-10,Dallas,TRUE
 2026-07-10,Downtown,TRUE
 2026-07-10,East Northport,TRUE
@@ -1442,11 +1442,11 @@ date,location,completed
 2026-07-11,13th St,TRUE
 2026-07-11,Asheville,TRUE
 2026-07-11,Boston,TRUE
-2026-07-11,Boynton Beach (Churned),TRUE
 2026-07-11,CLEAR eye doctors,FALSE
 2026-07-11,Chilton Family Eye Care,TRUE
 2026-07-11,Citrus Heights,TRUE
 2026-07-11,Colchester,TRUE
+2026-07-11,Colchester (Package changed),TRUE
 2026-07-11,Dallas,TRUE
 2026-07-11,Downtown,TRUE
 2026-07-11,East Northport,TRUE
@@ -1502,11 +1502,11 @@ date,location,completed
 2026-07-12,13th St,TRUE
 2026-07-12,Asheville,TRUE
 2026-07-12,Boston,TRUE
-2026-07-12,Boynton Beach (Churned),TRUE
 2026-07-12,CLEAR eye doctors,TRUE
 2026-07-12,Chilton Family Eye Care,TRUE
 2026-07-12,Citrus Heights,TRUE
 2026-07-12,Colchester,TRUE
+2026-07-12,Colchester (Package changed),TRUE
 2026-07-12,Dallas,TRUE
 2026-07-12,Downtown,TRUE
 2026-07-12,East Northport,TRUE
@@ -1562,11 +1562,11 @@ date,location,completed
 2026-07-13,13th St,TRUE
 2026-07-13,Asheville,TRUE
 2026-07-13,Boston,TRUE
-2026-07-13,Boynton Beach (Churned),TRUE
 2026-07-13,CLEAR eye doctors,TRUE
 2026-07-13,Chilton Family Eye Care,TRUE
 2026-07-13,Citrus Heights,TRUE
 2026-07-13,Colchester,TRUE
+2026-07-13,Colchester (Package changed),TRUE
 2026-07-13,Dallas,TRUE
 2026-07-13,Downtown,TRUE
 2026-07-13,East Northport,TRUE
@@ -1622,11 +1622,11 @@ date,location,completed
 2026-07-14,13th St,TRUE
 2026-07-14,Asheville,TRUE
 2026-07-14,Boston,TRUE
-2026-07-14,Boynton Beach (Churned),TRUE
 2026-07-14,CLEAR eye doctors,TRUE
 2026-07-14,Chilton Family Eye Care,TRUE
 2026-07-14,Citrus Heights,TRUE
 2026-07-14,Colchester,TRUE
+2026-07-14,Colchester (Package changed),TRUE
 2026-07-14,Dallas,TRUE
 2026-07-14,Downtown,TRUE
 2026-07-14,East Northport,TRUE
@@ -1682,11 +1682,11 @@ date,location,completed
 2026-07-15,13th St,TRUE
 2026-07-15,Asheville,TRUE
 2026-07-15,Boston,TRUE
-2026-07-15,Boynton Beach (Churned),TRUE
 2026-07-15,CLEAR eye doctors,FALSE
 2026-07-15,Chilton Family Eye Care,TRUE
 2026-07-15,Citrus Heights,TRUE
 2026-07-15,Colchester,TRUE
+2026-07-15,Colchester (Package changed),TRUE
 2026-07-15,Dallas,TRUE
 2026-07-15,Downtown,TRUE
 2026-07-15,East Northport,TRUE
@@ -1742,11 +1742,11 @@ date,location,completed
 2026-07-16,13th St,TRUE
 2026-07-16,Asheville,TRUE
 2026-07-16,Boston,TRUE
-2026-07-16,Boynton Beach (Churned),TRUE
 2026-07-16,CLEAR eye doctors,TRUE
 2026-07-16,Chilton Family Eye Care,TRUE
 2026-07-16,Citrus Heights,TRUE
 2026-07-16,Colchester,TRUE
+2026-07-16,Colchester (Package changed),TRUE
 2026-07-16,Dallas,TRUE
 2026-07-16,Downtown,TRUE
 2026-07-16,East Northport,TRUE
@@ -1802,11 +1802,11 @@ date,location,completed
 2026-07-17,13th St,TRUE
 2026-07-17,Asheville,TRUE
 2026-07-17,Boston,TRUE
-2026-07-17,Boynton Beach (Churned),TRUE
 2026-07-17,CLEAR eye doctors,TRUE
 2026-07-17,Chilton Family Eye Care,TRUE
 2026-07-17,Citrus Heights,TRUE
-2026-07-17,Colchester,FALSE
+2026-07-17,Colchester,TRUE
+2026-07-17,Colchester (Package changed),FALSE
 2026-07-17,Dallas,TRUE
 2026-07-17,Downtown,TRUE
 2026-07-17,East Northport,TRUE
@@ -1862,11 +1862,11 @@ date,location,completed
 2026-07-18,13th St,TRUE
 2026-07-18,Asheville,TRUE
 2026-07-18,Boston,TRUE
-2026-07-18,Boynton Beach (Churned),TRUE
 2026-07-18,CLEAR eye doctors,TRUE
 2026-07-18,Chilton Family Eye Care,TRUE
 2026-07-18,Citrus Heights,TRUE
 2026-07-18,Colchester,TRUE
+2026-07-18,Colchester (Package changed),TRUE
 2026-07-18,Dallas,TRUE
 2026-07-18,Downtown,TRUE
 2026-07-18,East Northport,TRUE
@@ -1922,11 +1922,11 @@ date,location,completed
 2026-07-19,13th St,TRUE
 2026-07-19,Asheville,TRUE
 2026-07-19,Boston,TRUE
-2026-07-19,Boynton Beach (Churned),TRUE
 2026-07-19,CLEAR eye doctors,TRUE
 2026-07-19,Chilton Family Eye Care,TRUE
 2026-07-19,Citrus Heights,TRUE
 2026-07-19,Colchester,FALSE
+2026-07-19,Colchester (Package changed),FALSE
 2026-07-19,Dallas,TRUE
 2026-07-19,Downtown,TRUE
 2026-07-19,East Northport,TRUE
@@ -1941,7 +1941,7 @@ date,location,completed
 2026-07-19,Geneva,FALSE
 2026-07-19,Glen Mills,TRUE
 2026-07-19,Grafton Family Eye Care,TRUE
-2026-07-19,Hebron,FALSE
+2026-07-19,Hebron,TRUE
 2026-07-19,Irving,TRUE
 2026-07-19,Lake Mills,TRUE
 2026-07-19,Lancaster,TRUE
@@ -1982,11 +1982,11 @@ date,location,completed
 2026-07-20,13th St,TRUE
 2026-07-20,Asheville,TRUE
 2026-07-20,Boston,TRUE
-2026-07-20,Boynton Beach (Churned),TRUE
 2026-07-20,CLEAR eye doctors,TRUE
 2026-07-20,Chilton Family Eye Care,TRUE
 2026-07-20,Citrus Heights,TRUE
 2026-07-20,Colchester,TRUE
+2026-07-20,Colchester (Package changed),TRUE
 2026-07-20,Dallas,TRUE
 2026-07-20,Downtown,TRUE
 2026-07-20,East Northport,TRUE
@@ -2042,11 +2042,11 @@ date,location,completed
 2026-07-21,13th St,TRUE
 2026-07-21,Asheville,TRUE
 2026-07-21,Boston,TRUE
-2026-07-21,Boynton Beach (Churned),TRUE
 2026-07-21,CLEAR eye doctors,TRUE
 2026-07-21,Chilton Family Eye Care,TRUE
 2026-07-21,Citrus Heights,TRUE
 2026-07-21,Colchester,TRUE
+2026-07-21,Colchester (Package changed),TRUE
 2026-07-21,Dallas,TRUE
 2026-07-21,Downtown,TRUE
 2026-07-21,East Northport,TRUE
@@ -2102,11 +2102,11 @@ date,location,completed
 2026-07-22,13th St,FALSE
 2026-07-22,Asheville,TRUE
 2026-07-22,Boston,TRUE
-2026-07-22,Boynton Beach (Churned),TRUE
 2026-07-22,CLEAR eye doctors,FALSE
 2026-07-22,Chilton Family Eye Care,TRUE
 2026-07-22,Citrus Heights,TRUE
 2026-07-22,Colchester,TRUE
+2026-07-22,Colchester (Package changed),TRUE
 2026-07-22,Dallas,TRUE
 2026-07-22,Downtown,TRUE
 2026-07-22,East Northport,TRUE
@@ -2162,11 +2162,11 @@ date,location,completed
 2026-07-23,13th St,TRUE
 2026-07-23,Asheville,TRUE
 2026-07-23,Boston,FALSE
-2026-07-23,Boynton Beach (Churned),TRUE
 2026-07-23,CLEAR eye doctors,FALSE
 2026-07-23,Chilton Family Eye Care,TRUE
 2026-07-23,Citrus Heights,TRUE
 2026-07-23,Colchester,TRUE
+2026-07-23,Colchester (Package changed),TRUE
 2026-07-23,Dallas,TRUE
 2026-07-23,Downtown,TRUE
 2026-07-23,East Northport,TRUE
@@ -2222,11 +2222,11 @@ date,location,completed
 2026-07-24,13th St,TRUE
 2026-07-24,Asheville,TRUE
 2026-07-24,Boston,FALSE
-2026-07-24,Boynton Beach (Churned),TRUE
 2026-07-24,CLEAR eye doctors,FALSE
 2026-07-24,Chilton Family Eye Care,TRUE
 2026-07-24,Citrus Heights,TRUE
 2026-07-24,Colchester,TRUE
+2026-07-24,Colchester (Package changed),TRUE
 2026-07-24,Dallas,TRUE
 2026-07-24,Downtown,TRUE
 2026-07-24,East Northport,TRUE
@@ -2282,11 +2282,11 @@ date,location,completed
 2026-07-25,13th St,TRUE
 2026-07-25,Asheville,TRUE
 2026-07-25,Boston,FALSE
-2026-07-25,Boynton Beach (Churned),TRUE
 2026-07-25,CLEAR eye doctors,TRUE
 2026-07-25,Chilton Family Eye Care,TRUE
 2026-07-25,Citrus Heights,TRUE
 2026-07-25,Colchester,TRUE
+2026-07-25,Colchester (Package changed),TRUE
 2026-07-25,Dallas,TRUE
 2026-07-25,Downtown,TRUE
 2026-07-25,East Northport,TRUE
@@ -2342,11 +2342,11 @@ date,location,completed
 2026-07-26,13th St,TRUE
 2026-07-26,Asheville,TRUE
 2026-07-26,Boston,FALSE
-2026-07-26,Boynton Beach (Churned),TRUE
 2026-07-26,CLEAR eye doctors,FALSE
 2026-07-26,Chilton Family Eye Care,TRUE
 2026-07-26,Citrus Heights,TRUE
 2026-07-26,Colchester,TRUE
+2026-07-26,Colchester (Package changed),TRUE
 2026-07-26,Dallas,TRUE
 2026-07-26,Downtown,TRUE
 2026-07-26,East Northport,TRUE
@@ -2402,11 +2402,11 @@ date,location,completed
 2026-07-27,13th St,TRUE
 2026-07-27,Asheville,TRUE
 2026-07-27,Boston,FALSE
-2026-07-27,Boynton Beach (Churned),TRUE
 2026-07-27,CLEAR eye doctors,TRUE
 2026-07-27,Chilton Family Eye Care,TRUE
 2026-07-27,Citrus Heights,TRUE
 2026-07-27,Colchester,TRUE
+2026-07-27,Colchester (Package changed),TRUE
 2026-07-27,Dallas,TRUE
 2026-07-27,Downtown,TRUE
 2026-07-27,East Northport,TRUE
@@ -2462,11 +2462,11 @@ date,location,completed
 2026-07-28,13th St,FALSE
 2026-07-28,Asheville,TRUE
 2026-07-28,Boston,FALSE
-2026-07-28,Boynton Beach (Churned),TRUE
 2026-07-28,CLEAR eye doctors,TRUE
 2026-07-28,Chilton Family Eye Care,TRUE
 2026-07-28,Citrus Heights,TRUE
 2026-07-28,Colchester,TRUE
+2026-07-28,Colchester (Package changed),TRUE
 2026-07-28,Dallas,TRUE
 2026-07-28,Downtown,TRUE
 2026-07-28,East Northport,TRUE
@@ -2522,11 +2522,11 @@ date,location,completed
 2026-07-29,13th St,TRUE
 2026-07-29,Asheville,TRUE
 2026-07-29,Boston,FALSE
-2026-07-29,Boynton Beach (Churned),TRUE
 2026-07-29,CLEAR eye doctors,TRUE
 2026-07-29,Chilton Family Eye Care,TRUE
 2026-07-29,Citrus Heights,TRUE
 2026-07-29,Colchester,TRUE
+2026-07-29,Colchester (Package changed),TRUE
 2026-07-29,Dallas,TRUE
 2026-07-29,Downtown,TRUE
 2026-07-29,East Northport,TRUE
@@ -2582,11 +2582,11 @@ date,location,completed
 2026-07-30,13th St,TRUE
 2026-07-30,Asheville,TRUE
 2026-07-30,Boston,TRUE
-2026-07-30,Boynton Beach (Churned),TRUE
 2026-07-30,CLEAR eye doctors,TRUE
 2026-07-30,Chilton Family Eye Care,TRUE
 2026-07-30,Citrus Heights,TRUE
 2026-07-30,Colchester,TRUE
+2026-07-30,Colchester (Package changed),TRUE
 2026-07-30,Dallas,TRUE
 2026-07-30,Downtown,TRUE
 2026-07-30,East Northport,TRUE
@@ -2642,11 +2642,11 @@ date,location,completed
 2026-07-31,13th St,TRUE
 2026-07-31,Asheville,TRUE
 2026-07-31,Boston,FALSE
-2026-07-31,Boynton Beach (Churned),TRUE
 2026-07-31,CLEAR eye doctors,TRUE
 2026-07-31,Chilton Family Eye Care,TRUE
 2026-07-31,Citrus Heights,TRUE
 2026-07-31,Colchester,TRUE
+2026-07-31,Colchester (Package changed),TRUE
 2026-07-31,Dallas,TRUE
 2026-07-31,Downtown,TRUE
 2026-07-31,East Northport,TRUE
@@ -2702,11 +2702,11 @@ date,location,completed
 2026-08-01,13th St,TRUE
 2026-08-01,Asheville,TRUE
 2026-08-01,Boston,TRUE
-2026-08-01,Boynton Beach (Churned),TRUE
 2026-08-01,CLEAR eye doctors,TRUE
 2026-08-01,Chilton Family Eye Care,TRUE
 2026-08-01,Citrus Heights,TRUE
 2026-08-01,Colchester,TRUE
+2026-08-01,Colchester (Package changed),TRUE
 2026-08-01,Dallas,TRUE
 2026-08-01,Downtown,TRUE
 2026-08-01,East Northport,TRUE
@@ -2762,11 +2762,11 @@ date,location,completed
 2026-08-02,13th St,TRUE
 2026-08-02,Asheville,TRUE
 2026-08-02,Boston,TRUE
-2026-08-02,Boynton Beach (Churned),TRUE
 2026-08-02,CLEAR eye doctors,TRUE
 2026-08-02,Chilton Family Eye Care,TRUE
 2026-08-02,Citrus Heights,TRUE
 2026-08-02,Colchester,TRUE
+2026-08-02,Colchester (Package changed),TRUE
 2026-08-02,Dallas,TRUE
 2026-08-02,Downtown,TRUE
 2026-08-02,East Northport,TRUE
@@ -2822,11 +2822,11 @@ date,location,completed
 2026-08-03,13th St,TRUE
 2026-08-03,Asheville,FALSE
 2026-08-03,Boston,TRUE
-2026-08-03,Boynton Beach (Churned),TRUE
 2026-08-03,CLEAR eye doctors,TRUE
 2026-08-03,Chilton Family Eye Care,TRUE
 2026-08-03,Citrus Heights,TRUE
 2026-08-03,Colchester,TRUE
+2026-08-03,Colchester (Package changed),TRUE
 2026-08-03,Dallas,TRUE
 2026-08-03,Downtown,TRUE
 2026-08-03,East Northport,TRUE
@@ -2882,11 +2882,11 @@ date,location,completed
 2026-08-04,13th St,FALSE
 2026-08-04,Asheville,TRUE
 2026-08-04,Boston,TRUE
-2026-08-04,Boynton Beach (Churned),TRUE
 2026-08-04,CLEAR eye doctors,FALSE
 2026-08-04,Chilton Family Eye Care,FALSE
 2026-08-04,Citrus Heights,TRUE
 2026-08-04,Colchester,TRUE
+2026-08-04,Colchester (Package changed),TRUE
 2026-08-04,Dallas,TRUE
 2026-08-04,Downtown,TRUE
 2026-08-04,East Northport,TRUE
@@ -2942,11 +2942,11 @@ date,location,completed
 2026-08-05,13th St,TRUE
 2026-08-05,Asheville,TRUE
 2026-08-05,Boston,TRUE
-2026-08-05,Boynton Beach (Churned),TRUE
 2026-08-05,CLEAR eye doctors,TRUE
 2026-08-05,Chilton Family Eye Care,TRUE
 2026-08-05,Citrus Heights,TRUE
 2026-08-05,Colchester,TRUE
+2026-08-05,Colchester (Package changed),TRUE
 2026-08-05,Dallas,TRUE
 2026-08-05,Downtown,TRUE
 2026-08-05,East Northport,TRUE
@@ -3002,11 +3002,11 @@ date,location,completed
 2026-08-06,13th St,FALSE
 2026-08-06,Asheville,TRUE
 2026-08-06,Boston,TRUE
-2026-08-06,Boynton Beach (Churned),TRUE
 2026-08-06,CLEAR eye doctors,FALSE
 2026-08-06,Chilton Family Eye Care,TRUE
 2026-08-06,Citrus Heights,TRUE
 2026-08-06,Colchester,TRUE
+2026-08-06,Colchester (Package changed),TRUE
 2026-08-06,Dallas,TRUE
 2026-08-06,Downtown,TRUE
 2026-08-06,East Northport,TRUE
@@ -3062,11 +3062,11 @@ date,location,completed
 2026-08-07,13th St,FALSE
 2026-08-07,Asheville,FALSE
 2026-08-07,Boston,FALSE
-2026-08-07,Boynton Beach (Churned),FALSE
 2026-08-07,CLEAR eye doctors,TRUE
 2026-08-07,Chilton Family Eye Care,FALSE
 2026-08-07,Citrus Heights,FALSE
 2026-08-07,Colchester,FALSE
+2026-08-07,Colchester (Package changed),FALSE
 2026-08-07,Dallas,FALSE
 2026-08-07,Downtown,FALSE
 2026-08-07,East Northport,FALSE
@@ -3122,11 +3122,11 @@ date,location,completed
 2026-08-08,13th St,FALSE
 2026-08-08,Asheville,FALSE
 2026-08-08,Boston,FALSE
-2026-08-08,Boynton Beach (Churned),FALSE
 2026-08-08,CLEAR eye doctors,FALSE
 2026-08-08,Chilton Family Eye Care,FALSE
 2026-08-08,Citrus Heights,FALSE
 2026-08-08,Colchester,FALSE
+2026-08-08,Colchester (Package changed),FALSE
 2026-08-08,Dallas,FALSE
 2026-08-08,Downtown,FALSE
 2026-08-08,East Northport,FALSE
@@ -3182,11 +3182,11 @@ date,location,completed
 2026-08-09,13th St,FALSE
 2026-08-09,Asheville,FALSE
 2026-08-09,Boston,FALSE
-2026-08-09,Boynton Beach (Churned),FALSE
 2026-08-09,CLEAR eye doctors,TRUE
 2026-08-09,Chilton Family Eye Care,FALSE
 2026-08-09,Citrus Heights,FALSE
 2026-08-09,Colchester,FALSE
+2026-08-09,Colchester (Package changed),FALSE
 2026-08-09,Dallas,FALSE
 2026-08-09,Downtown,FALSE
 2026-08-09,East Northport,FALSE
@@ -3242,11 +3242,11 @@ date,location,completed
 2026-08-10,13th St,FALSE
 2026-08-10,Asheville,FALSE
 2026-08-10,Boston,FALSE
-2026-08-10,Boynton Beach (Churned),FALSE
 2026-08-10,CLEAR eye doctors,FALSE
 2026-08-10,Chilton Family Eye Care,FALSE
 2026-08-10,Citrus Heights,FALSE
 2026-08-10,Colchester,FALSE
+2026-08-10,Colchester (Package changed),FALSE
 2026-08-10,Dallas,FALSE
 2026-08-10,Downtown,FALSE
 2026-08-10,East Northport,FALSE
@@ -3302,11 +3302,11 @@ date,location,completed
 2026-08-11,13th St,TRUE
 2026-08-11,Asheville,TRUE
 2026-08-11,Boston,TRUE
-2026-08-11,Boynton Beach (Churned),TRUE
 2026-08-11,CLEAR eye doctors,TRUE
 2026-08-11,Chilton Family Eye Care,TRUE
 2026-08-11,Citrus Heights,TRUE
 2026-08-11,Colchester,TRUE
+2026-08-11,Colchester (Package changed),TRUE
 2026-08-11,Dallas,TRUE
 2026-08-11,Downtown,TRUE
 2026-08-11,East Northport,TRUE
@@ -3362,11 +3362,11 @@ date,location,completed
 2026-08-12,13th St,TRUE
 2026-08-12,Asheville,TRUE
 2026-08-12,Boston,TRUE
-2026-08-12,Boynton Beach (Churned),TRUE
 2026-08-12,CLEAR eye doctors,TRUE
 2026-08-12,Chilton Family Eye Care,TRUE
 2026-08-12,Citrus Heights,TRUE
 2026-08-12,Colchester,TRUE
+2026-08-12,Colchester (Package changed),TRUE
 2026-08-12,Dallas,TRUE
 2026-08-12,Downtown,TRUE
 2026-08-12,East Northport,TRUE
@@ -3422,11 +3422,11 @@ date,location,completed
 2026-08-13,13th St,TRUE
 2026-08-13,Asheville,TRUE
 2026-08-13,Boston,TRUE
-2026-08-13,Boynton Beach (Churned),TRUE
 2026-08-13,CLEAR eye doctors,TRUE
 2026-08-13,Chilton Family Eye Care,TRUE
 2026-08-13,Citrus Heights,TRUE
 2026-08-13,Colchester,TRUE
+2026-08-13,Colchester (Package changed),TRUE
 2026-08-13,Dallas,TRUE
 2026-08-13,Downtown,TRUE
 2026-08-13,East Northport,TRUE
@@ -3482,11 +3482,11 @@ date,location,completed
 2026-08-14,13th St,TRUE
 2026-08-14,Asheville,TRUE
 2026-08-14,Boston,TRUE
-2026-08-14,Boynton Beach (Churned),TRUE
 2026-08-14,CLEAR eye doctors,TRUE
 2026-08-14,Chilton Family Eye Care,TRUE
 2026-08-14,Citrus Heights,TRUE
 2026-08-14,Colchester,TRUE
+2026-08-14,Colchester (Package changed),TRUE
 2026-08-14,Dallas,TRUE
 2026-08-14,Downtown,TRUE
 2026-08-14,East Northport,TRUE
@@ -3542,11 +3542,11 @@ date,location,completed
 2026-08-15,13th St,TRUE
 2026-08-15,Asheville,TRUE
 2026-08-15,Boston,TRUE
-2026-08-15,Boynton Beach (Churned),TRUE
 2026-08-15,CLEAR eye doctors,TRUE
 2026-08-15,Chilton Family Eye Care,TRUE
 2026-08-15,Citrus Heights,TRUE
 2026-08-15,Colchester,TRUE
+2026-08-15,Colchester (Package changed),TRUE
 2026-08-15,Dallas,FALSE
 2026-08-15,Downtown,TRUE
 2026-08-15,East Northport,TRUE
@@ -3602,11 +3602,11 @@ date,location,completed
 2026-08-16,13th St,TRUE
 2026-08-16,Asheville,TRUE
 2026-08-16,Boston,TRUE
-2026-08-16,Boynton Beach (Churned),TRUE
 2026-08-16,CLEAR eye doctors,TRUE
 2026-08-16,Chilton Family Eye Care,TRUE
 2026-08-16,Citrus Heights,FALSE
 2026-08-16,Colchester,TRUE
+2026-08-16,Colchester (Package changed),TRUE
 2026-08-16,Dallas,TRUE
 2026-08-16,Downtown,TRUE
 2026-08-16,East Northport,TRUE
@@ -3662,11 +3662,11 @@ date,location,completed
 2026-08-17,13th St,TRUE
 2026-08-17,Asheville,TRUE
 2026-08-17,Boston,TRUE
-2026-08-17,Boynton Beach (Churned),TRUE
 2026-08-17,CLEAR eye doctors,TRUE
 2026-08-17,Chilton Family Eye Care,TRUE
 2026-08-17,Citrus Heights,TRUE
 2026-08-17,Colchester,TRUE
+2026-08-17,Colchester (Package changed),TRUE
 2026-08-17,Dallas,TRUE
 2026-08-17,Downtown,TRUE
 2026-08-17,East Northport,TRUE
@@ -3722,11 +3722,11 @@ date,location,completed
 2026-08-18,13th St,TRUE
 2026-08-18,Asheville,TRUE
 2026-08-18,Boston,TRUE
-2026-08-18,Boynton Beach (Churned),TRUE
 2026-08-18,CLEAR eye doctors,TRUE
 2026-08-18,Chilton Family Eye Care,TRUE
 2026-08-18,Citrus Heights,TRUE
 2026-08-18,Colchester,TRUE
+2026-08-18,Colchester (Package changed),TRUE
 2026-08-18,Dallas,TRUE
 2026-08-18,Downtown,TRUE
 2026-08-18,East Northport,TRUE
@@ -3782,11 +3782,11 @@ date,location,completed
 2026-08-19,13th St,TRUE
 2026-08-19,Asheville,TRUE
 2026-08-19,Boston,TRUE
-2026-08-19,Boynton Beach (Churned),TRUE
 2026-08-19,CLEAR eye doctors,TRUE
 2026-08-19,Chilton Family Eye Care,TRUE
 2026-08-19,Citrus Heights,TRUE
 2026-08-19,Colchester,TRUE
+2026-08-19,Colchester (Package changed),TRUE
 2026-08-19,Dallas,TRUE
 2026-08-19,Downtown,TRUE
 2026-08-19,East Northport,TRUE
@@ -3842,11 +3842,11 @@ date,location,completed
 2026-08-20,13th St,FALSE
 2026-08-20,Asheville,FALSE
 2026-08-20,Boston,FALSE
-2026-08-20,Boynton Beach (Churned),FALSE
 2026-08-20,CLEAR eye doctors,FALSE
 2026-08-20,Chilton Family Eye Care,FALSE
 2026-08-20,Citrus Heights,FALSE
 2026-08-20,Colchester,FALSE
+2026-08-20,Colchester (Package changed),FALSE
 2026-08-20,Dallas,FALSE
 2026-08-20,Downtown,FALSE
 2026-08-20,East Northport,FALSE
@@ -3902,11 +3902,11 @@ date,location,completed
 2026-08-21,13th St,TRUE
 2026-08-21,Asheville,TRUE
 2026-08-21,Boston,TRUE
-2026-08-21,Boynton Beach (Churned),TRUE
 2026-08-21,CLEAR eye doctors,TRUE
 2026-08-21,Chilton Family Eye Care,TRUE
 2026-08-21,Citrus Heights,TRUE
 2026-08-21,Colchester,TRUE
+2026-08-21,Colchester (Package changed),TRUE
 2026-08-21,Dallas,TRUE
 2026-08-21,Downtown,TRUE
 2026-08-21,East Northport,TRUE
@@ -3962,11 +3962,11 @@ date,location,completed
 2026-08-22,13th St,TRUE
 2026-08-22,Asheville,TRUE
 2026-08-22,Boston,TRUE
-2026-08-22,Boynton Beach (Churned),TRUE
 2026-08-22,CLEAR eye doctors,TRUE
 2026-08-22,Chilton Family Eye Care,TRUE
 2026-08-22,Citrus Heights,TRUE
 2026-08-22,Colchester,TRUE
+2026-08-22,Colchester (Package changed),TRUE
 2026-08-22,Dallas,TRUE
 2026-08-22,Downtown,TRUE
 2026-08-22,East Northport,TRUE
@@ -4022,11 +4022,11 @@ date,location,completed
 2026-08-23,13th St,TRUE
 2026-08-23,Asheville,TRUE
 2026-08-23,Boston,TRUE
-2026-08-23,Boynton Beach (Churned),TRUE
 2026-08-23,CLEAR eye doctors,TRUE
 2026-08-23,Chilton Family Eye Care,TRUE
 2026-08-23,Citrus Heights,TRUE
 2026-08-23,Colchester,TRUE
+2026-08-23,Colchester (Package changed),TRUE
 2026-08-23,Dallas,TRUE
 2026-08-23,Downtown,TRUE
 2026-08-23,East Northport,TRUE
@@ -4082,11 +4082,11 @@ date,location,completed
 2026-08-24,13th St,TRUE
 2026-08-24,Asheville,TRUE
 2026-08-24,Boston,TRUE
-2026-08-24,Boynton Beach (Churned),TRUE
 2026-08-24,CLEAR eye doctors,FALSE
 2026-08-24,Chilton Family Eye Care,TRUE
 2026-08-24,Citrus Heights,TRUE
 2026-08-24,Colchester,TRUE
+2026-08-24,Colchester (Package changed),TRUE
 2026-08-24,Dallas,TRUE
 2026-08-24,Downtown,TRUE
 2026-08-24,East Northport,TRUE
@@ -4142,11 +4142,11 @@ date,location,completed
 2026-08-25,13th St,TRUE
 2026-08-25,Asheville,TRUE
 2026-08-25,Boston,TRUE
-2026-08-25,Boynton Beach (Churned),TRUE
 2026-08-25,CLEAR eye doctors,TRUE
 2026-08-25,Chilton Family Eye Care,TRUE
 2026-08-25,Citrus Heights,TRUE
 2026-08-25,Colchester,TRUE
+2026-08-25,Colchester (Package changed),TRUE
 2026-08-25,Dallas,TRUE
 2026-08-25,Downtown,TRUE
 2026-08-25,East Northport,TRUE
@@ -4202,11 +4202,11 @@ date,location,completed
 2026-08-26,13th St,FALSE
 2026-08-26,Asheville,TRUE
 2026-08-26,Boston,TRUE
-2026-08-26,Boynton Beach (Churned),TRUE
 2026-08-26,CLEAR eye doctors,TRUE
 2026-08-26,Chilton Family Eye Care,TRUE
 2026-08-26,Citrus Heights,TRUE
 2026-08-26,Colchester,TRUE
+2026-08-26,Colchester (Package changed),TRUE
 2026-08-26,Dallas,TRUE
 2026-08-26,Downtown,TRUE
 2026-08-26,East Northport,TRUE
@@ -4262,11 +4262,11 @@ date,location,completed
 2026-08-27,13th St,TRUE
 2026-08-27,Asheville,TRUE
 2026-08-27,Boston,TRUE
-2026-08-27,Boynton Beach (Churned),TRUE
 2026-08-27,CLEAR eye doctors,TRUE
 2026-08-27,Chilton Family Eye Care,TRUE
 2026-08-27,Citrus Heights,TRUE
 2026-08-27,Colchester,TRUE
+2026-08-27,Colchester (Package changed),TRUE
 2026-08-27,Dallas,TRUE
 2026-08-27,Downtown,TRUE
 2026-08-27,East Northport,TRUE
@@ -4322,11 +4322,11 @@ date,location,completed
 2026-08-28,13th St,FALSE
 2026-08-28,Asheville,TRUE
 2026-08-28,Boston,TRUE
-2026-08-28,Boynton Beach (Churned),TRUE
 2026-08-28,CLEAR eye doctors,TRUE
 2026-08-28,Chilton Family Eye Care,TRUE
 2026-08-28,Citrus Heights,TRUE
 2026-08-28,Colchester,TRUE
+2026-08-28,Colchester (Package changed),TRUE
 2026-08-28,Dallas,TRUE
 2026-08-28,Downtown,TRUE
 2026-08-28,East Northport,TRUE
@@ -4382,11 +4382,11 @@ date,location,completed
 2026-08-29,13th St,TRUE
 2026-08-29,Asheville,TRUE
 2026-08-29,Boston,TRUE
-2026-08-29,Boynton Beach (Churned),TRUE
 2026-08-29,CLEAR eye doctors,TRUE
 2026-08-29,Chilton Family Eye Care,TRUE
 2026-08-29,Citrus Heights,TRUE
 2026-08-29,Colchester,TRUE
+2026-08-29,Colchester (Package changed),TRUE
 2026-08-29,Dallas,TRUE
 2026-08-29,Downtown,TRUE
 2026-08-29,East Northport,TRUE
@@ -4442,11 +4442,11 @@ date,location,completed
 2026-08-30,13th St,TRUE
 2026-08-30,Asheville,TRUE
 2026-08-30,Boston,TRUE
-2026-08-30,Boynton Beach (Churned),TRUE
 2026-08-30,CLEAR eye doctors,FALSE
 2026-08-30,Chilton Family Eye Care,TRUE
 2026-08-30,Citrus Heights,TRUE
 2026-08-30,Colchester,TRUE
+2026-08-30,Colchester (Package changed),TRUE
 2026-08-30,Dallas,TRUE
 2026-08-30,Downtown,TRUE
 2026-08-30,East Northport,TRUE
@@ -4502,11 +4502,11 @@ date,location,completed
 2026-08-31,13th St,TRUE
 2026-08-31,Asheville,TRUE
 2026-08-31,Boston,TRUE
-2026-08-31,Boynton Beach (Churned),TRUE
 2026-08-31,CLEAR eye doctors,TRUE
 2026-08-31,Chilton Family Eye Care,TRUE
 2026-08-31,Citrus Heights,TRUE
 2026-08-31,Colchester,TRUE
+2026-08-31,Colchester (Package changed),TRUE
 2026-08-31,Dallas,TRUE
 2026-08-31,Downtown,TRUE
 2026-08-31,East Northport,TRUE
@@ -4562,11 +4562,11 @@ date,location,completed
 2026-09-01,13th St,FALSE
 2026-09-01,Asheville,TRUE
 2026-09-01,Boston,TRUE
-2026-09-01,Boynton Beach (Churned),TRUE
 2026-09-01,CLEAR eye doctors,TRUE
 2026-09-01,Chilton Family Eye Care,TRUE
 2026-09-01,Citrus Heights,TRUE
 2026-09-01,Colchester,TRUE
+2026-09-01,Colchester (Package changed),TRUE
 2026-09-01,Dallas,TRUE
 2026-09-01,Downtown,TRUE
 2026-09-01,East Northport,TRUE
@@ -4622,11 +4622,11 @@ date,location,completed
 2026-09-02,13th St,FALSE
 2026-09-02,Asheville,TRUE
 2026-09-02,Boston,TRUE
-2026-09-02,Boynton Beach (Churned),TRUE
 2026-09-02,CLEAR eye doctors,TRUE
 2026-09-02,Chilton Family Eye Care,TRUE
 2026-09-02,Citrus Heights,TRUE
 2026-09-02,Colchester,TRUE
+2026-09-02,Colchester (Package changed),TRUE
 2026-09-02,Dallas,TRUE
 2026-09-02,Downtown,TRUE
 2026-09-02,East Northport,TRUE
@@ -4682,11 +4682,11 @@ date,location,completed
 2026-09-03,13th St,TRUE
 2026-09-03,Asheville,TRUE
 2026-09-03,Boston,TRUE
-2026-09-03,Boynton Beach (Churned),TRUE
 2026-09-03,CLEAR eye doctors,TRUE
 2026-09-03,Chilton Family Eye Care,TRUE
 2026-09-03,Citrus Heights,TRUE
 2026-09-03,Colchester,TRUE
+2026-09-03,Colchester (Package changed),TRUE
 2026-09-03,Dallas,TRUE
 2026-09-03,Downtown,TRUE
 2026-09-03,East Northport,TRUE
@@ -4742,11 +4742,11 @@ date,location,completed
 2026-09-04,13th St,FALSE
 2026-09-04,Asheville,TRUE
 2026-09-04,Boston,TRUE
-2026-09-04,Boynton Beach (Churned),TRUE
 2026-09-04,CLEAR eye doctors,TRUE
 2026-09-04,Chilton Family Eye Care,TRUE
 2026-09-04,Citrus Heights,TRUE
 2026-09-04,Colchester,TRUE
+2026-09-04,Colchester (Package changed),TRUE
 2026-09-04,Dallas,TRUE
 2026-09-04,Downtown,TRUE
 2026-09-04,East Northport,TRUE
@@ -4802,11 +4802,11 @@ date,location,completed
 2026-09-05,13th St,TRUE
 2026-09-05,Asheville,TRUE
 2026-09-05,Boston,TRUE
-2026-09-05,Boynton Beach (Churned),TRUE
 2026-09-05,CLEAR eye doctors,TRUE
 2026-09-05,Chilton Family Eye Care,TRUE
 2026-09-05,Citrus Heights,TRUE
 2026-09-05,Colchester,TRUE
+2026-09-05,Colchester (Package changed),TRUE
 2026-09-05,Dallas,TRUE
 2026-09-05,Downtown,TRUE
 2026-09-05,East Northport,TRUE
@@ -4862,11 +4862,11 @@ date,location,completed
 2026-09-06,13th St,TRUE
 2026-09-06,Asheville,TRUE
 2026-09-06,Boston,TRUE
-2026-09-06,Boynton Beach (Churned),TRUE
 2026-09-06,CLEAR eye doctors,TRUE
 2026-09-06,Chilton Family Eye Care,TRUE
 2026-09-06,Citrus Heights,TRUE
 2026-09-06,Colchester,TRUE
+2026-09-06,Colchester (Package changed),TRUE
 2026-09-06,Dallas,TRUE
 2026-09-06,Downtown,TRUE
 2026-09-06,East Northport,TRUE
@@ -4922,11 +4922,11 @@ date,location,completed
 2026-09-07,13th St,TRUE
 2026-09-07,Asheville,TRUE
 2026-09-07,Boston,TRUE
-2026-09-07,Boynton Beach (Churned),TRUE
 2026-09-07,CLEAR eye doctors,TRUE
 2026-09-07,Chilton Family Eye Care,TRUE
 2026-09-07,Citrus Heights,TRUE
 2026-09-07,Colchester,TRUE
+2026-09-07,Colchester (Package changed),TRUE
 2026-09-07,Dallas,TRUE
 2026-09-07,Downtown,TRUE
 2026-09-07,East Northport,TRUE
@@ -4982,11 +4982,11 @@ date,location,completed
 2026-09-08,13th St,TRUE
 2026-09-08,Asheville,TRUE
 2026-09-08,Boston,TRUE
-2026-09-08,Boynton Beach (Churned),TRUE
 2026-09-08,CLEAR eye doctors,TRUE
 2026-09-08,Chilton Family Eye Care,TRUE
 2026-09-08,Citrus Heights,TRUE
 2026-09-08,Colchester,TRUE
+2026-09-08,Colchester (Package changed),TRUE
 2026-09-08,Dallas,TRUE
 2026-09-08,Downtown,TRUE
 2026-09-08,East Northport,TRUE
@@ -5042,11 +5042,11 @@ date,location,completed
 2026-09-09,13th St,FALSE
 2026-09-09,Asheville,TRUE
 2026-09-09,Boston,TRUE
-2026-09-09,Boynton Beach (Churned),FALSE
 2026-09-09,CLEAR eye doctors,TRUE
 2026-09-09,Chilton Family Eye Care,TRUE
 2026-09-09,Citrus Heights,TRUE
 2026-09-09,Colchester,TRUE
+2026-09-09,Colchester (Package changed),TRUE
 2026-09-09,Dallas,TRUE
 2026-09-09,Downtown,TRUE
 2026-09-09,East Northport,TRUE
@@ -5061,7 +5061,7 @@ date,location,completed
 2026-09-09,Geneva,TRUE
 2026-09-09,Glen Mills,TRUE
 2026-09-09,Grafton Family Eye Care,TRUE
-2026-09-09,Hebron,TRUE
+2026-09-09,Hebron,FALSE
 2026-09-09,Irving,TRUE
 2026-09-09,Lake Mills,TRUE
 2026-09-09,Lancaster,TRUE
@@ -5102,11 +5102,11 @@ date,location,completed
 2026-09-10,13th St,TRUE
 2026-09-10,Asheville,TRUE
 2026-09-10,Boston,FALSE
-2026-09-10,Boynton Beach (Churned),TRUE
 2026-09-10,CLEAR eye doctors,TRUE
 2026-09-10,Chilton Family Eye Care,TRUE
 2026-09-10,Citrus Heights,TRUE
 2026-09-10,Colchester,TRUE
+2026-09-10,Colchester (Package changed),TRUE
 2026-09-10,Dallas,TRUE
 2026-09-10,Downtown,TRUE
 2026-09-10,East Northport,TRUE
@@ -5162,11 +5162,11 @@ date,location,completed
 2026-09-11,13th St,TRUE
 2026-09-11,Asheville,TRUE
 2026-09-11,Boston,TRUE
-2026-09-11,Boynton Beach (Churned),TRUE
 2026-09-11,CLEAR eye doctors,TRUE
 2026-09-11,Chilton Family Eye Care,TRUE
 2026-09-11,Citrus Heights,TRUE
 2026-09-11,Colchester,TRUE
+2026-09-11,Colchester (Package changed),TRUE
 2026-09-11,Dallas,TRUE
 2026-09-11,Downtown,TRUE
 2026-09-11,East Northport,TRUE
@@ -5222,11 +5222,11 @@ date,location,completed
 2026-09-12,13th St,TRUE
 2026-09-12,Asheville,TRUE
 2026-09-12,Boston,FALSE
-2026-09-12,Boynton Beach (Churned),TRUE
 2026-09-12,CLEAR eye doctors,TRUE
 2026-09-12,Chilton Family Eye Care,TRUE
 2026-09-12,Citrus Heights,TRUE
 2026-09-12,Colchester,TRUE
+2026-09-12,Colchester (Package changed),TRUE
 2026-09-12,Dallas,TRUE
 2026-09-12,Downtown,TRUE
 2026-09-12,East Northport,TRUE
@@ -5282,11 +5282,11 @@ date,location,completed
 2026-09-13,13th St,TRUE
 2026-09-13,Asheville,TRUE
 2026-09-13,Boston,FALSE
-2026-09-13,Boynton Beach (Churned),TRUE
 2026-09-13,CLEAR eye doctors,TRUE
 2026-09-13,Chilton Family Eye Care,TRUE
 2026-09-13,Citrus Heights,TRUE
 2026-09-13,Colchester,TRUE
+2026-09-13,Colchester (Package changed),TRUE
 2026-09-13,Dallas,TRUE
 2026-09-13,Downtown,TRUE
 2026-09-13,East Northport,TRUE
@@ -5342,11 +5342,11 @@ date,location,completed
 2026-09-14,13th St,TRUE
 2026-09-14,Asheville,TRUE
 2026-09-14,Boston,FALSE
-2026-09-14,Boynton Beach (Churned),TRUE
 2026-09-14,CLEAR eye doctors,TRUE
 2026-09-14,Chilton Family Eye Care,FALSE
 2026-09-14,Citrus Heights,TRUE
 2026-09-14,Colchester,TRUE
+2026-09-14,Colchester (Package changed),TRUE
 2026-09-14,Dallas,TRUE
 2026-09-14,Downtown,TRUE
 2026-09-14,East Northport,TRUE
@@ -5402,11 +5402,11 @@ date,location,completed
 2026-09-15,13th St,TRUE
 2026-09-15,Asheville,TRUE
 2026-09-15,Boston,FALSE
-2026-09-15,Boynton Beach (Churned),TRUE
 2026-09-15,CLEAR eye doctors,TRUE
 2026-09-15,Chilton Family Eye Care,TRUE
 2026-09-15,Citrus Heights,TRUE
 2026-09-15,Colchester,TRUE
+2026-09-15,Colchester (Package changed),TRUE
 2026-09-15,Dallas,TRUE
 2026-09-15,Downtown,TRUE
 2026-09-15,East Northport,TRUE
@@ -5462,11 +5462,11 @@ date,location,completed
 2026-09-16,13th St,FALSE
 2026-09-16,Asheville,TRUE
 2026-09-16,Boston,TRUE
-2026-09-16,Boynton Beach (Churned),TRUE
 2026-09-16,CLEAR eye doctors,TRUE
 2026-09-16,Chilton Family Eye Care,TRUE
 2026-09-16,Citrus Heights,TRUE
 2026-09-16,Colchester,TRUE
+2026-09-16,Colchester (Package changed),TRUE
 2026-09-16,Dallas,TRUE
 2026-09-16,Downtown,TRUE
 2026-09-16,East Northport,TRUE
@@ -5522,11 +5522,11 @@ date,location,completed
 2026-09-17,13th St,TRUE
 2026-09-17,Asheville,TRUE
 2026-09-17,Boston,FALSE
-2026-09-17,Boynton Beach (Churned),TRUE
 2026-09-17,CLEAR eye doctors,TRUE
 2026-09-17,Chilton Family Eye Care,TRUE
 2026-09-17,Citrus Heights,TRUE
 2026-09-17,Colchester,TRUE
+2026-09-17,Colchester (Package changed),TRUE
 2026-09-17,Dallas,TRUE
 2026-09-17,Downtown,TRUE
 2026-09-17,East Northport,TRUE
@@ -5582,11 +5582,11 @@ date,location,completed
 2026-09-18,13th St,FALSE
 2026-09-18,Asheville,TRUE
 2026-09-18,Boston,TRUE
-2026-09-18,Boynton Beach (Churned),TRUE
 2026-09-18,CLEAR eye doctors,TRUE
 2026-09-18,Chilton Family Eye Care,TRUE
 2026-09-18,Citrus Heights,TRUE
 2026-09-18,Colchester,FALSE
+2026-09-18,Colchester (Package changed),FALSE
 2026-09-18,Dallas,TRUE
 2026-09-18,Downtown,TRUE
 2026-09-18,East Northport,TRUE
@@ -5601,7 +5601,7 @@ date,location,completed
 2026-09-18,Geneva,TRUE
 2026-09-18,Glen Mills,TRUE
 2026-09-18,Grafton Family Eye Care,TRUE
-2026-09-18,Hebron,FALSE
+2026-09-18,Hebron,TRUE
 2026-09-18,Irving,TRUE
 2026-09-18,Lake Mills,TRUE
 2026-09-18,Lancaster,FALSE
@@ -5642,11 +5642,11 @@ date,location,completed
 2026-09-19,13th St,TRUE
 2026-09-19,Asheville,TRUE
 2026-09-19,Boston,TRUE
-2026-09-19,Boynton Beach (Churned),TRUE
 2026-09-19,CLEAR eye doctors,FALSE
 2026-09-19,Chilton Family Eye Care,TRUE
 2026-09-19,Citrus Heights,TRUE
 2026-09-19,Colchester,TRUE
+2026-09-19,Colchester (Package changed),TRUE
 2026-09-19,Dallas,TRUE
 2026-09-19,Downtown,TRUE
 2026-09-19,East Northport,TRUE
@@ -5702,11 +5702,11 @@ date,location,completed
 2026-09-20,13th St,TRUE
 2026-09-20,Asheville,TRUE
 2026-09-20,Boston,TRUE
-2026-09-20,Boynton Beach (Churned),TRUE
 2026-09-20,CLEAR eye doctors,TRUE
 2026-09-20,Chilton Family Eye Care,TRUE
 2026-09-20,Citrus Heights,TRUE
 2026-09-20,Colchester,TRUE
+2026-09-20,Colchester (Package changed),TRUE
 2026-09-20,Dallas,TRUE
 2026-09-20,Downtown,TRUE
 2026-09-20,East Northport,TRUE
@@ -5762,11 +5762,11 @@ date,location,completed
 2026-09-21,13th St,TRUE
 2026-09-21,Asheville,FALSE
 2026-09-21,Boston,FALSE
-2026-09-21,Boynton Beach (Churned),FALSE
 2026-09-21,CLEAR eye doctors,FALSE
 2026-09-21,Chilton Family Eye Care,FALSE
 2026-09-21,Citrus Heights,FALSE
 2026-09-21,Colchester,FALSE
+2026-09-21,Colchester (Package changed),FALSE
 2026-09-21,Dallas,FALSE
 2026-09-21,Downtown,FALSE
 2026-09-21,East Northport,FALSE
@@ -5822,11 +5822,11 @@ date,location,completed
 2026-09-22,13th St,FALSE
 2026-09-22,Asheville,FALSE
 2026-09-22,Boston,FALSE
-2026-09-22,Boynton Beach (Churned),FALSE
 2026-09-22,CLEAR eye doctors,TRUE
 2026-09-22,Chilton Family Eye Care,FALSE
 2026-09-22,Citrus Heights,TRUE
 2026-09-22,Colchester,TRUE
+2026-09-22,Colchester (Package changed),TRUE
 2026-09-22,Dallas,FALSE
 2026-09-22,Downtown,FALSE
 2026-09-22,East Northport,FALSE
@@ -5841,7 +5841,7 @@ date,location,completed
 2026-09-22,Geneva,FALSE
 2026-09-22,Glen Mills,TRUE
 2026-09-22,Grafton Family Eye Care,FALSE
-2026-09-22,Hebron,TRUE
+2026-09-22,Hebron,FALSE
 2026-09-22,Irving,FALSE
 2026-09-22,Lake Mills,TRUE
 2026-09-22,Lancaster,TRUE
@@ -5882,11 +5882,11 @@ date,location,completed
 2026-09-23,13th St,TRUE
 2026-09-23,Asheville,TRUE
 2026-09-23,Boston,TRUE
-2026-09-23,Boynton Beach (Churned),TRUE
 2026-09-23,CLEAR eye doctors,TRUE
 2026-09-23,Chilton Family Eye Care,TRUE
 2026-09-23,Citrus Heights,TRUE
 2026-09-23,Colchester,TRUE
+2026-09-23,Colchester (Package changed),TRUE
 2026-09-23,Dallas,TRUE
 2026-09-23,Downtown,TRUE
 2026-09-23,East Northport,TRUE
@@ -5942,11 +5942,11 @@ date,location,completed
 2026-09-24,13th St,FALSE
 2026-09-24,Asheville,TRUE
 2026-09-24,Boston,TRUE
-2026-09-24,Boynton Beach (Churned),TRUE
 2026-09-24,CLEAR eye doctors,TRUE
 2026-09-24,Chilton Family Eye Care,TRUE
 2026-09-24,Citrus Heights,TRUE
 2026-09-24,Colchester,TRUE
+2026-09-24,Colchester (Package changed),TRUE
 2026-09-24,Dallas,TRUE
 2026-09-24,Downtown,TRUE
 2026-09-24,East Northport,TRUE
@@ -6002,15 +6002,15 @@ date,location,completed
 2026-09-25,13th St,TRUE
 2026-09-25,Asheville,TRUE
 2026-09-25,Boston,TRUE
-2026-09-25,Boynton Beach (Churned),TRUE
 2026-09-25,CLEAR eye doctors,TRUE
 2026-09-25,Chilton Family Eye Care,TRUE
 2026-09-25,Citrus Heights,TRUE
 2026-09-25,Colchester,TRUE
+2026-09-25,Colchester (Package changed),TRUE
 2026-09-25,Dallas,TRUE
 2026-09-25,Downtown,TRUE
 2026-09-25,East Northport,TRUE
-2026-09-25,Essex,TRUE
+2026-09-25,Essex,FALSE
 2026-09-25,Eye Care Associates Jefferson,TRUE
 2026-09-25,Eye Care Associates Panora,TRUE
 2026-09-25,Eye Care Associates Perry,TRUE
@@ -6021,7 +6021,7 @@ date,location,completed
 2026-09-25,Geneva,TRUE
 2026-09-25,Glen Mills,TRUE
 2026-09-25,Grafton Family Eye Care,TRUE
-2026-09-25,Hebron,FALSE
+2026-09-25,Hebron,TRUE
 2026-09-25,Irving,TRUE
 2026-09-25,Lake Mills,TRUE
 2026-09-25,Lancaster,TRUE
@@ -6062,11 +6062,11 @@ date,location,completed
 2026-09-26,13th St,TRUE
 2026-09-26,Asheville,TRUE
 2026-09-26,Boston,TRUE
-2026-09-26,Boynton Beach (Churned),TRUE
 2026-09-26,CLEAR eye doctors,TRUE
 2026-09-26,Chilton Family Eye Care,TRUE
 2026-09-26,Citrus Heights,TRUE
 2026-09-26,Colchester,TRUE
+2026-09-26,Colchester (Package changed),TRUE
 2026-09-26,Dallas,TRUE
 2026-09-26,Downtown,TRUE
 2026-09-26,East Northport,TRUE
@@ -6122,11 +6122,11 @@ date,location,completed
 2026-09-27,13th St,TRUE
 2026-09-27,Asheville,TRUE
 2026-09-27,Boston,TRUE
-2026-09-27,Boynton Beach (Churned),TRUE
 2026-09-27,CLEAR eye doctors,FALSE
 2026-09-27,Chilton Family Eye Care,TRUE
 2026-09-27,Citrus Heights,TRUE
 2026-09-27,Colchester,TRUE
+2026-09-27,Colchester (Package changed),TRUE
 2026-09-27,Dallas,TRUE
 2026-09-27,Downtown,TRUE
 2026-09-27,East Northport,TRUE
@@ -6182,11 +6182,11 @@ date,location,completed
 2026-09-28,13th St,TRUE
 2026-09-28,Asheville,TRUE
 2026-09-28,Boston,TRUE
-2026-09-28,Boynton Beach (Churned),TRUE
 2026-09-28,CLEAR eye doctors,TRUE
 2026-09-28,Chilton Family Eye Care,TRUE
 2026-09-28,Citrus Heights,TRUE
 2026-09-28,Colchester,TRUE
+2026-09-28,Colchester (Package changed),TRUE
 2026-09-28,Dallas,TRUE
 2026-09-28,Downtown,TRUE
 2026-09-28,East Northport,TRUE
@@ -6242,11 +6242,11 @@ date,location,completed
 2026-09-29,13th St,TRUE
 2026-09-29,Asheville,TRUE
 2026-09-29,Boston,TRUE
-2026-09-29,Boynton Beach (Churned),TRUE
 2026-09-29,CLEAR eye doctors,TRUE
 2026-09-29,Chilton Family Eye Care,TRUE
 2026-09-29,Citrus Heights,TRUE
 2026-09-29,Colchester,TRUE
+2026-09-29,Colchester (Package changed),TRUE
 2026-09-29,Dallas,TRUE
 2026-09-29,Downtown,TRUE
 2026-09-29,East Northport,TRUE
@@ -6302,11 +6302,11 @@ date,location,completed
 2026-09-30,13th St,TRUE
 2026-09-30,Asheville,TRUE
 2026-09-30,Boston,TRUE
-2026-09-30,Boynton Beach (Churned),TRUE
 2026-09-30,CLEAR eye doctors,TRUE
 2026-09-30,Chilton Family Eye Care,TRUE
 2026-09-30,Citrus Heights,TRUE
 2026-09-30,Colchester,TRUE
+2026-09-30,Colchester (Package changed),TRUE
 2026-09-30,Dallas,TRUE
 2026-09-30,Downtown,TRUE
 2026-09-30,East Northport,TRUE
@@ -6362,11 +6362,11 @@ date,location,completed
 2026-10-01,13th St,TRUE
 2026-10-01,Asheville,TRUE
 2026-10-01,Boston,TRUE
-2026-10-01,Boynton Beach (Churned),TRUE
 2026-10-01,CLEAR eye doctors,TRUE
 2026-10-01,Chilton Family Eye Care,TRUE
 2026-10-01,Citrus Heights,TRUE
 2026-10-01,Colchester,TRUE
+2026-10-01,Colchester (Package changed),TRUE
 2026-10-01,Dallas,TRUE
 2026-10-01,Downtown,TRUE
 2026-10-01,East Northport,TRUE
@@ -6422,11 +6422,11 @@ date,location,completed
 2026-10-02,13th St,TRUE
 2026-10-02,Asheville,TRUE
 2026-10-02,Boston,TRUE
-2026-10-02,Boynton Beach (Churned),TRUE
 2026-10-02,CLEAR eye doctors,TRUE
 2026-10-02,Chilton Family Eye Care,TRUE
 2026-10-02,Citrus Heights,TRUE
 2026-10-02,Colchester,TRUE
+2026-10-02,Colchester (Package changed),TRUE
 2026-10-02,Dallas,TRUE
 2026-10-02,Downtown,TRUE
 2026-10-02,East Northport,TRUE
@@ -6482,11 +6482,11 @@ date,location,completed
 2026-10-03,13th St,TRUE
 2026-10-03,Asheville,TRUE
 2026-10-03,Boston,TRUE
-2026-10-03,Boynton Beach (Churned),TRUE
 2026-10-03,CLEAR eye doctors,TRUE
 2026-10-03,Chilton Family Eye Care,TRUE
 2026-10-03,Citrus Heights,TRUE
 2026-10-03,Colchester,TRUE
+2026-10-03,Colchester (Package changed),TRUE
 2026-10-03,Dallas,TRUE
 2026-10-03,Downtown,TRUE
 2026-10-03,East Northport,TRUE
@@ -6542,11 +6542,11 @@ date,location,completed
 2026-10-04,13th St,FALSE
 2026-10-04,Asheville,TRUE
 2026-10-04,Boston,TRUE
-2026-10-04,Boynton Beach (Churned),TRUE
 2026-10-04,CLEAR eye doctors,TRUE
 2026-10-04,Chilton Family Eye Care,TRUE
 2026-10-04,Citrus Heights,TRUE
 2026-10-04,Colchester,TRUE
+2026-10-04,Colchester (Package changed),TRUE
 2026-10-04,Dallas,TRUE
 2026-10-04,Downtown,TRUE
 2026-10-04,East Northport,TRUE
@@ -6602,11 +6602,11 @@ date,location,completed
 2026-10-05,13th St,FALSE
 2026-10-05,Asheville,TRUE
 2026-10-05,Boston,TRUE
-2026-10-05,Boynton Beach (Churned),TRUE
 2026-10-05,CLEAR eye doctors,TRUE
 2026-10-05,Chilton Family Eye Care,TRUE
 2026-10-05,Citrus Heights,TRUE
 2026-10-05,Colchester,TRUE
+2026-10-05,Colchester (Package changed),TRUE
 2026-10-05,Dallas,TRUE
 2026-10-05,Downtown,TRUE
 2026-10-05,East Northport,TRUE
@@ -6662,11 +6662,11 @@ date,location,completed
 2026-10-06,13th St,TRUE
 2026-10-06,Asheville,TRUE
 2026-10-06,Boston,TRUE
-2026-10-06,Boynton Beach (Churned),TRUE
 2026-10-06,CLEAR eye doctors,TRUE
 2026-10-06,Chilton Family Eye Care,TRUE
 2026-10-06,Citrus Heights,TRUE
 2026-10-06,Colchester,TRUE
+2026-10-06,Colchester (Package changed),TRUE
 2026-10-06,Dallas,TRUE
 2026-10-06,Downtown,TRUE
 2026-10-06,East Northport,TRUE
@@ -6722,15 +6722,15 @@ date,location,completed
 2026-10-07,13th St,TRUE
 2026-10-07,Asheville,TRUE
 2026-10-07,Boston,TRUE
-2026-10-07,Boynton Beach (Churned),TRUE
 2026-10-07,CLEAR eye doctors,TRUE
 2026-10-07,Chilton Family Eye Care,TRUE
 2026-10-07,Citrus Heights,TRUE
 2026-10-07,Colchester,TRUE
+2026-10-07,Colchester (Package changed),TRUE
 2026-10-07,Dallas,TRUE
 2026-10-07,Downtown,TRUE
 2026-10-07,East Northport,TRUE
-2026-10-07,Essex,TRUE
+2026-10-07,Essex,FALSE
 2026-10-07,Eye Care Associates Jefferson,TRUE
 2026-10-07,Eye Care Associates Panora,TRUE
 2026-10-07,Eye Care Associates Perry,TRUE
@@ -6741,7 +6741,7 @@ date,location,completed
 2026-10-07,Geneva,TRUE
 2026-10-07,Glen Mills,TRUE
 2026-10-07,Grafton Family Eye Care,TRUE
-2026-10-07,Hebron,FALSE
+2026-10-07,Hebron,TRUE
 2026-10-07,Irving,TRUE
 2026-10-07,Lake Mills,TRUE
 2026-10-07,Lancaster,TRUE
@@ -6782,11 +6782,11 @@ date,location,completed
 2026-10-08,13th St,FALSE
 2026-10-08,Asheville,TRUE
 2026-10-08,Boston,TRUE
-2026-10-08,Boynton Beach (Churned),TRUE
 2026-10-08,CLEAR eye doctors,TRUE
 2026-10-08,Chilton Family Eye Care,TRUE
 2026-10-08,Citrus Heights,TRUE
 2026-10-08,Colchester,TRUE
+2026-10-08,Colchester (Package changed),TRUE
 2026-10-08,Dallas,TRUE
 2026-10-08,Downtown,TRUE
 2026-10-08,East Northport,TRUE
@@ -6842,11 +6842,11 @@ date,location,completed
 2026-10-09,13th St,TRUE
 2026-10-09,Asheville,TRUE
 2026-10-09,Boston,FALSE
-2026-10-09,Boynton Beach (Churned),TRUE
 2026-10-09,CLEAR eye doctors,TRUE
 2026-10-09,Chilton Family Eye Care,TRUE
 2026-10-09,Citrus Heights,TRUE
 2026-10-09,Colchester,TRUE
+2026-10-09,Colchester (Package changed),TRUE
 2026-10-09,Dallas,TRUE
 2026-10-09,Downtown,FALSE
 2026-10-09,East Northport,TRUE
@@ -6902,11 +6902,11 @@ date,location,completed
 2026-10-10,13th St,FALSE
 2026-10-10,Asheville,FALSE
 2026-10-10,Boston,TRUE
-2026-10-10,Boynton Beach (Churned),TRUE
 2026-10-10,CLEAR eye doctors,TRUE
 2026-10-10,Chilton Family Eye Care,TRUE
 2026-10-10,Citrus Heights,TRUE
 2026-10-10,Colchester,TRUE
+2026-10-10,Colchester (Package changed),TRUE
 2026-10-10,Dallas,TRUE
 2026-10-10,Downtown,TRUE
 2026-10-10,East Northport,TRUE
@@ -6962,11 +6962,11 @@ date,location,completed
 2026-10-11,13th St,TRUE
 2026-10-11,Asheville,TRUE
 2026-10-11,Boston,FALSE
-2026-10-11,Boynton Beach (Churned),TRUE
 2026-10-11,CLEAR eye doctors,TRUE
 2026-10-11,Chilton Family Eye Care,TRUE
 2026-10-11,Citrus Heights,TRUE
 2026-10-11,Colchester,TRUE
+2026-10-11,Colchester (Package changed),TRUE
 2026-10-11,Dallas,FALSE
 2026-10-11,Downtown,TRUE
 2026-10-11,East Northport,TRUE
@@ -7022,11 +7022,11 @@ date,location,completed
 2026-10-12,13th St,TRUE
 2026-10-12,Asheville,TRUE
 2026-10-12,Boston,TRUE
-2026-10-12,Boynton Beach (Churned),TRUE
 2026-10-12,CLEAR eye doctors,TRUE
 2026-10-12,Chilton Family Eye Care,TRUE
 2026-10-12,Citrus Heights,TRUE
 2026-10-12,Colchester,TRUE
+2026-10-12,Colchester (Package changed),TRUE
 2026-10-12,Dallas,TRUE
 2026-10-12,Downtown,TRUE
 2026-10-12,East Northport,TRUE
@@ -7082,11 +7082,11 @@ date,location,completed
 2026-10-13,13th St,TRUE
 2026-10-13,Asheville,TRUE
 2026-10-13,Boston,TRUE
-2026-10-13,Boynton Beach (Churned),TRUE
 2026-10-13,CLEAR eye doctors,TRUE
 2026-10-13,Chilton Family Eye Care,TRUE
 2026-10-13,Citrus Heights,TRUE
 2026-10-13,Colchester,TRUE
+2026-10-13,Colchester (Package changed),TRUE
 2026-10-13,Dallas,TRUE
 2026-10-13,Downtown,TRUE
 2026-10-13,East Northport,TRUE
@@ -7142,11 +7142,11 @@ date,location,completed
 2026-10-14,13th St,TRUE
 2026-10-14,Asheville,TRUE
 2026-10-14,Boston,TRUE
-2026-10-14,Boynton Beach (Churned),TRUE
 2026-10-14,CLEAR eye doctors,TRUE
 2026-10-14,Chilton Family Eye Care,TRUE
 2026-10-14,Citrus Heights,TRUE
 2026-10-14,Colchester,TRUE
+2026-10-14,Colchester (Package changed),TRUE
 2026-10-14,Dallas,TRUE
 2026-10-14,Downtown,TRUE
 2026-10-14,East Northport,TRUE
@@ -7202,11 +7202,11 @@ date,location,completed
 2026-10-15,13th St,TRUE
 2026-10-15,Asheville,TRUE
 2026-10-15,Boston,TRUE
-2026-10-15,Boynton Beach (Churned),TRUE
 2026-10-15,CLEAR eye doctors,TRUE
 2026-10-15,Chilton Family Eye Care,TRUE
 2026-10-15,Citrus Heights,TRUE
 2026-10-15,Colchester,TRUE
+2026-10-15,Colchester (Package changed),TRUE
 2026-10-15,Dallas,TRUE
 2026-10-15,Downtown,TRUE
 2026-10-15,East Northport,TRUE
@@ -7262,11 +7262,11 @@ date,location,completed
 2026-10-16,13th St,TRUE
 2026-10-16,Asheville,TRUE
 2026-10-16,Boston,TRUE
-2026-10-16,Boynton Beach (Churned),TRUE
 2026-10-16,CLEAR eye doctors,TRUE
 2026-10-16,Chilton Family Eye Care,TRUE
 2026-10-16,Citrus Heights,TRUE
 2026-10-16,Colchester,TRUE
+2026-10-16,Colchester (Package changed),TRUE
 2026-10-16,Dallas,TRUE
 2026-10-16,Downtown,TRUE
 2026-10-16,East Northport,TRUE
@@ -7322,11 +7322,11 @@ date,location,completed
 2026-10-17,13th St,TRUE
 2026-10-17,Asheville,TRUE
 2026-10-17,Boston,TRUE
-2026-10-17,Boynton Beach (Churned),TRUE
 2026-10-17,CLEAR eye doctors,FALSE
 2026-10-17,Chilton Family Eye Care,TRUE
 2026-10-17,Citrus Heights,TRUE
 2026-10-17,Colchester,TRUE
+2026-10-17,Colchester (Package changed),TRUE
 2026-10-17,Dallas,TRUE
 2026-10-17,Downtown,TRUE
 2026-10-17,East Northport,TRUE
@@ -7382,11 +7382,11 @@ date,location,completed
 2026-10-18,13th St,TRUE
 2026-10-18,Asheville,TRUE
 2026-10-18,Boston,TRUE
-2026-10-18,Boynton Beach (Churned),TRUE
 2026-10-18,CLEAR eye doctors,TRUE
 2026-10-18,Chilton Family Eye Care,TRUE
 2026-10-18,Citrus Heights,TRUE
 2026-10-18,Colchester,TRUE
+2026-10-18,Colchester (Package changed),TRUE
 2026-10-18,Dallas,TRUE
 2026-10-18,Downtown,TRUE
 2026-10-18,East Northport,TRUE
@@ -7442,15 +7442,15 @@ date,location,completed
 2026-10-19,13th St,TRUE
 2026-10-19,Asheville,TRUE
 2026-10-19,Boston,TRUE
-2026-10-19,Boynton Beach (Churned),TRUE
 2026-10-19,CLEAR eye doctors,TRUE
 2026-10-19,Chilton Family Eye Care,TRUE
 2026-10-19,Citrus Heights,TRUE
 2026-10-19,Colchester,TRUE
+2026-10-19,Colchester (Package changed),TRUE
 2026-10-19,Dallas,TRUE
 2026-10-19,Downtown,TRUE
 2026-10-19,East Northport,TRUE
-2026-10-19,Essex,TRUE
+2026-10-19,Essex,FALSE
 2026-10-19,Eye Care Associates Jefferson,TRUE
 2026-10-19,Eye Care Associates Panora,TRUE
 2026-10-19,Eye Care Associates Perry,TRUE
@@ -7461,7 +7461,7 @@ date,location,completed
 2026-10-19,Geneva,TRUE
 2026-10-19,Glen Mills,TRUE
 2026-10-19,Grafton Family Eye Care,TRUE
-2026-10-19,Hebron,FALSE
+2026-10-19,Hebron,TRUE
 2026-10-19,Irving,TRUE
 2026-10-19,Lake Mills,TRUE
 2026-10-19,Lancaster,TRUE
@@ -7502,11 +7502,11 @@ date,location,completed
 2026-10-20,13th St,TRUE
 2026-10-20,Asheville,TRUE
 2026-10-20,Boston,TRUE
-2026-10-20,Boynton Beach (Churned),TRUE
 2026-10-20,CLEAR eye doctors,TRUE
 2026-10-20,Chilton Family Eye Care,TRUE
 2026-10-20,Citrus Heights,TRUE
 2026-10-20,Colchester,TRUE
+2026-10-20,Colchester (Package changed),TRUE
 2026-10-20,Dallas,TRUE
 2026-10-20,Downtown,TRUE
 2026-10-20,East Northport,TRUE
@@ -7562,11 +7562,11 @@ date,location,completed
 2026-10-21,13th St,TRUE
 2026-10-21,Asheville,TRUE
 2026-10-21,Boston,TRUE
-2026-10-21,Boynton Beach (Churned),TRUE
 2026-10-21,CLEAR eye doctors,FALSE
 2026-10-21,Chilton Family Eye Care,TRUE
 2026-10-21,Citrus Heights,TRUE
 2026-10-21,Colchester,TRUE
+2026-10-21,Colchester (Package changed),TRUE
 2026-10-21,Dallas,TRUE
 2026-10-21,Downtown,TRUE
 2026-10-21,East Northport,TRUE
@@ -7622,11 +7622,11 @@ date,location,completed
 2026-10-22,13th St,TRUE
 2026-10-22,Asheville,TRUE
 2026-10-22,Boston,TRUE
-2026-10-22,Boynton Beach (Churned),TRUE
 2026-10-22,CLEAR eye doctors,TRUE
 2026-10-22,Chilton Family Eye Care,TRUE
 2026-10-22,Citrus Heights,TRUE
 2026-10-22,Colchester,TRUE
+2026-10-22,Colchester (Package changed),TRUE
 2026-10-22,Dallas,TRUE
 2026-10-22,Downtown,TRUE
 2026-10-22,East Northport,TRUE
@@ -7682,11 +7682,11 @@ date,location,completed
 2026-10-23,13th St,TRUE
 2026-10-23,Asheville,TRUE
 2026-10-23,Boston,FALSE
-2026-10-23,Boynton Beach (Churned),TRUE
 2026-10-23,CLEAR eye doctors,TRUE
 2026-10-23,Chilton Family Eye Care,TRUE
 2026-10-23,Citrus Heights,TRUE
 2026-10-23,Colchester,TRUE
+2026-10-23,Colchester (Package changed),TRUE
 2026-10-23,Dallas,TRUE
 2026-10-23,Downtown,TRUE
 2026-10-23,East Northport,TRUE
@@ -7742,11 +7742,11 @@ date,location,completed
 2026-10-24,13th St,TRUE
 2026-10-24,Asheville,TRUE
 2026-10-24,Boston,FALSE
-2026-10-24,Boynton Beach (Churned),TRUE
 2026-10-24,CLEAR eye doctors,FALSE
 2026-10-24,Chilton Family Eye Care,TRUE
 2026-10-24,Citrus Heights,TRUE
 2026-10-24,Colchester,TRUE
+2026-10-24,Colchester (Package changed),TRUE
 2026-10-24,Dallas,TRUE
 2026-10-24,Downtown,TRUE
 2026-10-24,East Northport,TRUE
@@ -7802,11 +7802,11 @@ date,location,completed
 2026-10-25,13th St,TRUE
 2026-10-25,Asheville,TRUE
 2026-10-25,Boston,FALSE
-2026-10-25,Boynton Beach (Churned),TRUE
 2026-10-25,CLEAR eye doctors,TRUE
 2026-10-25,Chilton Family Eye Care,TRUE
 2026-10-25,Citrus Heights,TRUE
 2026-10-25,Colchester,TRUE
+2026-10-25,Colchester (Package changed),TRUE
 2026-10-25,Dallas,TRUE
 2026-10-25,Downtown,TRUE
 2026-10-25,East Northport,TRUE
@@ -7862,11 +7862,11 @@ date,location,completed
 2026-10-26,13th St,TRUE
 2026-10-26,Asheville,TRUE
 2026-10-26,Boston,TRUE
-2026-10-26,Boynton Beach (Churned),TRUE
 2026-10-26,CLEAR eye doctors,TRUE
 2026-10-26,Chilton Family Eye Care,TRUE
 2026-10-26,Citrus Heights,TRUE
 2026-10-26,Colchester,TRUE
+2026-10-26,Colchester (Package changed),TRUE
 2026-10-26,Dallas,TRUE
 2026-10-26,Downtown,TRUE
 2026-10-26,East Northport,TRUE
@@ -7922,11 +7922,11 @@ date,location,completed
 2026-10-27,13th St,TRUE
 2026-10-27,Asheville,FALSE
 2026-10-27,Boston,TRUE
-2026-10-27,Boynton Beach (Churned),TRUE
 2026-10-27,CLEAR eye doctors,TRUE
 2026-10-27,Chilton Family Eye Care,TRUE
 2026-10-27,Citrus Heights,TRUE
 2026-10-27,Colchester,TRUE
+2026-10-27,Colchester (Package changed),TRUE
 2026-10-27,Dallas,TRUE
 2026-10-27,Downtown,TRUE
 2026-10-27,East Northport,TRUE
@@ -7982,11 +7982,11 @@ date,location,completed
 2026-10-28,13th St,TRUE
 2026-10-28,Asheville,FALSE
 2026-10-28,Boston,TRUE
-2026-10-28,Boynton Beach (Churned),TRUE
 2026-10-28,CLEAR eye doctors,FALSE
 2026-10-28,Chilton Family Eye Care,TRUE
 2026-10-28,Citrus Heights,TRUE
 2026-10-28,Colchester,TRUE
+2026-10-28,Colchester (Package changed),TRUE
 2026-10-28,Dallas,TRUE
 2026-10-28,Downtown,TRUE
 2026-10-28,East Northport,TRUE
@@ -8042,11 +8042,11 @@ date,location,completed
 2026-11-14,13th St,TRUE
 2026-11-14,Asheville,TRUE
 2026-11-14,Boston,FALSE
-2026-11-14,Boynton Beach (Churned),TRUE
 2026-11-14,CLEAR eye doctors,FALSE
 2026-11-14,Chilton Family Eye Care,TRUE
 2026-11-14,Citrus Heights,TRUE
 2026-11-14,Colchester,TRUE
+2026-11-14,Colchester (Package changed),TRUE
 2026-11-14,Dallas,FALSE
 2026-11-14,Downtown,TRUE
 2026-11-14,East Northport,TRUE
@@ -8102,11 +8102,11 @@ date,location,completed
 2026-11-15,13th St,TRUE
 2026-11-15,Asheville,TRUE
 2026-11-15,Boston,TRUE
-2026-11-15,Boynton Beach (Churned),TRUE
 2026-11-15,CLEAR eye doctors,FALSE
 2026-11-15,Chilton Family Eye Care,TRUE
 2026-11-15,Citrus Heights,TRUE
 2026-11-15,Colchester,TRUE
+2026-11-15,Colchester (Package changed),TRUE
 2026-11-15,Dallas,FALSE
 2026-11-15,Downtown,TRUE
 2026-11-15,East Northport,TRUE
@@ -8162,11 +8162,11 @@ date,location,completed
 2026-11-16,13th St,TRUE
 2026-11-16,Asheville,TRUE
 2026-11-16,Boston,TRUE
-2026-11-16,Boynton Beach (Churned),TRUE
 2026-11-16,CLEAR eye doctors,FALSE
 2026-11-16,Chilton Family Eye Care,TRUE
 2026-11-16,Citrus Heights,TRUE
 2026-11-16,Colchester,TRUE
+2026-11-16,Colchester (Package changed),TRUE
 2026-11-16,Dallas,TRUE
 2026-11-16,Downtown,TRUE
 2026-11-16,East Northport,TRUE
@@ -8222,11 +8222,11 @@ date,location,completed
 2026-11-17,13th St,TRUE
 2026-11-17,Asheville,TRUE
 2026-11-17,Boston,TRUE
-2026-11-17,Boynton Beach (Churned),TRUE
 2026-11-17,CLEAR eye doctors,FALSE
 2026-11-17,Chilton Family Eye Care,TRUE
 2026-11-17,Citrus Heights,TRUE
 2026-11-17,Colchester,TRUE
+2026-11-17,Colchester (Package changed),TRUE
 2026-11-17,Dallas,TRUE
 2026-11-17,Downtown,TRUE
 2026-11-17,East Northport,TRUE
@@ -8282,11 +8282,11 @@ date,location,completed
 2026-11-18,13th St,TRUE
 2026-11-18,Asheville,TRUE
 2026-11-18,Boston,FALSE
-2026-11-18,Boynton Beach (Churned),TRUE
 2026-11-18,CLEAR eye doctors,FALSE
 2026-11-18,Chilton Family Eye Care,TRUE
 2026-11-18,Citrus Heights,TRUE
 2026-11-18,Colchester,FALSE
+2026-11-18,Colchester (Package changed),FALSE
 2026-11-18,Dallas,FALSE
 2026-11-18,Downtown,TRUE
 2026-11-18,East Northport,TRUE
@@ -8301,7 +8301,7 @@ date,location,completed
 2026-11-18,Geneva,TRUE
 2026-11-18,Glen Mills,TRUE
 2026-11-18,Grafton Family Eye Care,TRUE
-2026-11-18,Hebron,FALSE
+2026-11-18,Hebron,TRUE
 2026-11-18,Irving,TRUE
 2026-11-18,Lake Mills,FALSE
 2026-11-18,Lancaster,TRUE
@@ -8342,11 +8342,11 @@ date,location,completed
 2026-11-19,13th St,TRUE
 2026-11-19,Asheville,TRUE
 2026-11-19,Boston,FALSE
-2026-11-19,Boynton Beach (Churned),TRUE
 2026-11-19,CLEAR eye doctors,TRUE
 2026-11-19,Chilton Family Eye Care,TRUE
 2026-11-19,Citrus Heights,TRUE
 2026-11-19,Colchester,FALSE
+2026-11-19,Colchester (Package changed),FALSE
 2026-11-19,Dallas,TRUE
 2026-11-19,Downtown,TRUE
 2026-11-19,East Northport,FALSE
@@ -8361,7 +8361,7 @@ date,location,completed
 2026-11-19,Geneva,TRUE
 2026-11-19,Glen Mills,FALSE
 2026-11-19,Grafton Family Eye Care,TRUE
-2026-11-19,Hebron,FALSE
+2026-11-19,Hebron,TRUE
 2026-11-19,Irving,TRUE
 2026-11-19,Lake Mills,TRUE
 2026-11-19,Lancaster,TRUE
@@ -8402,11 +8402,11 @@ date,location,completed
 2026-11-20,13th St,TRUE
 2026-11-20,Asheville,TRUE
 2026-11-20,Boston,TRUE
-2026-11-20,Boynton Beach (Churned),TRUE
 2026-11-20,CLEAR eye doctors,TRUE
 2026-11-20,Chilton Family Eye Care,TRUE
 2026-11-20,Citrus Heights,TRUE
 2026-11-20,Colchester,FALSE
+2026-11-20,Colchester (Package changed),FALSE
 2026-11-20,Dallas,TRUE
 2026-11-20,Downtown,TRUE
 2026-11-20,East Northport,TRUE
@@ -8421,7 +8421,7 @@ date,location,completed
 2026-11-20,Geneva,TRUE
 2026-11-20,Glen Mills,TRUE
 2026-11-20,Grafton Family Eye Care,TRUE
-2026-11-20,Hebron,FALSE
+2026-11-20,Hebron,TRUE
 2026-11-20,Irving,TRUE
 2026-11-20,Lake Mills,TRUE
 2026-11-20,Lancaster,TRUE
@@ -8462,11 +8462,11 @@ date,location,completed
 2026-11-21,13th St,TRUE
 2026-11-21,Asheville,TRUE
 2026-11-21,Boston,TRUE
-2026-11-21,Boynton Beach (Churned),TRUE
 2026-11-21,CLEAR eye doctors,TRUE
 2026-11-21,Chilton Family Eye Care,TRUE
 2026-11-21,Citrus Heights,TRUE
 2026-11-21,Colchester,FALSE
+2026-11-21,Colchester (Package changed),FALSE
 2026-11-21,Dallas,TRUE
 2026-11-21,Downtown,TRUE
 2026-11-21,East Northport,TRUE
@@ -8481,7 +8481,7 @@ date,location,completed
 2026-11-21,Geneva,TRUE
 2026-11-21,Glen Mills,TRUE
 2026-11-21,Grafton Family Eye Care,TRUE
-2026-11-21,Hebron,FALSE
+2026-11-21,Hebron,TRUE
 2026-11-21,Irving,TRUE
 2026-11-21,Lake Mills,TRUE
 2026-11-21,Lancaster,TRUE
@@ -8522,11 +8522,11 @@ date,location,completed
 2026-11-22,13th St,TRUE
 2026-11-22,Asheville,TRUE
 2026-11-22,Boston,TRUE
-2026-11-22,Boynton Beach (Churned),TRUE
 2026-11-22,CLEAR eye doctors,FALSE
 2026-11-22,Chilton Family Eye Care,TRUE
 2026-11-22,Citrus Heights,TRUE
 2026-11-22,Colchester,FALSE
+2026-11-22,Colchester (Package changed),FALSE
 2026-11-22,Dallas,TRUE
 2026-11-22,Downtown,TRUE
 2026-11-22,East Northport,TRUE
@@ -8541,7 +8541,7 @@ date,location,completed
 2026-11-22,Geneva,TRUE
 2026-11-22,Glen Mills,TRUE
 2026-11-22,Grafton Family Eye Care,TRUE
-2026-11-22,Hebron,FALSE
+2026-11-22,Hebron,TRUE
 2026-11-22,Irving,TRUE
 2026-11-22,Lake Mills,TRUE
 2026-11-22,Lancaster,TRUE
@@ -8582,11 +8582,11 @@ date,location,completed
 2026-11-23,13th St,TRUE
 2026-11-23,Asheville,TRUE
 2026-11-23,Boston,TRUE
-2026-11-23,Boynton Beach (Churned),FALSE
 2026-11-23,CLEAR eye doctors,TRUE
 2026-11-23,Chilton Family Eye Care,TRUE
 2026-11-23,Citrus Heights,TRUE
 2026-11-23,Colchester,FALSE
+2026-11-23,Colchester (Package changed),FALSE
 2026-11-23,Dallas,TRUE
 2026-11-23,Downtown,TRUE
 2026-11-23,East Northport,TRUE
@@ -8642,11 +8642,11 @@ date,location,completed
 2026-11-24,13th St,TRUE
 2026-11-24,Asheville,TRUE
 2026-11-24,Boston,TRUE
-2026-11-24,Boynton Beach (Churned),FALSE
 2026-11-24,CLEAR eye doctors,TRUE
 2026-11-24,Chilton Family Eye Care,TRUE
 2026-11-24,Citrus Heights,TRUE
 2026-11-24,Colchester,FALSE
+2026-11-24,Colchester (Package changed),FALSE
 2026-11-24,Dallas,TRUE
 2026-11-24,Downtown,TRUE
 2026-11-24,East Northport,TRUE
@@ -8702,11 +8702,11 @@ date,location,completed
 2026-11-25,13th St,TRUE
 2026-11-25,Asheville,TRUE
 2026-11-25,Boston,TRUE
-2026-11-25,Boynton Beach (Churned),FALSE
 2026-11-25,CLEAR eye doctors,TRUE
 2026-11-25,Chilton Family Eye Care,TRUE
 2026-11-25,Citrus Heights,TRUE
 2026-11-25,Colchester,FALSE
+2026-11-25,Colchester (Package changed),FALSE
 2026-11-25,Dallas,TRUE
 2026-11-25,Downtown,TRUE
 2026-11-25,East Northport,TRUE
@@ -8762,11 +8762,11 @@ date,location,completed
 2026-11-26,13th St,TRUE
 2026-11-26,Asheville,TRUE
 2026-11-26,Boston,TRUE
-2026-11-26,Boynton Beach (Churned),FALSE
 2026-11-26,CLEAR eye doctors,TRUE
 2026-11-26,Chilton Family Eye Care,TRUE
 2026-11-26,Citrus Heights,TRUE
 2026-11-26,Colchester,FALSE
+2026-11-26,Colchester (Package changed),FALSE
 2026-11-26,Dallas,TRUE
 2026-11-26,Downtown,TRUE
 2026-11-26,East Northport,TRUE
@@ -8819,3 +8819,63 @@ date,location,completed
 2026-11-26,Waupun,TRUE
 2026-11-26,Wheaton,TRUE
 2026-11-26,Woodridge,TRUE
+2026-11-27,13th St,TRUE
+2026-11-27,Asheville,TRUE
+2026-11-27,Boston,TRUE
+2026-11-27,CLEAR eye doctors,FALSE
+2026-11-27,Chilton Family Eye Care,TRUE
+2026-11-27,Citrus Heights,TRUE
+2026-11-27,Colchester,FALSE
+2026-11-27,Colchester (Package changed),FALSE
+2026-11-27,Dallas,TRUE
+2026-11-27,Downtown,TRUE
+2026-11-27,East Northport,TRUE
+2026-11-27,Essex,FALSE
+2026-11-27,Eye Care Associates Jefferson,TRUE
+2026-11-27,Eye Care Associates Panora,TRUE
+2026-11-27,Eye Care Associates Perry,TRUE
+2026-11-27,Eye Care Associates Stuart,TRUE
+2026-11-27,Eyecare of Great Bend,TRUE
+2026-11-27,Eyes on Eastern,TRUE
+2026-11-27,Fort Collins,TRUE
+2026-11-27,Geneva,TRUE
+2026-11-27,Glen Mills,TRUE
+2026-11-27,Grafton Family Eye Care,TRUE
+2026-11-27,Hebron,FALSE
+2026-11-27,Irving,TRUE
+2026-11-27,Lake Mills,TRUE
+2026-11-27,Lancaster,TRUE
+2026-11-27,Larned Eye Health,TRUE
+2026-11-27,Longmont,TRUE
+2026-11-27,Madison,TRUE
+2026-11-27,Maple Grove,TRUE
+2026-11-27,McConnelsville,TRUE
+2026-11-27,Mitchell,TRUE
+2026-11-27,Naperville,TRUE
+2026-11-27,New Holstein Family Eye Care (Churned),FALSE
+2026-11-27,Omaha,TRUE
+2026-11-27,Orange City,TRUE
+2026-11-27,Orrville,TRUE
+2026-11-27,Park Hills,TRUE
+2026-11-27,Princeton,TRUE
+2026-11-27,Prosper,TRUE
+2026-11-27,Sheboygan Family Eye Care,TRUE
+2026-11-27,Tooele,TRUE
+2026-11-27,Tulsa,TRUE
+2026-11-27,Vision Source Atwood,FALSE
+2026-11-27,Vision Source Burlington,FALSE
+2026-11-27,Vision Source Colby,FALSE
+2026-11-27,Vision Source Eye Center of the Triad Greensboro (Churned),FALSE
+2026-11-27,Vision Source Eye Center of the Triad Oak Ridge (Churned),FALSE
+2026-11-27,Vision Source Goodland,FALSE
+2026-11-27,Vision Source Junction City,TRUE
+2026-11-27,Vision Source Manhattan (Churned),FALSE
+2026-11-27,Vision Source Oakley,FALSE
+2026-11-27,Vision Source St Francis,FALSE
+2026-11-27,Vision Source Wamego,TRUE
+2026-11-27,Vision Source Wray,FALSE
+2026-11-27,Vision Source Yuma,FALSE
+2026-11-27,WVEA,TRUE
+2026-11-27,Waupun,TRUE
+2026-11-27,Wheaton,TRUE
+2026-11-27,Woodridge,TRUE
