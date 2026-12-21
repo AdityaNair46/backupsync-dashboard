@@ -21,7 +21,6 @@ date,location,completed
 2026-06-17,Geneva,FALSE
 2026-06-17,Glen Mills,TRUE
 2026-06-17,Grafton Family Eye Care,TRUE
-2026-06-17,Hebron,TRUE
 2026-06-17,Irving,TRUE
 2026-06-17,Lake Mills,TRUE
 2026-06-17,Lancaster,TRUE
@@ -32,6 +31,7 @@ date,location,completed
 2026-06-17,McConnelsville,FALSE
 2026-06-17,Mitchell,TRUE
 2026-06-17,Naperville,FALSE
+2026-06-17,New Holstein Family Eye Care,TRUE
 2026-06-17,New Holstein Family Eye Care (Churned),TRUE
 2026-06-17,Omaha,TRUE
 2026-06-17,Orange City,TRUE
@@ -81,7 +81,6 @@ date,location,completed
 2026-06-18,Geneva,FALSE
 2026-06-18,Glen Mills,TRUE
 2026-06-18,Grafton Family Eye Care,TRUE
-2026-06-18,Hebron,TRUE
 2026-06-18,Irving,TRUE
 2026-06-18,Lake Mills,TRUE
 2026-06-18,Lancaster,TRUE
@@ -92,6 +91,7 @@ date,location,completed
 2026-06-18,McConnelsville,FALSE
 2026-06-18,Mitchell,TRUE
 2026-06-18,Naperville,FALSE
+2026-06-18,New Holstein Family Eye Care,TRUE
 2026-06-18,New Holstein Family Eye Care (Churned),TRUE
 2026-06-18,Omaha,TRUE
 2026-06-18,Orange City,TRUE
@@ -141,7 +141,6 @@ date,location,completed
 2026-06-19,Geneva,FALSE
 2026-06-19,Glen Mills,TRUE
 2026-06-19,Grafton Family Eye Care,TRUE
-2026-06-19,Hebron,TRUE
 2026-06-19,Irving,TRUE
 2026-06-19,Lake Mills,TRUE
 2026-06-19,Lancaster,TRUE
@@ -152,6 +151,7 @@ date,location,completed
 2026-06-19,McConnelsville,FALSE
 2026-06-19,Mitchell,TRUE
 2026-06-19,Naperville,FALSE
+2026-06-19,New Holstein Family Eye Care,TRUE
 2026-06-19,New Holstein Family Eye Care (Churned),TRUE
 2026-06-19,Omaha,TRUE
 2026-06-19,Orange City,TRUE
@@ -201,7 +201,6 @@ date,location,completed
 2026-06-20,Geneva,FALSE
 2026-06-20,Glen Mills,TRUE
 2026-06-20,Grafton Family Eye Care,TRUE
-2026-06-20,Hebron,TRUE
 2026-06-20,Irving,TRUE
 2026-06-20,Lake Mills,TRUE
 2026-06-20,Lancaster,TRUE
@@ -212,6 +211,7 @@ date,location,completed
 2026-06-20,McConnelsville,FALSE
 2026-06-20,Mitchell,TRUE
 2026-06-20,Naperville,FALSE
+2026-06-20,New Holstein Family Eye Care,TRUE
 2026-06-20,New Holstein Family Eye Care (Churned),TRUE
 2026-06-20,Omaha,TRUE
 2026-06-20,Orange City,TRUE
@@ -261,7 +261,6 @@ date,location,completed
 2026-06-21,Geneva,FALSE
 2026-06-21,Glen Mills,TRUE
 2026-06-21,Grafton Family Eye Care,TRUE
-2026-06-21,Hebron,TRUE
 2026-06-21,Irving,TRUE
 2026-06-21,Lake Mills,TRUE
 2026-06-21,Lancaster,TRUE
@@ -272,6 +271,7 @@ date,location,completed
 2026-06-21,McConnelsville,FALSE
 2026-06-21,Mitchell,TRUE
 2026-06-21,Naperville,FALSE
+2026-06-21,New Holstein Family Eye Care,TRUE
 2026-06-21,New Holstein Family Eye Care (Churned),TRUE
 2026-06-21,Omaha,TRUE
 2026-06-21,Orange City,TRUE
@@ -321,7 +321,6 @@ date,location,completed
 2026-06-22,Geneva,FALSE
 2026-06-22,Glen Mills,TRUE
 2026-06-22,Grafton Family Eye Care,TRUE
-2026-06-22,Hebron,TRUE
 2026-06-22,Irving,TRUE
 2026-06-22,Lake Mills,TRUE
 2026-06-22,Lancaster,TRUE
@@ -332,6 +331,7 @@ date,location,completed
 2026-06-22,McConnelsville,FALSE
 2026-06-22,Mitchell,TRUE
 2026-06-22,Naperville,FALSE
+2026-06-22,New Holstein Family Eye Care,TRUE
 2026-06-22,New Holstein Family Eye Care (Churned),TRUE
 2026-06-22,Omaha,TRUE
 2026-06-22,Orange City,TRUE
@@ -381,7 +381,6 @@ date,location,completed
 2026-06-23,Geneva,FALSE
 2026-06-23,Glen Mills,TRUE
 2026-06-23,Grafton Family Eye Care,TRUE
-2026-06-23,Hebron,TRUE
 2026-06-23,Irving,TRUE
 2026-06-23,Lake Mills,TRUE
 2026-06-23,Lancaster,TRUE
@@ -392,6 +391,7 @@ date,location,completed
 2026-06-23,McConnelsville,FALSE
 2026-06-23,Mitchell,TRUE
 2026-06-23,Naperville,FALSE
+2026-06-23,New Holstein Family Eye Care,TRUE
 2026-06-23,New Holstein Family Eye Care (Churned),TRUE
 2026-06-23,Omaha,TRUE
 2026-06-23,Orange City,TRUE
@@ -441,7 +441,6 @@ date,location,completed
 2026-06-24,Geneva,FALSE
 2026-06-24,Glen Mills,TRUE
 2026-06-24,Grafton Family Eye Care,TRUE
-2026-06-24,Hebron,TRUE
 2026-06-24,Irving,TRUE
 2026-06-24,Lake Mills,TRUE
 2026-06-24,Lancaster,TRUE
@@ -452,6 +451,7 @@ date,location,completed
 2026-06-24,McConnelsville,FALSE
 2026-06-24,Mitchell,TRUE
 2026-06-24,Naperville,FALSE
+2026-06-24,New Holstein Family Eye Care,TRUE
 2026-06-24,New Holstein Family Eye Care (Churned),TRUE
 2026-06-24,Omaha,TRUE
 2026-06-24,Orange City,TRUE
@@ -501,7 +501,6 @@ date,location,completed
 2026-06-25,Geneva,FALSE
 2026-06-25,Glen Mills,TRUE
 2026-06-25,Grafton Family Eye Care,TRUE
-2026-06-25,Hebron,TRUE
 2026-06-25,Irving,TRUE
 2026-06-25,Lake Mills,TRUE
 2026-06-25,Lancaster,TRUE
@@ -512,6 +511,7 @@ date,location,completed
 2026-06-25,McConnelsville,FALSE
 2026-06-25,Mitchell,TRUE
 2026-06-25,Naperville,FALSE
+2026-06-25,New Holstein Family Eye Care,TRUE
 2026-06-25,New Holstein Family Eye Care (Churned),TRUE
 2026-06-25,Omaha,TRUE
 2026-06-25,Orange City,TRUE
@@ -561,7 +561,6 @@ date,location,completed
 2026-06-26,Geneva,FALSE
 2026-06-26,Glen Mills,TRUE
 2026-06-26,Grafton Family Eye Care,TRUE
-2026-06-26,Hebron,TRUE
 2026-06-26,Irving,TRUE
 2026-06-26,Lake Mills,TRUE
 2026-06-26,Lancaster,TRUE
@@ -572,6 +571,7 @@ date,location,completed
 2026-06-26,McConnelsville,FALSE
 2026-06-26,Mitchell,TRUE
 2026-06-26,Naperville,FALSE
+2026-06-26,New Holstein Family Eye Care,TRUE
 2026-06-26,New Holstein Family Eye Care (Churned),TRUE
 2026-06-26,Omaha,TRUE
 2026-06-26,Orange City,TRUE
@@ -621,7 +621,6 @@ date,location,completed
 2026-06-27,Geneva,FALSE
 2026-06-27,Glen Mills,TRUE
 2026-06-27,Grafton Family Eye Care,TRUE
-2026-06-27,Hebron,TRUE
 2026-06-27,Irving,TRUE
 2026-06-27,Lake Mills,TRUE
 2026-06-27,Lancaster,TRUE
@@ -632,6 +631,7 @@ date,location,completed
 2026-06-27,McConnelsville,FALSE
 2026-06-27,Mitchell,TRUE
 2026-06-27,Naperville,FALSE
+2026-06-27,New Holstein Family Eye Care,TRUE
 2026-06-27,New Holstein Family Eye Care (Churned),TRUE
 2026-06-27,Omaha,TRUE
 2026-06-27,Orange City,TRUE
@@ -681,7 +681,6 @@ date,location,completed
 2026-06-28,Geneva,FALSE
 2026-06-28,Glen Mills,TRUE
 2026-06-28,Grafton Family Eye Care,FALSE
-2026-06-28,Hebron,TRUE
 2026-06-28,Irving,TRUE
 2026-06-28,Lake Mills,TRUE
 2026-06-28,Lancaster,TRUE
@@ -692,6 +691,7 @@ date,location,completed
 2026-06-28,McConnelsville,FALSE
 2026-06-28,Mitchell,TRUE
 2026-06-28,Naperville,FALSE
+2026-06-28,New Holstein Family Eye Care,TRUE
 2026-06-28,New Holstein Family Eye Care (Churned),FALSE
 2026-06-28,Omaha,TRUE
 2026-06-28,Orange City,TRUE
@@ -741,7 +741,6 @@ date,location,completed
 2026-06-29,Geneva,FALSE
 2026-06-29,Glen Mills,TRUE
 2026-06-29,Grafton Family Eye Care,TRUE
-2026-06-29,Hebron,TRUE
 2026-06-29,Irving,TRUE
 2026-06-29,Lake Mills,TRUE
 2026-06-29,Lancaster,TRUE
@@ -752,6 +751,7 @@ date,location,completed
 2026-06-29,McConnelsville,FALSE
 2026-06-29,Mitchell,TRUE
 2026-06-29,Naperville,FALSE
+2026-06-29,New Holstein Family Eye Care,TRUE
 2026-06-29,New Holstein Family Eye Care (Churned),TRUE
 2026-06-29,Omaha,TRUE
 2026-06-29,Orange City,TRUE
@@ -801,7 +801,6 @@ date,location,completed
 2026-06-30,Geneva,FALSE
 2026-06-30,Glen Mills,TRUE
 2026-06-30,Grafton Family Eye Care,TRUE
-2026-06-30,Hebron,TRUE
 2026-06-30,Irving,TRUE
 2026-06-30,Lake Mills,FALSE
 2026-06-30,Lancaster,TRUE
@@ -812,6 +811,7 @@ date,location,completed
 2026-06-30,McConnelsville,FALSE
 2026-06-30,Mitchell,TRUE
 2026-06-30,Naperville,FALSE
+2026-06-30,New Holstein Family Eye Care,TRUE
 2026-06-30,New Holstein Family Eye Care (Churned),TRUE
 2026-06-30,Omaha,FALSE
 2026-06-30,Orange City,TRUE
@@ -861,7 +861,6 @@ date,location,completed
 2026-07-01,Geneva,FALSE
 2026-07-01,Glen Mills,FALSE
 2026-07-01,Grafton Family Eye Care,FALSE
-2026-07-01,Hebron,TRUE
 2026-07-01,Irving,TRUE
 2026-07-01,Lake Mills,FALSE
 2026-07-01,Lancaster,FALSE
@@ -872,6 +871,7 @@ date,location,completed
 2026-07-01,McConnelsville,FALSE
 2026-07-01,Mitchell,FALSE
 2026-07-01,Naperville,FALSE
+2026-07-01,New Holstein Family Eye Care,TRUE
 2026-07-01,New Holstein Family Eye Care (Churned),FALSE
 2026-07-01,Omaha,TRUE
 2026-07-01,Orange City,TRUE
@@ -921,7 +921,6 @@ date,location,completed
 2026-07-02,Geneva,FALSE
 2026-07-02,Glen Mills,TRUE
 2026-07-02,Grafton Family Eye Care,TRUE
-2026-07-02,Hebron,FALSE
 2026-07-02,Irving,TRUE
 2026-07-02,Lake Mills,TRUE
 2026-07-02,Lancaster,TRUE
@@ -932,6 +931,7 @@ date,location,completed
 2026-07-02,McConnelsville,FALSE
 2026-07-02,Mitchell,TRUE
 2026-07-02,Naperville,FALSE
+2026-07-02,New Holstein Family Eye Care,FALSE
 2026-07-02,New Holstein Family Eye Care (Churned),TRUE
 2026-07-02,Omaha,TRUE
 2026-07-02,Orange City,TRUE
@@ -981,7 +981,6 @@ date,location,completed
 2026-07-03,Geneva,FALSE
 2026-07-03,Glen Mills,TRUE
 2026-07-03,Grafton Family Eye Care,TRUE
-2026-07-03,Hebron,TRUE
 2026-07-03,Irving,TRUE
 2026-07-03,Lake Mills,TRUE
 2026-07-03,Lancaster,TRUE
@@ -992,6 +991,7 @@ date,location,completed
 2026-07-03,McConnelsville,FALSE
 2026-07-03,Mitchell,TRUE
 2026-07-03,Naperville,FALSE
+2026-07-03,New Holstein Family Eye Care,TRUE
 2026-07-03,New Holstein Family Eye Care (Churned),TRUE
 2026-07-03,Omaha,TRUE
 2026-07-03,Orange City,TRUE
@@ -1041,7 +1041,6 @@ date,location,completed
 2026-07-04,Geneva,FALSE
 2026-07-04,Glen Mills,TRUE
 2026-07-04,Grafton Family Eye Care,TRUE
-2026-07-04,Hebron,TRUE
 2026-07-04,Irving,TRUE
 2026-07-04,Lake Mills,TRUE
 2026-07-04,Lancaster,TRUE
@@ -1052,6 +1051,7 @@ date,location,completed
 2026-07-04,McConnelsville,FALSE
 2026-07-04,Mitchell,TRUE
 2026-07-04,Naperville,FALSE
+2026-07-04,New Holstein Family Eye Care,TRUE
 2026-07-04,New Holstein Family Eye Care (Churned),TRUE
 2026-07-04,Omaha,TRUE
 2026-07-04,Orange City,TRUE
@@ -1101,7 +1101,6 @@ date,location,completed
 2026-07-05,Geneva,FALSE
 2026-07-05,Glen Mills,TRUE
 2026-07-05,Grafton Family Eye Care,TRUE
-2026-07-05,Hebron,TRUE
 2026-07-05,Irving,TRUE
 2026-07-05,Lake Mills,TRUE
 2026-07-05,Lancaster,TRUE
@@ -1112,6 +1111,7 @@ date,location,completed
 2026-07-05,McConnelsville,FALSE
 2026-07-05,Mitchell,TRUE
 2026-07-05,Naperville,FALSE
+2026-07-05,New Holstein Family Eye Care,TRUE
 2026-07-05,New Holstein Family Eye Care (Churned),TRUE
 2026-07-05,Omaha,TRUE
 2026-07-05,Orange City,TRUE
@@ -1161,7 +1161,6 @@ date,location,completed
 2026-07-06,Geneva,FALSE
 2026-07-06,Glen Mills,TRUE
 2026-07-06,Grafton Family Eye Care,TRUE
-2026-07-06,Hebron,TRUE
 2026-07-06,Irving,TRUE
 2026-07-06,Lake Mills,TRUE
 2026-07-06,Lancaster,TRUE
@@ -1172,6 +1171,7 @@ date,location,completed
 2026-07-06,McConnelsville,FALSE
 2026-07-06,Mitchell,TRUE
 2026-07-06,Naperville,FALSE
+2026-07-06,New Holstein Family Eye Care,TRUE
 2026-07-06,New Holstein Family Eye Care (Churned),TRUE
 2026-07-06,Omaha,TRUE
 2026-07-06,Orange City,TRUE
@@ -1221,7 +1221,6 @@ date,location,completed
 2026-07-07,Geneva,FALSE
 2026-07-07,Glen Mills,TRUE
 2026-07-07,Grafton Family Eye Care,TRUE
-2026-07-07,Hebron,TRUE
 2026-07-07,Irving,TRUE
 2026-07-07,Lake Mills,TRUE
 2026-07-07,Lancaster,FALSE
@@ -1232,6 +1231,7 @@ date,location,completed
 2026-07-07,McConnelsville,FALSE
 2026-07-07,Mitchell,TRUE
 2026-07-07,Naperville,FALSE
+2026-07-07,New Holstein Family Eye Care,TRUE
 2026-07-07,New Holstein Family Eye Care (Churned),TRUE
 2026-07-07,Omaha,TRUE
 2026-07-07,Orange City,TRUE
@@ -1281,7 +1281,6 @@ date,location,completed
 2026-07-08,Geneva,FALSE
 2026-07-08,Glen Mills,TRUE
 2026-07-08,Grafton Family Eye Care,FALSE
-2026-07-08,Hebron,TRUE
 2026-07-08,Irving,TRUE
 2026-07-08,Lake Mills,FALSE
 2026-07-08,Lancaster,TRUE
@@ -1292,6 +1291,7 @@ date,location,completed
 2026-07-08,McConnelsville,FALSE
 2026-07-08,Mitchell,TRUE
 2026-07-08,Naperville,FALSE
+2026-07-08,New Holstein Family Eye Care,TRUE
 2026-07-08,New Holstein Family Eye Care (Churned),TRUE
 2026-07-08,Omaha,TRUE
 2026-07-08,Orange City,TRUE
@@ -1341,7 +1341,6 @@ date,location,completed
 2026-07-09,Geneva,FALSE
 2026-07-09,Glen Mills,TRUE
 2026-07-09,Grafton Family Eye Care,TRUE
-2026-07-09,Hebron,TRUE
 2026-07-09,Irving,TRUE
 2026-07-09,Lake Mills,TRUE
 2026-07-09,Lancaster,TRUE
@@ -1352,6 +1351,7 @@ date,location,completed
 2026-07-09,McConnelsville,FALSE
 2026-07-09,Mitchell,TRUE
 2026-07-09,Naperville,FALSE
+2026-07-09,New Holstein Family Eye Care,TRUE
 2026-07-09,New Holstein Family Eye Care (Churned),TRUE
 2026-07-09,Omaha,TRUE
 2026-07-09,Orange City,TRUE
@@ -1401,7 +1401,6 @@ date,location,completed
 2026-07-10,Geneva,FALSE
 2026-07-10,Glen Mills,TRUE
 2026-07-10,Grafton Family Eye Care,TRUE
-2026-07-10,Hebron,TRUE
 2026-07-10,Irving,TRUE
 2026-07-10,Lake Mills,TRUE
 2026-07-10,Lancaster,TRUE
@@ -1412,6 +1411,7 @@ date,location,completed
 2026-07-10,McConnelsville,FALSE
 2026-07-10,Mitchell,TRUE
 2026-07-10,Naperville,FALSE
+2026-07-10,New Holstein Family Eye Care,TRUE
 2026-07-10,New Holstein Family Eye Care (Churned),TRUE
 2026-07-10,Omaha,TRUE
 2026-07-10,Orange City,TRUE
@@ -1461,7 +1461,6 @@ date,location,completed
 2026-07-11,Geneva,FALSE
 2026-07-11,Glen Mills,TRUE
 2026-07-11,Grafton Family Eye Care,TRUE
-2026-07-11,Hebron,TRUE
 2026-07-11,Irving,TRUE
 2026-07-11,Lake Mills,TRUE
 2026-07-11,Lancaster,TRUE
@@ -1472,6 +1471,7 @@ date,location,completed
 2026-07-11,McConnelsville,FALSE
 2026-07-11,Mitchell,TRUE
 2026-07-11,Naperville,FALSE
+2026-07-11,New Holstein Family Eye Care,TRUE
 2026-07-11,New Holstein Family Eye Care (Churned),TRUE
 2026-07-11,Omaha,TRUE
 2026-07-11,Orange City,TRUE
@@ -1521,7 +1521,6 @@ date,location,completed
 2026-07-12,Geneva,FALSE
 2026-07-12,Glen Mills,TRUE
 2026-07-12,Grafton Family Eye Care,TRUE
-2026-07-12,Hebron,TRUE
 2026-07-12,Irving,TRUE
 2026-07-12,Lake Mills,TRUE
 2026-07-12,Lancaster,TRUE
@@ -1532,6 +1531,7 @@ date,location,completed
 2026-07-12,McConnelsville,FALSE
 2026-07-12,Mitchell,TRUE
 2026-07-12,Naperville,FALSE
+2026-07-12,New Holstein Family Eye Care,TRUE
 2026-07-12,New Holstein Family Eye Care (Churned),TRUE
 2026-07-12,Omaha,TRUE
 2026-07-12,Orange City,TRUE
@@ -1581,7 +1581,6 @@ date,location,completed
 2026-07-13,Geneva,FALSE
 2026-07-13,Glen Mills,TRUE
 2026-07-13,Grafton Family Eye Care,TRUE
-2026-07-13,Hebron,TRUE
 2026-07-13,Irving,TRUE
 2026-07-13,Lake Mills,TRUE
 2026-07-13,Lancaster,TRUE
@@ -1592,6 +1591,7 @@ date,location,completed
 2026-07-13,McConnelsville,FALSE
 2026-07-13,Mitchell,TRUE
 2026-07-13,Naperville,FALSE
+2026-07-13,New Holstein Family Eye Care,TRUE
 2026-07-13,New Holstein Family Eye Care (Churned),TRUE
 2026-07-13,Omaha,TRUE
 2026-07-13,Orange City,TRUE
@@ -1641,7 +1641,6 @@ date,location,completed
 2026-07-14,Geneva,FALSE
 2026-07-14,Glen Mills,TRUE
 2026-07-14,Grafton Family Eye Care,TRUE
-2026-07-14,Hebron,TRUE
 2026-07-14,Irving,TRUE
 2026-07-14,Lake Mills,TRUE
 2026-07-14,Lancaster,TRUE
@@ -1652,6 +1651,7 @@ date,location,completed
 2026-07-14,McConnelsville,FALSE
 2026-07-14,Mitchell,TRUE
 2026-07-14,Naperville,FALSE
+2026-07-14,New Holstein Family Eye Care,TRUE
 2026-07-14,New Holstein Family Eye Care (Churned),TRUE
 2026-07-14,Omaha,TRUE
 2026-07-14,Orange City,TRUE
@@ -1701,7 +1701,6 @@ date,location,completed
 2026-07-15,Geneva,FALSE
 2026-07-15,Glen Mills,TRUE
 2026-07-15,Grafton Family Eye Care,TRUE
-2026-07-15,Hebron,TRUE
 2026-07-15,Irving,TRUE
 2026-07-15,Lake Mills,TRUE
 2026-07-15,Lancaster,TRUE
@@ -1712,6 +1711,7 @@ date,location,completed
 2026-07-15,McConnelsville,FALSE
 2026-07-15,Mitchell,TRUE
 2026-07-15,Naperville,FALSE
+2026-07-15,New Holstein Family Eye Care,TRUE
 2026-07-15,New Holstein Family Eye Care (Churned),TRUE
 2026-07-15,Omaha,TRUE
 2026-07-15,Orange City,TRUE
@@ -1761,7 +1761,6 @@ date,location,completed
 2026-07-16,Geneva,FALSE
 2026-07-16,Glen Mills,TRUE
 2026-07-16,Grafton Family Eye Care,TRUE
-2026-07-16,Hebron,TRUE
 2026-07-16,Irving,TRUE
 2026-07-16,Lake Mills,TRUE
 2026-07-16,Lancaster,TRUE
@@ -1772,6 +1771,7 @@ date,location,completed
 2026-07-16,McConnelsville,FALSE
 2026-07-16,Mitchell,TRUE
 2026-07-16,Naperville,FALSE
+2026-07-16,New Holstein Family Eye Care,TRUE
 2026-07-16,New Holstein Family Eye Care (Churned),TRUE
 2026-07-16,Omaha,TRUE
 2026-07-16,Orange City,TRUE
@@ -1821,7 +1821,6 @@ date,location,completed
 2026-07-17,Geneva,FALSE
 2026-07-17,Glen Mills,TRUE
 2026-07-17,Grafton Family Eye Care,TRUE
-2026-07-17,Hebron,TRUE
 2026-07-17,Irving,TRUE
 2026-07-17,Lake Mills,TRUE
 2026-07-17,Lancaster,TRUE
@@ -1832,6 +1831,7 @@ date,location,completed
 2026-07-17,McConnelsville,FALSE
 2026-07-17,Mitchell,TRUE
 2026-07-17,Naperville,FALSE
+2026-07-17,New Holstein Family Eye Care,TRUE
 2026-07-17,New Holstein Family Eye Care (Churned),TRUE
 2026-07-17,Omaha,TRUE
 2026-07-17,Orange City,TRUE
@@ -1881,7 +1881,6 @@ date,location,completed
 2026-07-18,Geneva,FALSE
 2026-07-18,Glen Mills,TRUE
 2026-07-18,Grafton Family Eye Care,TRUE
-2026-07-18,Hebron,TRUE
 2026-07-18,Irving,TRUE
 2026-07-18,Lake Mills,TRUE
 2026-07-18,Lancaster,TRUE
@@ -1892,6 +1891,7 @@ date,location,completed
 2026-07-18,McConnelsville,FALSE
 2026-07-18,Mitchell,TRUE
 2026-07-18,Naperville,FALSE
+2026-07-18,New Holstein Family Eye Care,TRUE
 2026-07-18,New Holstein Family Eye Care (Churned),TRUE
 2026-07-18,Omaha,TRUE
 2026-07-18,Orange City,TRUE
@@ -1941,7 +1941,6 @@ date,location,completed
 2026-07-19,Geneva,FALSE
 2026-07-19,Glen Mills,TRUE
 2026-07-19,Grafton Family Eye Care,TRUE
-2026-07-19,Hebron,TRUE
 2026-07-19,Irving,TRUE
 2026-07-19,Lake Mills,TRUE
 2026-07-19,Lancaster,TRUE
@@ -1952,6 +1951,7 @@ date,location,completed
 2026-07-19,McConnelsville,FALSE
 2026-07-19,Mitchell,TRUE
 2026-07-19,Naperville,FALSE
+2026-07-19,New Holstein Family Eye Care,TRUE
 2026-07-19,New Holstein Family Eye Care (Churned),TRUE
 2026-07-19,Omaha,TRUE
 2026-07-19,Orange City,TRUE
@@ -2001,7 +2001,6 @@ date,location,completed
 2026-07-20,Geneva,FALSE
 2026-07-20,Glen Mills,TRUE
 2026-07-20,Grafton Family Eye Care,TRUE
-2026-07-20,Hebron,TRUE
 2026-07-20,Irving,TRUE
 2026-07-20,Lake Mills,TRUE
 2026-07-20,Lancaster,TRUE
@@ -2012,6 +2011,7 @@ date,location,completed
 2026-07-20,McConnelsville,FALSE
 2026-07-20,Mitchell,TRUE
 2026-07-20,Naperville,FALSE
+2026-07-20,New Holstein Family Eye Care,TRUE
 2026-07-20,New Holstein Family Eye Care (Churned),TRUE
 2026-07-20,Omaha,TRUE
 2026-07-20,Orange City,TRUE
@@ -2061,7 +2061,6 @@ date,location,completed
 2026-07-21,Geneva,FALSE
 2026-07-21,Glen Mills,TRUE
 2026-07-21,Grafton Family Eye Care,TRUE
-2026-07-21,Hebron,TRUE
 2026-07-21,Irving,TRUE
 2026-07-21,Lake Mills,TRUE
 2026-07-21,Lancaster,TRUE
@@ -2072,6 +2071,7 @@ date,location,completed
 2026-07-21,McConnelsville,FALSE
 2026-07-21,Mitchell,TRUE
 2026-07-21,Naperville,FALSE
+2026-07-21,New Holstein Family Eye Care,TRUE
 2026-07-21,New Holstein Family Eye Care (Churned),TRUE
 2026-07-21,Omaha,TRUE
 2026-07-21,Orange City,TRUE
@@ -2121,7 +2121,6 @@ date,location,completed
 2026-07-22,Geneva,FALSE
 2026-07-22,Glen Mills,TRUE
 2026-07-22,Grafton Family Eye Care,TRUE
-2026-07-22,Hebron,TRUE
 2026-07-22,Irving,TRUE
 2026-07-22,Lake Mills,FALSE
 2026-07-22,Lancaster,TRUE
@@ -2132,6 +2131,7 @@ date,location,completed
 2026-07-22,McConnelsville,FALSE
 2026-07-22,Mitchell,TRUE
 2026-07-22,Naperville,FALSE
+2026-07-22,New Holstein Family Eye Care,TRUE
 2026-07-22,New Holstein Family Eye Care (Churned),TRUE
 2026-07-22,Omaha,TRUE
 2026-07-22,Orange City,TRUE
@@ -2181,7 +2181,6 @@ date,location,completed
 2026-07-23,Geneva,FALSE
 2026-07-23,Glen Mills,TRUE
 2026-07-23,Grafton Family Eye Care,TRUE
-2026-07-23,Hebron,TRUE
 2026-07-23,Irving,TRUE
 2026-07-23,Lake Mills,TRUE
 2026-07-23,Lancaster,TRUE
@@ -2192,6 +2191,7 @@ date,location,completed
 2026-07-23,McConnelsville,FALSE
 2026-07-23,Mitchell,TRUE
 2026-07-23,Naperville,FALSE
+2026-07-23,New Holstein Family Eye Care,TRUE
 2026-07-23,New Holstein Family Eye Care (Churned),FALSE
 2026-07-23,Omaha,TRUE
 2026-07-23,Orange City,TRUE
@@ -2241,7 +2241,6 @@ date,location,completed
 2026-07-24,Geneva,FALSE
 2026-07-24,Glen Mills,TRUE
 2026-07-24,Grafton Family Eye Care,TRUE
-2026-07-24,Hebron,TRUE
 2026-07-24,Irving,TRUE
 2026-07-24,Lake Mills,TRUE
 2026-07-24,Lancaster,TRUE
@@ -2252,6 +2251,7 @@ date,location,completed
 2026-07-24,McConnelsville,FALSE
 2026-07-24,Mitchell,TRUE
 2026-07-24,Naperville,FALSE
+2026-07-24,New Holstein Family Eye Care,TRUE
 2026-07-24,New Holstein Family Eye Care (Churned),TRUE
 2026-07-24,Omaha,TRUE
 2026-07-24,Orange City,TRUE
@@ -2301,7 +2301,6 @@ date,location,completed
 2026-07-25,Geneva,FALSE
 2026-07-25,Glen Mills,TRUE
 2026-07-25,Grafton Family Eye Care,TRUE
-2026-07-25,Hebron,TRUE
 2026-07-25,Irving,TRUE
 2026-07-25,Lake Mills,TRUE
 2026-07-25,Lancaster,TRUE
@@ -2312,6 +2311,7 @@ date,location,completed
 2026-07-25,McConnelsville,FALSE
 2026-07-25,Mitchell,TRUE
 2026-07-25,Naperville,FALSE
+2026-07-25,New Holstein Family Eye Care,TRUE
 2026-07-25,New Holstein Family Eye Care (Churned),TRUE
 2026-07-25,Omaha,TRUE
 2026-07-25,Orange City,TRUE
@@ -2361,7 +2361,6 @@ date,location,completed
 2026-07-26,Geneva,FALSE
 2026-07-26,Glen Mills,TRUE
 2026-07-26,Grafton Family Eye Care,TRUE
-2026-07-26,Hebron,TRUE
 2026-07-26,Irving,TRUE
 2026-07-26,Lake Mills,TRUE
 2026-07-26,Lancaster,TRUE
@@ -2372,6 +2371,7 @@ date,location,completed
 2026-07-26,McConnelsville,FALSE
 2026-07-26,Mitchell,TRUE
 2026-07-26,Naperville,FALSE
+2026-07-26,New Holstein Family Eye Care,TRUE
 2026-07-26,New Holstein Family Eye Care (Churned),TRUE
 2026-07-26,Omaha,TRUE
 2026-07-26,Orange City,TRUE
@@ -2421,7 +2421,6 @@ date,location,completed
 2026-07-27,Geneva,FALSE
 2026-07-27,Glen Mills,TRUE
 2026-07-27,Grafton Family Eye Care,TRUE
-2026-07-27,Hebron,TRUE
 2026-07-27,Irving,TRUE
 2026-07-27,Lake Mills,TRUE
 2026-07-27,Lancaster,TRUE
@@ -2432,6 +2431,7 @@ date,location,completed
 2026-07-27,McConnelsville,FALSE
 2026-07-27,Mitchell,TRUE
 2026-07-27,Naperville,FALSE
+2026-07-27,New Holstein Family Eye Care,TRUE
 2026-07-27,New Holstein Family Eye Care (Churned),TRUE
 2026-07-27,Omaha,TRUE
 2026-07-27,Orange City,TRUE
@@ -2481,7 +2481,6 @@ date,location,completed
 2026-07-28,Geneva,FALSE
 2026-07-28,Glen Mills,TRUE
 2026-07-28,Grafton Family Eye Care,TRUE
-2026-07-28,Hebron,TRUE
 2026-07-28,Irving,TRUE
 2026-07-28,Lake Mills,TRUE
 2026-07-28,Lancaster,TRUE
@@ -2492,6 +2491,7 @@ date,location,completed
 2026-07-28,McConnelsville,FALSE
 2026-07-28,Mitchell,TRUE
 2026-07-28,Naperville,FALSE
+2026-07-28,New Holstein Family Eye Care,TRUE
 2026-07-28,New Holstein Family Eye Care (Churned),TRUE
 2026-07-28,Omaha,TRUE
 2026-07-28,Orange City,TRUE
@@ -2541,7 +2541,6 @@ date,location,completed
 2026-07-29,Geneva,FALSE
 2026-07-29,Glen Mills,TRUE
 2026-07-29,Grafton Family Eye Care,TRUE
-2026-07-29,Hebron,TRUE
 2026-07-29,Irving,TRUE
 2026-07-29,Lake Mills,TRUE
 2026-07-29,Lancaster,TRUE
@@ -2552,6 +2551,7 @@ date,location,completed
 2026-07-29,McConnelsville,FALSE
 2026-07-29,Mitchell,TRUE
 2026-07-29,Naperville,FALSE
+2026-07-29,New Holstein Family Eye Care,TRUE
 2026-07-29,New Holstein Family Eye Care (Churned),TRUE
 2026-07-29,Omaha,TRUE
 2026-07-29,Orange City,TRUE
@@ -2601,7 +2601,6 @@ date,location,completed
 2026-07-30,Geneva,FALSE
 2026-07-30,Glen Mills,TRUE
 2026-07-30,Grafton Family Eye Care,TRUE
-2026-07-30,Hebron,TRUE
 2026-07-30,Irving,TRUE
 2026-07-30,Lake Mills,TRUE
 2026-07-30,Lancaster,TRUE
@@ -2612,6 +2611,7 @@ date,location,completed
 2026-07-30,McConnelsville,FALSE
 2026-07-30,Mitchell,TRUE
 2026-07-30,Naperville,FALSE
+2026-07-30,New Holstein Family Eye Care,TRUE
 2026-07-30,New Holstein Family Eye Care (Churned),TRUE
 2026-07-30,Omaha,TRUE
 2026-07-30,Orange City,TRUE
@@ -2661,7 +2661,6 @@ date,location,completed
 2026-07-31,Geneva,FALSE
 2026-07-31,Glen Mills,TRUE
 2026-07-31,Grafton Family Eye Care,TRUE
-2026-07-31,Hebron,TRUE
 2026-07-31,Irving,TRUE
 2026-07-31,Lake Mills,TRUE
 2026-07-31,Lancaster,TRUE
@@ -2672,6 +2671,7 @@ date,location,completed
 2026-07-31,McConnelsville,FALSE
 2026-07-31,Mitchell,TRUE
 2026-07-31,Naperville,FALSE
+2026-07-31,New Holstein Family Eye Care,TRUE
 2026-07-31,New Holstein Family Eye Care (Churned),TRUE
 2026-07-31,Omaha,TRUE
 2026-07-31,Orange City,TRUE
@@ -2721,7 +2721,6 @@ date,location,completed
 2026-08-01,Geneva,FALSE
 2026-08-01,Glen Mills,TRUE
 2026-08-01,Grafton Family Eye Care,TRUE
-2026-08-01,Hebron,TRUE
 2026-08-01,Irving,TRUE
 2026-08-01,Lake Mills,TRUE
 2026-08-01,Lancaster,TRUE
@@ -2732,6 +2731,7 @@ date,location,completed
 2026-08-01,McConnelsville,FALSE
 2026-08-01,Mitchell,TRUE
 2026-08-01,Naperville,FALSE
+2026-08-01,New Holstein Family Eye Care,TRUE
 2026-08-01,New Holstein Family Eye Care (Churned),TRUE
 2026-08-01,Omaha,TRUE
 2026-08-01,Orange City,TRUE
@@ -2781,7 +2781,6 @@ date,location,completed
 2026-08-02,Geneva,FALSE
 2026-08-02,Glen Mills,TRUE
 2026-08-02,Grafton Family Eye Care,TRUE
-2026-08-02,Hebron,TRUE
 2026-08-02,Irving,TRUE
 2026-08-02,Lake Mills,TRUE
 2026-08-02,Lancaster,TRUE
@@ -2792,6 +2791,7 @@ date,location,completed
 2026-08-02,McConnelsville,FALSE
 2026-08-02,Mitchell,TRUE
 2026-08-02,Naperville,FALSE
+2026-08-02,New Holstein Family Eye Care,TRUE
 2026-08-02,New Holstein Family Eye Care (Churned),TRUE
 2026-08-02,Omaha,TRUE
 2026-08-02,Orange City,TRUE
@@ -2841,7 +2841,6 @@ date,location,completed
 2026-08-03,Geneva,FALSE
 2026-08-03,Glen Mills,TRUE
 2026-08-03,Grafton Family Eye Care,TRUE
-2026-08-03,Hebron,TRUE
 2026-08-03,Irving,TRUE
 2026-08-03,Lake Mills,TRUE
 2026-08-03,Lancaster,TRUE
@@ -2852,6 +2851,7 @@ date,location,completed
 2026-08-03,McConnelsville,FALSE
 2026-08-03,Mitchell,TRUE
 2026-08-03,Naperville,FALSE
+2026-08-03,New Holstein Family Eye Care,TRUE
 2026-08-03,New Holstein Family Eye Care (Churned),TRUE
 2026-08-03,Omaha,TRUE
 2026-08-03,Orange City,TRUE
@@ -2901,7 +2901,6 @@ date,location,completed
 2026-08-04,Geneva,FALSE
 2026-08-04,Glen Mills,TRUE
 2026-08-04,Grafton Family Eye Care,FALSE
-2026-08-04,Hebron,TRUE
 2026-08-04,Irving,TRUE
 2026-08-04,Lake Mills,TRUE
 2026-08-04,Lancaster,TRUE
@@ -2912,6 +2911,7 @@ date,location,completed
 2026-08-04,McConnelsville,FALSE
 2026-08-04,Mitchell,TRUE
 2026-08-04,Naperville,FALSE
+2026-08-04,New Holstein Family Eye Care,TRUE
 2026-08-04,New Holstein Family Eye Care (Churned),FALSE
 2026-08-04,Omaha,TRUE
 2026-08-04,Orange City,TRUE
@@ -2961,7 +2961,6 @@ date,location,completed
 2026-08-05,Geneva,FALSE
 2026-08-05,Glen Mills,TRUE
 2026-08-05,Grafton Family Eye Care,TRUE
-2026-08-05,Hebron,TRUE
 2026-08-05,Irving,TRUE
 2026-08-05,Lake Mills,TRUE
 2026-08-05,Lancaster,TRUE
@@ -2972,6 +2971,7 @@ date,location,completed
 2026-08-05,McConnelsville,FALSE
 2026-08-05,Mitchell,TRUE
 2026-08-05,Naperville,FALSE
+2026-08-05,New Holstein Family Eye Care,TRUE
 2026-08-05,New Holstein Family Eye Care (Churned),TRUE
 2026-08-05,Omaha,TRUE
 2026-08-05,Orange City,TRUE
@@ -3021,7 +3021,6 @@ date,location,completed
 2026-08-06,Geneva,FALSE
 2026-08-06,Glen Mills,TRUE
 2026-08-06,Grafton Family Eye Care,TRUE
-2026-08-06,Hebron,TRUE
 2026-08-06,Irving,TRUE
 2026-08-06,Lake Mills,TRUE
 2026-08-06,Lancaster,TRUE
@@ -3032,6 +3031,7 @@ date,location,completed
 2026-08-06,McConnelsville,FALSE
 2026-08-06,Mitchell,TRUE
 2026-08-06,Naperville,FALSE
+2026-08-06,New Holstein Family Eye Care,TRUE
 2026-08-06,New Holstein Family Eye Care (Churned),TRUE
 2026-08-06,Omaha,TRUE
 2026-08-06,Orange City,TRUE
@@ -3081,7 +3081,6 @@ date,location,completed
 2026-08-07,Geneva,FALSE
 2026-08-07,Glen Mills,TRUE
 2026-08-07,Grafton Family Eye Care,FALSE
-2026-08-07,Hebron,FALSE
 2026-08-07,Irving,FALSE
 2026-08-07,Lake Mills,FALSE
 2026-08-07,Lancaster,TRUE
@@ -3092,6 +3091,7 @@ date,location,completed
 2026-08-07,McConnelsville,FALSE
 2026-08-07,Mitchell,FALSE
 2026-08-07,Naperville,FALSE
+2026-08-07,New Holstein Family Eye Care,FALSE
 2026-08-07,New Holstein Family Eye Care (Churned),FALSE
 2026-08-07,Omaha,TRUE
 2026-08-07,Orange City,FALSE
@@ -3141,7 +3141,6 @@ date,location,completed
 2026-08-08,Geneva,FALSE
 2026-08-08,Glen Mills,TRUE
 2026-08-08,Grafton Family Eye Care,FALSE
-2026-08-08,Hebron,FALSE
 2026-08-08,Irving,FALSE
 2026-08-08,Lake Mills,FALSE
 2026-08-08,Lancaster,TRUE
@@ -3152,6 +3151,7 @@ date,location,completed
 2026-08-08,McConnelsville,FALSE
 2026-08-08,Mitchell,FALSE
 2026-08-08,Naperville,FALSE
+2026-08-08,New Holstein Family Eye Care,FALSE
 2026-08-08,New Holstein Family Eye Care (Churned),FALSE
 2026-08-08,Omaha,TRUE
 2026-08-08,Orange City,FALSE
@@ -3201,7 +3201,6 @@ date,location,completed
 2026-08-09,Geneva,FALSE
 2026-08-09,Glen Mills,TRUE
 2026-08-09,Grafton Family Eye Care,FALSE
-2026-08-09,Hebron,FALSE
 2026-08-09,Irving,FALSE
 2026-08-09,Lake Mills,FALSE
 2026-08-09,Lancaster,TRUE
@@ -3212,6 +3211,7 @@ date,location,completed
 2026-08-09,McConnelsville,FALSE
 2026-08-09,Mitchell,FALSE
 2026-08-09,Naperville,FALSE
+2026-08-09,New Holstein Family Eye Care,FALSE
 2026-08-09,New Holstein Family Eye Care (Churned),FALSE
 2026-08-09,Omaha,TRUE
 2026-08-09,Orange City,FALSE
@@ -3261,7 +3261,6 @@ date,location,completed
 2026-08-10,Geneva,FALSE
 2026-08-10,Glen Mills,TRUE
 2026-08-10,Grafton Family Eye Care,FALSE
-2026-08-10,Hebron,FALSE
 2026-08-10,Irving,FALSE
 2026-08-10,Lake Mills,FALSE
 2026-08-10,Lancaster,TRUE
@@ -3272,6 +3271,7 @@ date,location,completed
 2026-08-10,McConnelsville,FALSE
 2026-08-10,Mitchell,FALSE
 2026-08-10,Naperville,FALSE
+2026-08-10,New Holstein Family Eye Care,FALSE
 2026-08-10,New Holstein Family Eye Care (Churned),FALSE
 2026-08-10,Omaha,TRUE
 2026-08-10,Orange City,TRUE
@@ -3321,7 +3321,6 @@ date,location,completed
 2026-08-11,Geneva,FALSE
 2026-08-11,Glen Mills,FALSE
 2026-08-11,Grafton Family Eye Care,TRUE
-2026-08-11,Hebron,TRUE
 2026-08-11,Irving,TRUE
 2026-08-11,Lake Mills,TRUE
 2026-08-11,Lancaster,TRUE
@@ -3332,6 +3331,7 @@ date,location,completed
 2026-08-11,McConnelsville,FALSE
 2026-08-11,Mitchell,TRUE
 2026-08-11,Naperville,FALSE
+2026-08-11,New Holstein Family Eye Care,TRUE
 2026-08-11,New Holstein Family Eye Care (Churned),TRUE
 2026-08-11,Omaha,TRUE
 2026-08-11,Orange City,TRUE
@@ -3381,7 +3381,6 @@ date,location,completed
 2026-08-12,Geneva,FALSE
 2026-08-12,Glen Mills,TRUE
 2026-08-12,Grafton Family Eye Care,TRUE
-2026-08-12,Hebron,TRUE
 2026-08-12,Irving,TRUE
 2026-08-12,Lake Mills,TRUE
 2026-08-12,Lancaster,TRUE
@@ -3392,6 +3391,7 @@ date,location,completed
 2026-08-12,McConnelsville,FALSE
 2026-08-12,Mitchell,TRUE
 2026-08-12,Naperville,FALSE
+2026-08-12,New Holstein Family Eye Care,TRUE
 2026-08-12,New Holstein Family Eye Care (Churned),TRUE
 2026-08-12,Omaha,TRUE
 2026-08-12,Orange City,TRUE
@@ -3441,7 +3441,6 @@ date,location,completed
 2026-08-13,Geneva,TRUE
 2026-08-13,Glen Mills,TRUE
 2026-08-13,Grafton Family Eye Care,TRUE
-2026-08-13,Hebron,TRUE
 2026-08-13,Irving,TRUE
 2026-08-13,Lake Mills,TRUE
 2026-08-13,Lancaster,TRUE
@@ -3452,6 +3451,7 @@ date,location,completed
 2026-08-13,McConnelsville,FALSE
 2026-08-13,Mitchell,TRUE
 2026-08-13,Naperville,TRUE
+2026-08-13,New Holstein Family Eye Care,TRUE
 2026-08-13,New Holstein Family Eye Care (Churned),TRUE
 2026-08-13,Omaha,TRUE
 2026-08-13,Orange City,TRUE
@@ -3501,7 +3501,6 @@ date,location,completed
 2026-08-14,Geneva,TRUE
 2026-08-14,Glen Mills,TRUE
 2026-08-14,Grafton Family Eye Care,TRUE
-2026-08-14,Hebron,TRUE
 2026-08-14,Irving,TRUE
 2026-08-14,Lake Mills,TRUE
 2026-08-14,Lancaster,TRUE
@@ -3512,6 +3511,7 @@ date,location,completed
 2026-08-14,McConnelsville,FALSE
 2026-08-14,Mitchell,TRUE
 2026-08-14,Naperville,TRUE
+2026-08-14,New Holstein Family Eye Care,TRUE
 2026-08-14,New Holstein Family Eye Care (Churned),TRUE
 2026-08-14,Omaha,TRUE
 2026-08-14,Orange City,TRUE
@@ -3561,7 +3561,6 @@ date,location,completed
 2026-08-15,Geneva,TRUE
 2026-08-15,Glen Mills,TRUE
 2026-08-15,Grafton Family Eye Care,TRUE
-2026-08-15,Hebron,TRUE
 2026-08-15,Irving,TRUE
 2026-08-15,Lake Mills,TRUE
 2026-08-15,Lancaster,TRUE
@@ -3572,6 +3571,7 @@ date,location,completed
 2026-08-15,McConnelsville,FALSE
 2026-08-15,Mitchell,TRUE
 2026-08-15,Naperville,TRUE
+2026-08-15,New Holstein Family Eye Care,TRUE
 2026-08-15,New Holstein Family Eye Care (Churned),TRUE
 2026-08-15,Omaha,TRUE
 2026-08-15,Orange City,TRUE
@@ -3621,7 +3621,6 @@ date,location,completed
 2026-08-16,Geneva,TRUE
 2026-08-16,Glen Mills,TRUE
 2026-08-16,Grafton Family Eye Care,TRUE
-2026-08-16,Hebron,TRUE
 2026-08-16,Irving,TRUE
 2026-08-16,Lake Mills,TRUE
 2026-08-16,Lancaster,TRUE
@@ -3632,6 +3631,7 @@ date,location,completed
 2026-08-16,McConnelsville,FALSE
 2026-08-16,Mitchell,TRUE
 2026-08-16,Naperville,TRUE
+2026-08-16,New Holstein Family Eye Care,TRUE
 2026-08-16,New Holstein Family Eye Care (Churned),TRUE
 2026-08-16,Omaha,TRUE
 2026-08-16,Orange City,TRUE
@@ -3681,7 +3681,6 @@ date,location,completed
 2026-08-17,Geneva,TRUE
 2026-08-17,Glen Mills,TRUE
 2026-08-17,Grafton Family Eye Care,TRUE
-2026-08-17,Hebron,TRUE
 2026-08-17,Irving,TRUE
 2026-08-17,Lake Mills,TRUE
 2026-08-17,Lancaster,TRUE
@@ -3692,6 +3691,7 @@ date,location,completed
 2026-08-17,McConnelsville,FALSE
 2026-08-17,Mitchell,TRUE
 2026-08-17,Naperville,TRUE
+2026-08-17,New Holstein Family Eye Care,TRUE
 2026-08-17,New Holstein Family Eye Care (Churned),TRUE
 2026-08-17,Omaha,TRUE
 2026-08-17,Orange City,TRUE
@@ -3741,7 +3741,6 @@ date,location,completed
 2026-08-18,Geneva,TRUE
 2026-08-18,Glen Mills,TRUE
 2026-08-18,Grafton Family Eye Care,TRUE
-2026-08-18,Hebron,TRUE
 2026-08-18,Irving,TRUE
 2026-08-18,Lake Mills,TRUE
 2026-08-18,Lancaster,TRUE
@@ -3752,6 +3751,7 @@ date,location,completed
 2026-08-18,McConnelsville,FALSE
 2026-08-18,Mitchell,TRUE
 2026-08-18,Naperville,TRUE
+2026-08-18,New Holstein Family Eye Care,TRUE
 2026-08-18,New Holstein Family Eye Care (Churned),TRUE
 2026-08-18,Omaha,TRUE
 2026-08-18,Orange City,TRUE
@@ -3801,7 +3801,6 @@ date,location,completed
 2026-08-19,Geneva,TRUE
 2026-08-19,Glen Mills,TRUE
 2026-08-19,Grafton Family Eye Care,TRUE
-2026-08-19,Hebron,TRUE
 2026-08-19,Irving,TRUE
 2026-08-19,Lake Mills,TRUE
 2026-08-19,Lancaster,TRUE
@@ -3812,6 +3811,7 @@ date,location,completed
 2026-08-19,McConnelsville,FALSE
 2026-08-19,Mitchell,TRUE
 2026-08-19,Naperville,TRUE
+2026-08-19,New Holstein Family Eye Care,TRUE
 2026-08-19,New Holstein Family Eye Care (Churned),TRUE
 2026-08-19,Omaha,TRUE
 2026-08-19,Orange City,TRUE
@@ -3861,7 +3861,6 @@ date,location,completed
 2026-08-20,Geneva,FALSE
 2026-08-20,Glen Mills,FALSE
 2026-08-20,Grafton Family Eye Care,FALSE
-2026-08-20,Hebron,FALSE
 2026-08-20,Irving,FALSE
 2026-08-20,Lake Mills,FALSE
 2026-08-20,Lancaster,FALSE
@@ -3872,6 +3871,7 @@ date,location,completed
 2026-08-20,McConnelsville,FALSE
 2026-08-20,Mitchell,FALSE
 2026-08-20,Naperville,FALSE
+2026-08-20,New Holstein Family Eye Care,FALSE
 2026-08-20,New Holstein Family Eye Care (Churned),FALSE
 2026-08-20,Omaha,FALSE
 2026-08-20,Orange City,FALSE
@@ -3921,7 +3921,6 @@ date,location,completed
 2026-08-21,Geneva,TRUE
 2026-08-21,Glen Mills,TRUE
 2026-08-21,Grafton Family Eye Care,TRUE
-2026-08-21,Hebron,TRUE
 2026-08-21,Irving,TRUE
 2026-08-21,Lake Mills,TRUE
 2026-08-21,Lancaster,TRUE
@@ -3932,6 +3931,7 @@ date,location,completed
 2026-08-21,McConnelsville,FALSE
 2026-08-21,Mitchell,TRUE
 2026-08-21,Naperville,TRUE
+2026-08-21,New Holstein Family Eye Care,TRUE
 2026-08-21,New Holstein Family Eye Care (Churned),TRUE
 2026-08-21,Omaha,TRUE
 2026-08-21,Orange City,TRUE
@@ -3981,7 +3981,6 @@ date,location,completed
 2026-08-22,Geneva,TRUE
 2026-08-22,Glen Mills,TRUE
 2026-08-22,Grafton Family Eye Care,TRUE
-2026-08-22,Hebron,TRUE
 2026-08-22,Irving,TRUE
 2026-08-22,Lake Mills,TRUE
 2026-08-22,Lancaster,TRUE
@@ -3992,6 +3991,7 @@ date,location,completed
 2026-08-22,McConnelsville,FALSE
 2026-08-22,Mitchell,TRUE
 2026-08-22,Naperville,TRUE
+2026-08-22,New Holstein Family Eye Care,TRUE
 2026-08-22,New Holstein Family Eye Care (Churned),TRUE
 2026-08-22,Omaha,TRUE
 2026-08-22,Orange City,TRUE
@@ -4041,7 +4041,6 @@ date,location,completed
 2026-08-23,Geneva,TRUE
 2026-08-23,Glen Mills,TRUE
 2026-08-23,Grafton Family Eye Care,TRUE
-2026-08-23,Hebron,TRUE
 2026-08-23,Irving,TRUE
 2026-08-23,Lake Mills,TRUE
 2026-08-23,Lancaster,TRUE
@@ -4052,6 +4051,7 @@ date,location,completed
 2026-08-23,McConnelsville,FALSE
 2026-08-23,Mitchell,TRUE
 2026-08-23,Naperville,TRUE
+2026-08-23,New Holstein Family Eye Care,TRUE
 2026-08-23,New Holstein Family Eye Care (Churned),TRUE
 2026-08-23,Omaha,TRUE
 2026-08-23,Orange City,TRUE
@@ -4101,7 +4101,6 @@ date,location,completed
 2026-08-24,Geneva,TRUE
 2026-08-24,Glen Mills,TRUE
 2026-08-24,Grafton Family Eye Care,FALSE
-2026-08-24,Hebron,TRUE
 2026-08-24,Irving,TRUE
 2026-08-24,Lake Mills,TRUE
 2026-08-24,Lancaster,TRUE
@@ -4112,6 +4111,7 @@ date,location,completed
 2026-08-24,McConnelsville,FALSE
 2026-08-24,Mitchell,TRUE
 2026-08-24,Naperville,TRUE
+2026-08-24,New Holstein Family Eye Care,TRUE
 2026-08-24,New Holstein Family Eye Care (Churned),FALSE
 2026-08-24,Omaha,TRUE
 2026-08-24,Orange City,TRUE
@@ -4161,7 +4161,6 @@ date,location,completed
 2026-08-25,Geneva,TRUE
 2026-08-25,Glen Mills,TRUE
 2026-08-25,Grafton Family Eye Care,TRUE
-2026-08-25,Hebron,TRUE
 2026-08-25,Irving,TRUE
 2026-08-25,Lake Mills,TRUE
 2026-08-25,Lancaster,TRUE
@@ -4172,6 +4171,7 @@ date,location,completed
 2026-08-25,McConnelsville,FALSE
 2026-08-25,Mitchell,TRUE
 2026-08-25,Naperville,TRUE
+2026-08-25,New Holstein Family Eye Care,TRUE
 2026-08-25,New Holstein Family Eye Care (Churned),TRUE
 2026-08-25,Omaha,TRUE
 2026-08-25,Orange City,TRUE
@@ -4221,7 +4221,6 @@ date,location,completed
 2026-08-26,Geneva,FALSE
 2026-08-26,Glen Mills,TRUE
 2026-08-26,Grafton Family Eye Care,TRUE
-2026-08-26,Hebron,TRUE
 2026-08-26,Irving,TRUE
 2026-08-26,Lake Mills,TRUE
 2026-08-26,Lancaster,TRUE
@@ -4232,6 +4231,7 @@ date,location,completed
 2026-08-26,McConnelsville,FALSE
 2026-08-26,Mitchell,TRUE
 2026-08-26,Naperville,TRUE
+2026-08-26,New Holstein Family Eye Care,TRUE
 2026-08-26,New Holstein Family Eye Care (Churned),TRUE
 2026-08-26,Omaha,FALSE
 2026-08-26,Orange City,TRUE
@@ -4281,7 +4281,6 @@ date,location,completed
 2026-08-27,Geneva,TRUE
 2026-08-27,Glen Mills,TRUE
 2026-08-27,Grafton Family Eye Care,TRUE
-2026-08-27,Hebron,TRUE
 2026-08-27,Irving,TRUE
 2026-08-27,Lake Mills,TRUE
 2026-08-27,Lancaster,TRUE
@@ -4292,6 +4291,7 @@ date,location,completed
 2026-08-27,McConnelsville,FALSE
 2026-08-27,Mitchell,TRUE
 2026-08-27,Naperville,TRUE
+2026-08-27,New Holstein Family Eye Care,TRUE
 2026-08-27,New Holstein Family Eye Care (Churned),TRUE
 2026-08-27,Omaha,TRUE
 2026-08-27,Orange City,TRUE
@@ -4341,7 +4341,6 @@ date,location,completed
 2026-08-28,Geneva,TRUE
 2026-08-28,Glen Mills,TRUE
 2026-08-28,Grafton Family Eye Care,TRUE
-2026-08-28,Hebron,TRUE
 2026-08-28,Irving,TRUE
 2026-08-28,Lake Mills,TRUE
 2026-08-28,Lancaster,TRUE
@@ -4352,6 +4351,7 @@ date,location,completed
 2026-08-28,McConnelsville,FALSE
 2026-08-28,Mitchell,TRUE
 2026-08-28,Naperville,TRUE
+2026-08-28,New Holstein Family Eye Care,TRUE
 2026-08-28,New Holstein Family Eye Care (Churned),TRUE
 2026-08-28,Omaha,TRUE
 2026-08-28,Orange City,TRUE
@@ -4401,7 +4401,6 @@ date,location,completed
 2026-08-29,Geneva,TRUE
 2026-08-29,Glen Mills,TRUE
 2026-08-29,Grafton Family Eye Care,TRUE
-2026-08-29,Hebron,TRUE
 2026-08-29,Irving,TRUE
 2026-08-29,Lake Mills,TRUE
 2026-08-29,Lancaster,TRUE
@@ -4412,6 +4411,7 @@ date,location,completed
 2026-08-29,McConnelsville,FALSE
 2026-08-29,Mitchell,TRUE
 2026-08-29,Naperville,TRUE
+2026-08-29,New Holstein Family Eye Care,TRUE
 2026-08-29,New Holstein Family Eye Care (Churned),TRUE
 2026-08-29,Omaha,TRUE
 2026-08-29,Orange City,TRUE
@@ -4461,7 +4461,6 @@ date,location,completed
 2026-08-30,Geneva,TRUE
 2026-08-30,Glen Mills,TRUE
 2026-08-30,Grafton Family Eye Care,TRUE
-2026-08-30,Hebron,TRUE
 2026-08-30,Irving,TRUE
 2026-08-30,Lake Mills,TRUE
 2026-08-30,Lancaster,TRUE
@@ -4472,6 +4471,7 @@ date,location,completed
 2026-08-30,McConnelsville,FALSE
 2026-08-30,Mitchell,TRUE
 2026-08-30,Naperville,TRUE
+2026-08-30,New Holstein Family Eye Care,TRUE
 2026-08-30,New Holstein Family Eye Care (Churned),TRUE
 2026-08-30,Omaha,TRUE
 2026-08-30,Orange City,TRUE
@@ -4521,7 +4521,6 @@ date,location,completed
 2026-08-31,Geneva,TRUE
 2026-08-31,Glen Mills,TRUE
 2026-08-31,Grafton Family Eye Care,FALSE
-2026-08-31,Hebron,TRUE
 2026-08-31,Irving,TRUE
 2026-08-31,Lake Mills,TRUE
 2026-08-31,Lancaster,TRUE
@@ -4532,6 +4531,7 @@ date,location,completed
 2026-08-31,McConnelsville,FALSE
 2026-08-31,Mitchell,TRUE
 2026-08-31,Naperville,TRUE
+2026-08-31,New Holstein Family Eye Care,TRUE
 2026-08-31,New Holstein Family Eye Care (Churned),FALSE
 2026-08-31,Omaha,TRUE
 2026-08-31,Orange City,TRUE
@@ -4581,7 +4581,6 @@ date,location,completed
 2026-09-01,Geneva,FALSE
 2026-09-01,Glen Mills,TRUE
 2026-09-01,Grafton Family Eye Care,TRUE
-2026-09-01,Hebron,TRUE
 2026-09-01,Irving,TRUE
 2026-09-01,Lake Mills,TRUE
 2026-09-01,Lancaster,TRUE
@@ -4592,6 +4591,7 @@ date,location,completed
 2026-09-01,McConnelsville,FALSE
 2026-09-01,Mitchell,TRUE
 2026-09-01,Naperville,TRUE
+2026-09-01,New Holstein Family Eye Care,TRUE
 2026-09-01,New Holstein Family Eye Care (Churned),TRUE
 2026-09-01,Omaha,TRUE
 2026-09-01,Orange City,TRUE
@@ -4641,7 +4641,6 @@ date,location,completed
 2026-09-02,Geneva,TRUE
 2026-09-02,Glen Mills,TRUE
 2026-09-02,Grafton Family Eye Care,TRUE
-2026-09-02,Hebron,TRUE
 2026-09-02,Irving,TRUE
 2026-09-02,Lake Mills,FALSE
 2026-09-02,Lancaster,TRUE
@@ -4652,6 +4651,7 @@ date,location,completed
 2026-09-02,McConnelsville,FALSE
 2026-09-02,Mitchell,TRUE
 2026-09-02,Naperville,TRUE
+2026-09-02,New Holstein Family Eye Care,TRUE
 2026-09-02,New Holstein Family Eye Care (Churned),TRUE
 2026-09-02,Omaha,TRUE
 2026-09-02,Orange City,TRUE
@@ -4701,7 +4701,6 @@ date,location,completed
 2026-09-03,Geneva,TRUE
 2026-09-03,Glen Mills,TRUE
 2026-09-03,Grafton Family Eye Care,TRUE
-2026-09-03,Hebron,TRUE
 2026-09-03,Irving,TRUE
 2026-09-03,Lake Mills,TRUE
 2026-09-03,Lancaster,TRUE
@@ -4712,6 +4711,7 @@ date,location,completed
 2026-09-03,McConnelsville,FALSE
 2026-09-03,Mitchell,TRUE
 2026-09-03,Naperville,TRUE
+2026-09-03,New Holstein Family Eye Care,TRUE
 2026-09-03,New Holstein Family Eye Care (Churned),TRUE
 2026-09-03,Omaha,TRUE
 2026-09-03,Orange City,TRUE
@@ -4761,7 +4761,6 @@ date,location,completed
 2026-09-04,Geneva,TRUE
 2026-09-04,Glen Mills,TRUE
 2026-09-04,Grafton Family Eye Care,TRUE
-2026-09-04,Hebron,TRUE
 2026-09-04,Irving,TRUE
 2026-09-04,Lake Mills,TRUE
 2026-09-04,Lancaster,TRUE
@@ -4772,6 +4771,7 @@ date,location,completed
 2026-09-04,McConnelsville,FALSE
 2026-09-04,Mitchell,TRUE
 2026-09-04,Naperville,TRUE
+2026-09-04,New Holstein Family Eye Care,TRUE
 2026-09-04,New Holstein Family Eye Care (Churned),TRUE
 2026-09-04,Omaha,TRUE
 2026-09-04,Orange City,TRUE
@@ -4821,7 +4821,6 @@ date,location,completed
 2026-09-05,Geneva,TRUE
 2026-09-05,Glen Mills,TRUE
 2026-09-05,Grafton Family Eye Care,TRUE
-2026-09-05,Hebron,TRUE
 2026-09-05,Irving,TRUE
 2026-09-05,Lake Mills,TRUE
 2026-09-05,Lancaster,TRUE
@@ -4832,6 +4831,7 @@ date,location,completed
 2026-09-05,McConnelsville,FALSE
 2026-09-05,Mitchell,TRUE
 2026-09-05,Naperville,TRUE
+2026-09-05,New Holstein Family Eye Care,TRUE
 2026-09-05,New Holstein Family Eye Care (Churned),TRUE
 2026-09-05,Omaha,TRUE
 2026-09-05,Orange City,TRUE
@@ -4881,7 +4881,6 @@ date,location,completed
 2026-09-06,Geneva,TRUE
 2026-09-06,Glen Mills,TRUE
 2026-09-06,Grafton Family Eye Care,TRUE
-2026-09-06,Hebron,TRUE
 2026-09-06,Irving,TRUE
 2026-09-06,Lake Mills,TRUE
 2026-09-06,Lancaster,TRUE
@@ -4892,6 +4891,7 @@ date,location,completed
 2026-09-06,McConnelsville,FALSE
 2026-09-06,Mitchell,TRUE
 2026-09-06,Naperville,TRUE
+2026-09-06,New Holstein Family Eye Care,TRUE
 2026-09-06,New Holstein Family Eye Care (Churned),TRUE
 2026-09-06,Omaha,TRUE
 2026-09-06,Orange City,TRUE
@@ -4941,7 +4941,6 @@ date,location,completed
 2026-09-07,Geneva,TRUE
 2026-09-07,Glen Mills,TRUE
 2026-09-07,Grafton Family Eye Care,TRUE
-2026-09-07,Hebron,TRUE
 2026-09-07,Irving,TRUE
 2026-09-07,Lake Mills,TRUE
 2026-09-07,Lancaster,TRUE
@@ -4952,6 +4951,7 @@ date,location,completed
 2026-09-07,McConnelsville,FALSE
 2026-09-07,Mitchell,TRUE
 2026-09-07,Naperville,TRUE
+2026-09-07,New Holstein Family Eye Care,TRUE
 2026-09-07,New Holstein Family Eye Care (Churned),TRUE
 2026-09-07,Omaha,TRUE
 2026-09-07,Orange City,TRUE
@@ -5001,7 +5001,6 @@ date,location,completed
 2026-09-08,Geneva,TRUE
 2026-09-08,Glen Mills,TRUE
 2026-09-08,Grafton Family Eye Care,TRUE
-2026-09-08,Hebron,TRUE
 2026-09-08,Irving,TRUE
 2026-09-08,Lake Mills,TRUE
 2026-09-08,Lancaster,TRUE
@@ -5012,6 +5011,7 @@ date,location,completed
 2026-09-08,McConnelsville,FALSE
 2026-09-08,Mitchell,TRUE
 2026-09-08,Naperville,TRUE
+2026-09-08,New Holstein Family Eye Care,TRUE
 2026-09-08,New Holstein Family Eye Care (Churned),TRUE
 2026-09-08,Omaha,TRUE
 2026-09-08,Orange City,TRUE
@@ -5061,7 +5061,6 @@ date,location,completed
 2026-09-09,Geneva,TRUE
 2026-09-09,Glen Mills,TRUE
 2026-09-09,Grafton Family Eye Care,TRUE
-2026-09-09,Hebron,FALSE
 2026-09-09,Irving,TRUE
 2026-09-09,Lake Mills,TRUE
 2026-09-09,Lancaster,TRUE
@@ -5072,6 +5071,7 @@ date,location,completed
 2026-09-09,McConnelsville,FALSE
 2026-09-09,Mitchell,TRUE
 2026-09-09,Naperville,TRUE
+2026-09-09,New Holstein Family Eye Care,FALSE
 2026-09-09,New Holstein Family Eye Care (Churned),TRUE
 2026-09-09,Omaha,TRUE
 2026-09-09,Orange City,TRUE
@@ -5121,7 +5121,6 @@ date,location,completed
 2026-09-10,Geneva,TRUE
 2026-09-10,Glen Mills,TRUE
 2026-09-10,Grafton Family Eye Care,TRUE
-2026-09-10,Hebron,TRUE
 2026-09-10,Irving,TRUE
 2026-09-10,Lake Mills,TRUE
 2026-09-10,Lancaster,TRUE
@@ -5132,6 +5131,7 @@ date,location,completed
 2026-09-10,McConnelsville,FALSE
 2026-09-10,Mitchell,TRUE
 2026-09-10,Naperville,TRUE
+2026-09-10,New Holstein Family Eye Care,TRUE
 2026-09-10,New Holstein Family Eye Care (Churned),TRUE
 2026-09-10,Omaha,TRUE
 2026-09-10,Orange City,TRUE
@@ -5181,7 +5181,6 @@ date,location,completed
 2026-09-11,Geneva,TRUE
 2026-09-11,Glen Mills,TRUE
 2026-09-11,Grafton Family Eye Care,TRUE
-2026-09-11,Hebron,TRUE
 2026-09-11,Irving,TRUE
 2026-09-11,Lake Mills,TRUE
 2026-09-11,Lancaster,FALSE
@@ -5192,6 +5191,7 @@ date,location,completed
 2026-09-11,McConnelsville,FALSE
 2026-09-11,Mitchell,TRUE
 2026-09-11,Naperville,TRUE
+2026-09-11,New Holstein Family Eye Care,TRUE
 2026-09-11,New Holstein Family Eye Care (Churned),TRUE
 2026-09-11,Omaha,TRUE
 2026-09-11,Orange City,TRUE
@@ -5241,7 +5241,6 @@ date,location,completed
 2026-09-12,Geneva,TRUE
 2026-09-12,Glen Mills,FALSE
 2026-09-12,Grafton Family Eye Care,TRUE
-2026-09-12,Hebron,TRUE
 2026-09-12,Irving,TRUE
 2026-09-12,Lake Mills,TRUE
 2026-09-12,Lancaster,TRUE
@@ -5252,6 +5251,7 @@ date,location,completed
 2026-09-12,McConnelsville,FALSE
 2026-09-12,Mitchell,TRUE
 2026-09-12,Naperville,TRUE
+2026-09-12,New Holstein Family Eye Care,TRUE
 2026-09-12,New Holstein Family Eye Care (Churned),FALSE
 2026-09-12,Omaha,TRUE
 2026-09-12,Orange City,TRUE
@@ -5301,7 +5301,6 @@ date,location,completed
 2026-09-13,Geneva,TRUE
 2026-09-13,Glen Mills,TRUE
 2026-09-13,Grafton Family Eye Care,TRUE
-2026-09-13,Hebron,TRUE
 2026-09-13,Irving,TRUE
 2026-09-13,Lake Mills,TRUE
 2026-09-13,Lancaster,TRUE
@@ -5312,6 +5311,7 @@ date,location,completed
 2026-09-13,McConnelsville,FALSE
 2026-09-13,Mitchell,TRUE
 2026-09-13,Naperville,TRUE
+2026-09-13,New Holstein Family Eye Care,TRUE
 2026-09-13,New Holstein Family Eye Care (Churned),TRUE
 2026-09-13,Omaha,TRUE
 2026-09-13,Orange City,TRUE
@@ -5361,7 +5361,6 @@ date,location,completed
 2026-09-14,Geneva,TRUE
 2026-09-14,Glen Mills,TRUE
 2026-09-14,Grafton Family Eye Care,FALSE
-2026-09-14,Hebron,TRUE
 2026-09-14,Irving,TRUE
 2026-09-14,Lake Mills,TRUE
 2026-09-14,Lancaster,TRUE
@@ -5372,6 +5371,7 @@ date,location,completed
 2026-09-14,McConnelsville,FALSE
 2026-09-14,Mitchell,TRUE
 2026-09-14,Naperville,TRUE
+2026-09-14,New Holstein Family Eye Care,TRUE
 2026-09-14,New Holstein Family Eye Care (Churned),FALSE
 2026-09-14,Omaha,TRUE
 2026-09-14,Orange City,TRUE
@@ -5421,7 +5421,6 @@ date,location,completed
 2026-09-15,Geneva,TRUE
 2026-09-15,Glen Mills,TRUE
 2026-09-15,Grafton Family Eye Care,TRUE
-2026-09-15,Hebron,TRUE
 2026-09-15,Irving,TRUE
 2026-09-15,Lake Mills,TRUE
 2026-09-15,Lancaster,TRUE
@@ -5432,6 +5431,7 @@ date,location,completed
 2026-09-15,McConnelsville,FALSE
 2026-09-15,Mitchell,TRUE
 2026-09-15,Naperville,TRUE
+2026-09-15,New Holstein Family Eye Care,TRUE
 2026-09-15,New Holstein Family Eye Care (Churned),TRUE
 2026-09-15,Omaha,TRUE
 2026-09-15,Orange City,TRUE
@@ -5481,7 +5481,6 @@ date,location,completed
 2026-09-16,Geneva,TRUE
 2026-09-16,Glen Mills,TRUE
 2026-09-16,Grafton Family Eye Care,TRUE
-2026-09-16,Hebron,TRUE
 2026-09-16,Irving,TRUE
 2026-09-16,Lake Mills,TRUE
 2026-09-16,Lancaster,TRUE
@@ -5492,6 +5491,7 @@ date,location,completed
 2026-09-16,McConnelsville,FALSE
 2026-09-16,Mitchell,TRUE
 2026-09-16,Naperville,TRUE
+2026-09-16,New Holstein Family Eye Care,TRUE
 2026-09-16,New Holstein Family Eye Care (Churned),TRUE
 2026-09-16,Omaha,TRUE
 2026-09-16,Orange City,TRUE
@@ -5541,7 +5541,6 @@ date,location,completed
 2026-09-17,Geneva,TRUE
 2026-09-17,Glen Mills,TRUE
 2026-09-17,Grafton Family Eye Care,FALSE
-2026-09-17,Hebron,TRUE
 2026-09-17,Irving,TRUE
 2026-09-17,Lake Mills,TRUE
 2026-09-17,Lancaster,TRUE
@@ -5552,6 +5551,7 @@ date,location,completed
 2026-09-17,McConnelsville,FALSE
 2026-09-17,Mitchell,TRUE
 2026-09-17,Naperville,TRUE
+2026-09-17,New Holstein Family Eye Care,TRUE
 2026-09-17,New Holstein Family Eye Care (Churned),FALSE
 2026-09-17,Omaha,TRUE
 2026-09-17,Orange City,TRUE
@@ -5601,7 +5601,6 @@ date,location,completed
 2026-09-18,Geneva,TRUE
 2026-09-18,Glen Mills,TRUE
 2026-09-18,Grafton Family Eye Care,TRUE
-2026-09-18,Hebron,TRUE
 2026-09-18,Irving,TRUE
 2026-09-18,Lake Mills,TRUE
 2026-09-18,Lancaster,FALSE
@@ -5612,6 +5611,7 @@ date,location,completed
 2026-09-18,McConnelsville,FALSE
 2026-09-18,Mitchell,TRUE
 2026-09-18,Naperville,TRUE
+2026-09-18,New Holstein Family Eye Care,TRUE
 2026-09-18,New Holstein Family Eye Care (Churned),TRUE
 2026-09-18,Omaha,TRUE
 2026-09-18,Orange City,TRUE
@@ -5661,7 +5661,6 @@ date,location,completed
 2026-09-19,Geneva,TRUE
 2026-09-19,Glen Mills,TRUE
 2026-09-19,Grafton Family Eye Care,TRUE
-2026-09-19,Hebron,TRUE
 2026-09-19,Irving,TRUE
 2026-09-19,Lake Mills,TRUE
 2026-09-19,Lancaster,TRUE
@@ -5672,6 +5671,7 @@ date,location,completed
 2026-09-19,McConnelsville,FALSE
 2026-09-19,Mitchell,TRUE
 2026-09-19,Naperville,TRUE
+2026-09-19,New Holstein Family Eye Care,TRUE
 2026-09-19,New Holstein Family Eye Care (Churned),TRUE
 2026-09-19,Omaha,TRUE
 2026-09-19,Orange City,TRUE
@@ -5721,7 +5721,6 @@ date,location,completed
 2026-09-20,Geneva,TRUE
 2026-09-20,Glen Mills,TRUE
 2026-09-20,Grafton Family Eye Care,TRUE
-2026-09-20,Hebron,TRUE
 2026-09-20,Irving,TRUE
 2026-09-20,Lake Mills,TRUE
 2026-09-20,Lancaster,TRUE
@@ -5732,6 +5731,7 @@ date,location,completed
 2026-09-20,McConnelsville,FALSE
 2026-09-20,Mitchell,TRUE
 2026-09-20,Naperville,TRUE
+2026-09-20,New Holstein Family Eye Care,TRUE
 2026-09-20,New Holstein Family Eye Care (Churned),TRUE
 2026-09-20,Omaha,TRUE
 2026-09-20,Orange City,TRUE
@@ -5781,7 +5781,6 @@ date,location,completed
 2026-09-21,Geneva,FALSE
 2026-09-21,Glen Mills,TRUE
 2026-09-21,Grafton Family Eye Care,FALSE
-2026-09-21,Hebron,FALSE
 2026-09-21,Irving,FALSE
 2026-09-21,Lake Mills,FALSE
 2026-09-21,Lancaster,FALSE
@@ -5792,6 +5791,7 @@ date,location,completed
 2026-09-21,McConnelsville,FALSE
 2026-09-21,Mitchell,FALSE
 2026-09-21,Naperville,FALSE
+2026-09-21,New Holstein Family Eye Care,FALSE
 2026-09-21,New Holstein Family Eye Care (Churned),FALSE
 2026-09-21,Omaha,FALSE
 2026-09-21,Orange City,FALSE
@@ -5841,7 +5841,6 @@ date,location,completed
 2026-09-22,Geneva,FALSE
 2026-09-22,Glen Mills,TRUE
 2026-09-22,Grafton Family Eye Care,FALSE
-2026-09-22,Hebron,FALSE
 2026-09-22,Irving,FALSE
 2026-09-22,Lake Mills,TRUE
 2026-09-22,Lancaster,TRUE
@@ -5852,6 +5851,7 @@ date,location,completed
 2026-09-22,McConnelsville,FALSE
 2026-09-22,Mitchell,FALSE
 2026-09-22,Naperville,FALSE
+2026-09-22,New Holstein Family Eye Care,FALSE
 2026-09-22,New Holstein Family Eye Care (Churned),FALSE
 2026-09-22,Omaha,TRUE
 2026-09-22,Orange City,TRUE
@@ -5901,7 +5901,6 @@ date,location,completed
 2026-09-23,Geneva,TRUE
 2026-09-23,Glen Mills,TRUE
 2026-09-23,Grafton Family Eye Care,TRUE
-2026-09-23,Hebron,TRUE
 2026-09-23,Irving,TRUE
 2026-09-23,Lake Mills,TRUE
 2026-09-23,Lancaster,TRUE
@@ -5912,6 +5911,7 @@ date,location,completed
 2026-09-23,McConnelsville,FALSE
 2026-09-23,Mitchell,TRUE
 2026-09-23,Naperville,TRUE
+2026-09-23,New Holstein Family Eye Care,TRUE
 2026-09-23,New Holstein Family Eye Care (Churned),TRUE
 2026-09-23,Omaha,TRUE
 2026-09-23,Orange City,TRUE
@@ -5961,7 +5961,6 @@ date,location,completed
 2026-09-24,Geneva,TRUE
 2026-09-24,Glen Mills,TRUE
 2026-09-24,Grafton Family Eye Care,TRUE
-2026-09-24,Hebron,TRUE
 2026-09-24,Irving,TRUE
 2026-09-24,Lake Mills,TRUE
 2026-09-24,Lancaster,TRUE
@@ -5972,6 +5971,7 @@ date,location,completed
 2026-09-24,McConnelsville,FALSE
 2026-09-24,Mitchell,TRUE
 2026-09-24,Naperville,TRUE
+2026-09-24,New Holstein Family Eye Care,TRUE
 2026-09-24,New Holstein Family Eye Care (Churned),TRUE
 2026-09-24,Omaha,TRUE
 2026-09-24,Orange City,TRUE
@@ -6021,7 +6021,6 @@ date,location,completed
 2026-09-25,Geneva,TRUE
 2026-09-25,Glen Mills,TRUE
 2026-09-25,Grafton Family Eye Care,TRUE
-2026-09-25,Hebron,TRUE
 2026-09-25,Irving,TRUE
 2026-09-25,Lake Mills,TRUE
 2026-09-25,Lancaster,TRUE
@@ -6032,6 +6031,7 @@ date,location,completed
 2026-09-25,McConnelsville,FALSE
 2026-09-25,Mitchell,TRUE
 2026-09-25,Naperville,TRUE
+2026-09-25,New Holstein Family Eye Care,TRUE
 2026-09-25,New Holstein Family Eye Care (Churned),TRUE
 2026-09-25,Omaha,TRUE
 2026-09-25,Orange City,TRUE
@@ -6081,7 +6081,6 @@ date,location,completed
 2026-09-26,Geneva,TRUE
 2026-09-26,Glen Mills,TRUE
 2026-09-26,Grafton Family Eye Care,TRUE
-2026-09-26,Hebron,TRUE
 2026-09-26,Irving,TRUE
 2026-09-26,Lake Mills,TRUE
 2026-09-26,Lancaster,TRUE
@@ -6092,6 +6091,7 @@ date,location,completed
 2026-09-26,McConnelsville,FALSE
 2026-09-26,Mitchell,TRUE
 2026-09-26,Naperville,TRUE
+2026-09-26,New Holstein Family Eye Care,TRUE
 2026-09-26,New Holstein Family Eye Care (Churned),TRUE
 2026-09-26,Omaha,TRUE
 2026-09-26,Orange City,TRUE
@@ -6141,7 +6141,6 @@ date,location,completed
 2026-09-27,Geneva,TRUE
 2026-09-27,Glen Mills,TRUE
 2026-09-27,Grafton Family Eye Care,TRUE
-2026-09-27,Hebron,TRUE
 2026-09-27,Irving,TRUE
 2026-09-27,Lake Mills,TRUE
 2026-09-27,Lancaster,TRUE
@@ -6152,6 +6151,7 @@ date,location,completed
 2026-09-27,McConnelsville,FALSE
 2026-09-27,Mitchell,TRUE
 2026-09-27,Naperville,TRUE
+2026-09-27,New Holstein Family Eye Care,TRUE
 2026-09-27,New Holstein Family Eye Care (Churned),TRUE
 2026-09-27,Omaha,TRUE
 2026-09-27,Orange City,TRUE
@@ -6201,7 +6201,6 @@ date,location,completed
 2026-09-28,Geneva,TRUE
 2026-09-28,Glen Mills,TRUE
 2026-09-28,Grafton Family Eye Care,TRUE
-2026-09-28,Hebron,TRUE
 2026-09-28,Irving,TRUE
 2026-09-28,Lake Mills,TRUE
 2026-09-28,Lancaster,TRUE
@@ -6212,6 +6211,7 @@ date,location,completed
 2026-09-28,McConnelsville,FALSE
 2026-09-28,Mitchell,TRUE
 2026-09-28,Naperville,TRUE
+2026-09-28,New Holstein Family Eye Care,TRUE
 2026-09-28,New Holstein Family Eye Care (Churned),TRUE
 2026-09-28,Omaha,TRUE
 2026-09-28,Orange City,TRUE
@@ -6261,7 +6261,6 @@ date,location,completed
 2026-09-29,Geneva,TRUE
 2026-09-29,Glen Mills,TRUE
 2026-09-29,Grafton Family Eye Care,TRUE
-2026-09-29,Hebron,TRUE
 2026-09-29,Irving,TRUE
 2026-09-29,Lake Mills,TRUE
 2026-09-29,Lancaster,TRUE
@@ -6272,6 +6271,7 @@ date,location,completed
 2026-09-29,McConnelsville,FALSE
 2026-09-29,Mitchell,TRUE
 2026-09-29,Naperville,TRUE
+2026-09-29,New Holstein Family Eye Care,TRUE
 2026-09-29,New Holstein Family Eye Care (Churned),TRUE
 2026-09-29,Omaha,TRUE
 2026-09-29,Orange City,TRUE
@@ -6321,7 +6321,6 @@ date,location,completed
 2026-09-30,Geneva,TRUE
 2026-09-30,Glen Mills,TRUE
 2026-09-30,Grafton Family Eye Care,TRUE
-2026-09-30,Hebron,TRUE
 2026-09-30,Irving,TRUE
 2026-09-30,Lake Mills,TRUE
 2026-09-30,Lancaster,TRUE
@@ -6332,6 +6331,7 @@ date,location,completed
 2026-09-30,McConnelsville,FALSE
 2026-09-30,Mitchell,TRUE
 2026-09-30,Naperville,TRUE
+2026-09-30,New Holstein Family Eye Care,TRUE
 2026-09-30,New Holstein Family Eye Care (Churned),TRUE
 2026-09-30,Omaha,TRUE
 2026-09-30,Orange City,TRUE
@@ -6381,7 +6381,6 @@ date,location,completed
 2026-10-01,Geneva,TRUE
 2026-10-01,Glen Mills,TRUE
 2026-10-01,Grafton Family Eye Care,FALSE
-2026-10-01,Hebron,TRUE
 2026-10-01,Irving,TRUE
 2026-10-01,Lake Mills,TRUE
 2026-10-01,Lancaster,TRUE
@@ -6392,6 +6391,7 @@ date,location,completed
 2026-10-01,McConnelsville,FALSE
 2026-10-01,Mitchell,TRUE
 2026-10-01,Naperville,TRUE
+2026-10-01,New Holstein Family Eye Care,TRUE
 2026-10-01,New Holstein Family Eye Care (Churned),FALSE
 2026-10-01,Omaha,TRUE
 2026-10-01,Orange City,TRUE
@@ -6441,7 +6441,6 @@ date,location,completed
 2026-10-02,Geneva,TRUE
 2026-10-02,Glen Mills,TRUE
 2026-10-02,Grafton Family Eye Care,TRUE
-2026-10-02,Hebron,TRUE
 2026-10-02,Irving,TRUE
 2026-10-02,Lake Mills,TRUE
 2026-10-02,Lancaster,TRUE
@@ -6452,6 +6451,7 @@ date,location,completed
 2026-10-02,McConnelsville,FALSE
 2026-10-02,Mitchell,TRUE
 2026-10-02,Naperville,FALSE
+2026-10-02,New Holstein Family Eye Care,TRUE
 2026-10-02,New Holstein Family Eye Care (Churned),TRUE
 2026-10-02,Omaha,TRUE
 2026-10-02,Orange City,TRUE
@@ -6501,7 +6501,6 @@ date,location,completed
 2026-10-03,Geneva,FALSE
 2026-10-03,Glen Mills,TRUE
 2026-10-03,Grafton Family Eye Care,TRUE
-2026-10-03,Hebron,TRUE
 2026-10-03,Irving,TRUE
 2026-10-03,Lake Mills,TRUE
 2026-10-03,Lancaster,TRUE
@@ -6512,6 +6511,7 @@ date,location,completed
 2026-10-03,McConnelsville,FALSE
 2026-10-03,Mitchell,TRUE
 2026-10-03,Naperville,TRUE
+2026-10-03,New Holstein Family Eye Care,TRUE
 2026-10-03,New Holstein Family Eye Care (Churned),TRUE
 2026-10-03,Omaha,TRUE
 2026-10-03,Orange City,TRUE
@@ -6561,7 +6561,6 @@ date,location,completed
 2026-10-04,Geneva,TRUE
 2026-10-04,Glen Mills,TRUE
 2026-10-04,Grafton Family Eye Care,TRUE
-2026-10-04,Hebron,TRUE
 2026-10-04,Irving,TRUE
 2026-10-04,Lake Mills,FALSE
 2026-10-04,Lancaster,TRUE
@@ -6572,6 +6571,7 @@ date,location,completed
 2026-10-04,McConnelsville,FALSE
 2026-10-04,Mitchell,TRUE
 2026-10-04,Naperville,FALSE
+2026-10-04,New Holstein Family Eye Care,TRUE
 2026-10-04,New Holstein Family Eye Care (Churned),TRUE
 2026-10-04,Omaha,FALSE
 2026-10-04,Orange City,TRUE
@@ -6621,7 +6621,6 @@ date,location,completed
 2026-10-05,Geneva,TRUE
 2026-10-05,Glen Mills,FALSE
 2026-10-05,Grafton Family Eye Care,TRUE
-2026-10-05,Hebron,TRUE
 2026-10-05,Irving,TRUE
 2026-10-05,Lake Mills,FALSE
 2026-10-05,Lancaster,TRUE
@@ -6632,6 +6631,7 @@ date,location,completed
 2026-10-05,McConnelsville,FALSE
 2026-10-05,Mitchell,FALSE
 2026-10-05,Naperville,FALSE
+2026-10-05,New Holstein Family Eye Care,TRUE
 2026-10-05,New Holstein Family Eye Care (Churned),TRUE
 2026-10-05,Omaha,TRUE
 2026-10-05,Orange City,TRUE
@@ -6681,7 +6681,6 @@ date,location,completed
 2026-10-06,Geneva,FALSE
 2026-10-06,Glen Mills,TRUE
 2026-10-06,Grafton Family Eye Care,TRUE
-2026-10-06,Hebron,TRUE
 2026-10-06,Irving,TRUE
 2026-10-06,Lake Mills,TRUE
 2026-10-06,Lancaster,TRUE
@@ -6692,6 +6691,7 @@ date,location,completed
 2026-10-06,McConnelsville,FALSE
 2026-10-06,Mitchell,TRUE
 2026-10-06,Naperville,TRUE
+2026-10-06,New Holstein Family Eye Care,TRUE
 2026-10-06,New Holstein Family Eye Care (Churned),TRUE
 2026-10-06,Omaha,TRUE
 2026-10-06,Orange City,TRUE
@@ -6741,7 +6741,6 @@ date,location,completed
 2026-10-07,Geneva,TRUE
 2026-10-07,Glen Mills,TRUE
 2026-10-07,Grafton Family Eye Care,TRUE
-2026-10-07,Hebron,TRUE
 2026-10-07,Irving,TRUE
 2026-10-07,Lake Mills,TRUE
 2026-10-07,Lancaster,TRUE
@@ -6752,6 +6751,7 @@ date,location,completed
 2026-10-07,McConnelsville,FALSE
 2026-10-07,Mitchell,TRUE
 2026-10-07,Naperville,TRUE
+2026-10-07,New Holstein Family Eye Care,TRUE
 2026-10-07,New Holstein Family Eye Care (Churned),TRUE
 2026-10-07,Omaha,TRUE
 2026-10-07,Orange City,TRUE
@@ -6801,7 +6801,6 @@ date,location,completed
 2026-10-08,Geneva,FALSE
 2026-10-08,Glen Mills,TRUE
 2026-10-08,Grafton Family Eye Care,TRUE
-2026-10-08,Hebron,TRUE
 2026-10-08,Irving,TRUE
 2026-10-08,Lake Mills,FALSE
 2026-10-08,Lancaster,TRUE
@@ -6812,6 +6811,7 @@ date,location,completed
 2026-10-08,McConnelsville,FALSE
 2026-10-08,Mitchell,TRUE
 2026-10-08,Naperville,TRUE
+2026-10-08,New Holstein Family Eye Care,TRUE
 2026-10-08,New Holstein Family Eye Care (Churned),TRUE
 2026-10-08,Omaha,TRUE
 2026-10-08,Orange City,TRUE
@@ -6861,7 +6861,6 @@ date,location,completed
 2026-10-09,Geneva,TRUE
 2026-10-09,Glen Mills,TRUE
 2026-10-09,Grafton Family Eye Care,FALSE
-2026-10-09,Hebron,TRUE
 2026-10-09,Irving,TRUE
 2026-10-09,Lake Mills,TRUE
 2026-10-09,Lancaster,TRUE
@@ -6872,6 +6871,7 @@ date,location,completed
 2026-10-09,McConnelsville,FALSE
 2026-10-09,Mitchell,TRUE
 2026-10-09,Naperville,TRUE
+2026-10-09,New Holstein Family Eye Care,TRUE
 2026-10-09,New Holstein Family Eye Care (Churned),TRUE
 2026-10-09,Omaha,TRUE
 2026-10-09,Orange City,TRUE
@@ -6921,7 +6921,6 @@ date,location,completed
 2026-10-10,Geneva,FALSE
 2026-10-10,Glen Mills,FALSE
 2026-10-10,Grafton Family Eye Care,TRUE
-2026-10-10,Hebron,TRUE
 2026-10-10,Irving,TRUE
 2026-10-10,Lake Mills,TRUE
 2026-10-10,Lancaster,TRUE
@@ -6932,6 +6931,7 @@ date,location,completed
 2026-10-10,McConnelsville,FALSE
 2026-10-10,Mitchell,TRUE
 2026-10-10,Naperville,FALSE
+2026-10-10,New Holstein Family Eye Care,TRUE
 2026-10-10,New Holstein Family Eye Care (Churned),TRUE
 2026-10-10,Omaha,TRUE
 2026-10-10,Orange City,TRUE
@@ -6981,7 +6981,6 @@ date,location,completed
 2026-10-11,Geneva,TRUE
 2026-10-11,Glen Mills,TRUE
 2026-10-11,Grafton Family Eye Care,TRUE
-2026-10-11,Hebron,TRUE
 2026-10-11,Irving,TRUE
 2026-10-11,Lake Mills,FALSE
 2026-10-11,Lancaster,FALSE
@@ -6992,6 +6991,7 @@ date,location,completed
 2026-10-11,McConnelsville,FALSE
 2026-10-11,Mitchell,TRUE
 2026-10-11,Naperville,TRUE
+2026-10-11,New Holstein Family Eye Care,TRUE
 2026-10-11,New Holstein Family Eye Care (Churned),TRUE
 2026-10-11,Omaha,TRUE
 2026-10-11,Orange City,TRUE
@@ -7041,7 +7041,6 @@ date,location,completed
 2026-10-12,Geneva,TRUE
 2026-10-12,Glen Mills,TRUE
 2026-10-12,Grafton Family Eye Care,TRUE
-2026-10-12,Hebron,TRUE
 2026-10-12,Irving,TRUE
 2026-10-12,Lake Mills,TRUE
 2026-10-12,Lancaster,TRUE
@@ -7052,6 +7051,7 @@ date,location,completed
 2026-10-12,McConnelsville,FALSE
 2026-10-12,Mitchell,TRUE
 2026-10-12,Naperville,TRUE
+2026-10-12,New Holstein Family Eye Care,TRUE
 2026-10-12,New Holstein Family Eye Care (Churned),TRUE
 2026-10-12,Omaha,TRUE
 2026-10-12,Orange City,TRUE
@@ -7101,7 +7101,6 @@ date,location,completed
 2026-10-13,Geneva,TRUE
 2026-10-13,Glen Mills,TRUE
 2026-10-13,Grafton Family Eye Care,TRUE
-2026-10-13,Hebron,TRUE
 2026-10-13,Irving,TRUE
 2026-10-13,Lake Mills,TRUE
 2026-10-13,Lancaster,TRUE
@@ -7112,6 +7111,7 @@ date,location,completed
 2026-10-13,McConnelsville,FALSE
 2026-10-13,Mitchell,TRUE
 2026-10-13,Naperville,TRUE
+2026-10-13,New Holstein Family Eye Care,TRUE
 2026-10-13,New Holstein Family Eye Care (Churned),TRUE
 2026-10-13,Omaha,TRUE
 2026-10-13,Orange City,TRUE
@@ -7161,7 +7161,6 @@ date,location,completed
 2026-10-14,Geneva,TRUE
 2026-10-14,Glen Mills,TRUE
 2026-10-14,Grafton Family Eye Care,TRUE
-2026-10-14,Hebron,TRUE
 2026-10-14,Irving,TRUE
 2026-10-14,Lake Mills,TRUE
 2026-10-14,Lancaster,TRUE
@@ -7172,6 +7171,7 @@ date,location,completed
 2026-10-14,McConnelsville,FALSE
 2026-10-14,Mitchell,TRUE
 2026-10-14,Naperville,TRUE
+2026-10-14,New Holstein Family Eye Care,TRUE
 2026-10-14,New Holstein Family Eye Care (Churned),TRUE
 2026-10-14,Omaha,TRUE
 2026-10-14,Orange City,TRUE
@@ -7221,7 +7221,6 @@ date,location,completed
 2026-10-15,Geneva,TRUE
 2026-10-15,Glen Mills,TRUE
 2026-10-15,Grafton Family Eye Care,TRUE
-2026-10-15,Hebron,TRUE
 2026-10-15,Irving,TRUE
 2026-10-15,Lake Mills,TRUE
 2026-10-15,Lancaster,TRUE
@@ -7232,6 +7231,7 @@ date,location,completed
 2026-10-15,McConnelsville,FALSE
 2026-10-15,Mitchell,TRUE
 2026-10-15,Naperville,TRUE
+2026-10-15,New Holstein Family Eye Care,TRUE
 2026-10-15,New Holstein Family Eye Care (Churned),TRUE
 2026-10-15,Omaha,TRUE
 2026-10-15,Orange City,TRUE
@@ -7281,7 +7281,6 @@ date,location,completed
 2026-10-16,Geneva,TRUE
 2026-10-16,Glen Mills,TRUE
 2026-10-16,Grafton Family Eye Care,FALSE
-2026-10-16,Hebron,TRUE
 2026-10-16,Irving,TRUE
 2026-10-16,Lake Mills,TRUE
 2026-10-16,Lancaster,TRUE
@@ -7292,6 +7291,7 @@ date,location,completed
 2026-10-16,McConnelsville,FALSE
 2026-10-16,Mitchell,TRUE
 2026-10-16,Naperville,TRUE
+2026-10-16,New Holstein Family Eye Care,TRUE
 2026-10-16,New Holstein Family Eye Care (Churned),TRUE
 2026-10-16,Omaha,TRUE
 2026-10-16,Orange City,TRUE
@@ -7341,7 +7341,6 @@ date,location,completed
 2026-10-17,Geneva,TRUE
 2026-10-17,Glen Mills,TRUE
 2026-10-17,Grafton Family Eye Care,TRUE
-2026-10-17,Hebron,TRUE
 2026-10-17,Irving,TRUE
 2026-10-17,Lake Mills,TRUE
 2026-10-17,Lancaster,TRUE
@@ -7352,6 +7351,7 @@ date,location,completed
 2026-10-17,McConnelsville,FALSE
 2026-10-17,Mitchell,TRUE
 2026-10-17,Naperville,TRUE
+2026-10-17,New Holstein Family Eye Care,TRUE
 2026-10-17,New Holstein Family Eye Care (Churned),TRUE
 2026-10-17,Omaha,TRUE
 2026-10-17,Orange City,TRUE
@@ -7401,7 +7401,6 @@ date,location,completed
 2026-10-18,Geneva,TRUE
 2026-10-18,Glen Mills,TRUE
 2026-10-18,Grafton Family Eye Care,TRUE
-2026-10-18,Hebron,TRUE
 2026-10-18,Irving,TRUE
 2026-10-18,Lake Mills,TRUE
 2026-10-18,Lancaster,TRUE
@@ -7412,6 +7411,7 @@ date,location,completed
 2026-10-18,McConnelsville,FALSE
 2026-10-18,Mitchell,TRUE
 2026-10-18,Naperville,TRUE
+2026-10-18,New Holstein Family Eye Care,TRUE
 2026-10-18,New Holstein Family Eye Care (Churned),TRUE
 2026-10-18,Omaha,TRUE
 2026-10-18,Orange City,TRUE
@@ -7461,7 +7461,6 @@ date,location,completed
 2026-10-19,Geneva,TRUE
 2026-10-19,Glen Mills,TRUE
 2026-10-19,Grafton Family Eye Care,TRUE
-2026-10-19,Hebron,TRUE
 2026-10-19,Irving,TRUE
 2026-10-19,Lake Mills,TRUE
 2026-10-19,Lancaster,TRUE
@@ -7472,6 +7471,7 @@ date,location,completed
 2026-10-19,McConnelsville,FALSE
 2026-10-19,Mitchell,TRUE
 2026-10-19,Naperville,TRUE
+2026-10-19,New Holstein Family Eye Care,TRUE
 2026-10-19,New Holstein Family Eye Care (Churned),TRUE
 2026-10-19,Omaha,TRUE
 2026-10-19,Orange City,TRUE
@@ -7521,7 +7521,6 @@ date,location,completed
 2026-10-20,Geneva,TRUE
 2026-10-20,Glen Mills,TRUE
 2026-10-20,Grafton Family Eye Care,TRUE
-2026-10-20,Hebron,TRUE
 2026-10-20,Irving,TRUE
 2026-10-20,Lake Mills,TRUE
 2026-10-20,Lancaster,TRUE
@@ -7532,6 +7531,7 @@ date,location,completed
 2026-10-20,McConnelsville,FALSE
 2026-10-20,Mitchell,TRUE
 2026-10-20,Naperville,TRUE
+2026-10-20,New Holstein Family Eye Care,TRUE
 2026-10-20,New Holstein Family Eye Care (Churned),TRUE
 2026-10-20,Omaha,TRUE
 2026-10-20,Orange City,TRUE
@@ -7581,7 +7581,6 @@ date,location,completed
 2026-10-21,Geneva,TRUE
 2026-10-21,Glen Mills,TRUE
 2026-10-21,Grafton Family Eye Care,TRUE
-2026-10-21,Hebron,TRUE
 2026-10-21,Irving,TRUE
 2026-10-21,Lake Mills,TRUE
 2026-10-21,Lancaster,TRUE
@@ -7592,6 +7591,7 @@ date,location,completed
 2026-10-21,McConnelsville,FALSE
 2026-10-21,Mitchell,TRUE
 2026-10-21,Naperville,TRUE
+2026-10-21,New Holstein Family Eye Care,TRUE
 2026-10-21,New Holstein Family Eye Care (Churned),TRUE
 2026-10-21,Omaha,TRUE
 2026-10-21,Orange City,TRUE
@@ -7641,7 +7641,6 @@ date,location,completed
 2026-10-22,Geneva,TRUE
 2026-10-22,Glen Mills,TRUE
 2026-10-22,Grafton Family Eye Care,TRUE
-2026-10-22,Hebron,TRUE
 2026-10-22,Irving,TRUE
 2026-10-22,Lake Mills,TRUE
 2026-10-22,Lancaster,TRUE
@@ -7652,6 +7651,7 @@ date,location,completed
 2026-10-22,McConnelsville,FALSE
 2026-10-22,Mitchell,TRUE
 2026-10-22,Naperville,TRUE
+2026-10-22,New Holstein Family Eye Care,TRUE
 2026-10-22,New Holstein Family Eye Care (Churned),TRUE
 2026-10-22,Omaha,TRUE
 2026-10-22,Orange City,TRUE
@@ -7701,7 +7701,6 @@ date,location,completed
 2026-10-23,Geneva,TRUE
 2026-10-23,Glen Mills,TRUE
 2026-10-23,Grafton Family Eye Care,TRUE
-2026-10-23,Hebron,TRUE
 2026-10-23,Irving,TRUE
 2026-10-23,Lake Mills,TRUE
 2026-10-23,Lancaster,TRUE
@@ -7712,6 +7711,7 @@ date,location,completed
 2026-10-23,McConnelsville,FALSE
 2026-10-23,Mitchell,TRUE
 2026-10-23,Naperville,TRUE
+2026-10-23,New Holstein Family Eye Care,TRUE
 2026-10-23,New Holstein Family Eye Care (Churned),TRUE
 2026-10-23,Omaha,TRUE
 2026-10-23,Orange City,TRUE
@@ -7761,7 +7761,6 @@ date,location,completed
 2026-10-24,Geneva,TRUE
 2026-10-24,Glen Mills,TRUE
 2026-10-24,Grafton Family Eye Care,FALSE
-2026-10-24,Hebron,TRUE
 2026-10-24,Irving,TRUE
 2026-10-24,Lake Mills,TRUE
 2026-10-24,Lancaster,TRUE
@@ -7772,6 +7771,7 @@ date,location,completed
 2026-10-24,McConnelsville,FALSE
 2026-10-24,Mitchell,TRUE
 2026-10-24,Naperville,TRUE
+2026-10-24,New Holstein Family Eye Care,TRUE
 2026-10-24,New Holstein Family Eye Care (Churned),FALSE
 2026-10-24,Omaha,TRUE
 2026-10-24,Orange City,TRUE
@@ -7821,7 +7821,6 @@ date,location,completed
 2026-10-25,Geneva,TRUE
 2026-10-25,Glen Mills,TRUE
 2026-10-25,Grafton Family Eye Care,TRUE
-2026-10-25,Hebron,TRUE
 2026-10-25,Irving,TRUE
 2026-10-25,Lake Mills,TRUE
 2026-10-25,Lancaster,TRUE
@@ -7832,6 +7831,7 @@ date,location,completed
 2026-10-25,McConnelsville,FALSE
 2026-10-25,Mitchell,TRUE
 2026-10-25,Naperville,TRUE
+2026-10-25,New Holstein Family Eye Care,TRUE
 2026-10-25,New Holstein Family Eye Care (Churned),TRUE
 2026-10-25,Omaha,TRUE
 2026-10-25,Orange City,TRUE
@@ -7881,7 +7881,6 @@ date,location,completed
 2026-10-26,Geneva,TRUE
 2026-10-26,Glen Mills,TRUE
 2026-10-26,Grafton Family Eye Care,TRUE
-2026-10-26,Hebron,TRUE
 2026-10-26,Irving,TRUE
 2026-10-26,Lake Mills,TRUE
 2026-10-26,Lancaster,TRUE
@@ -7892,6 +7891,7 @@ date,location,completed
 2026-10-26,McConnelsville,FALSE
 2026-10-26,Mitchell,TRUE
 2026-10-26,Naperville,TRUE
+2026-10-26,New Holstein Family Eye Care,TRUE
 2026-10-26,New Holstein Family Eye Care (Churned),TRUE
 2026-10-26,Omaha,TRUE
 2026-10-26,Orange City,TRUE
@@ -7941,7 +7941,6 @@ date,location,completed
 2026-10-27,Geneva,TRUE
 2026-10-27,Glen Mills,TRUE
 2026-10-27,Grafton Family Eye Care,TRUE
-2026-10-27,Hebron,TRUE
 2026-10-27,Irving,TRUE
 2026-10-27,Lake Mills,TRUE
 2026-10-27,Lancaster,TRUE
@@ -7952,6 +7951,7 @@ date,location,completed
 2026-10-27,McConnelsville,FALSE
 2026-10-27,Mitchell,TRUE
 2026-10-27,Naperville,TRUE
+2026-10-27,New Holstein Family Eye Care,TRUE
 2026-10-27,New Holstein Family Eye Care (Churned),TRUE
 2026-10-27,Omaha,TRUE
 2026-10-27,Orange City,TRUE
@@ -8001,7 +8001,6 @@ date,location,completed
 2026-10-28,Geneva,TRUE
 2026-10-28,Glen Mills,FALSE
 2026-10-28,Grafton Family Eye Care,TRUE
-2026-10-28,Hebron,TRUE
 2026-10-28,Irving,TRUE
 2026-10-28,Lake Mills,FALSE
 2026-10-28,Lancaster,TRUE
@@ -8012,6 +8011,7 @@ date,location,completed
 2026-10-28,McConnelsville,FALSE
 2026-10-28,Mitchell,TRUE
 2026-10-28,Naperville,TRUE
+2026-10-28,New Holstein Family Eye Care,TRUE
 2026-10-28,New Holstein Family Eye Care (Churned),TRUE
 2026-10-28,Omaha,TRUE
 2026-10-28,Orange City,TRUE
@@ -8061,7 +8061,6 @@ date,location,completed
 2026-11-14,Geneva,TRUE
 2026-11-14,Glen Mills,TRUE
 2026-11-14,Grafton Family Eye Care,TRUE
-2026-11-14,Hebron,TRUE
 2026-11-14,Irving,TRUE
 2026-11-14,Lake Mills,TRUE
 2026-11-14,Lancaster,TRUE
@@ -8072,6 +8071,7 @@ date,location,completed
 2026-11-14,McConnelsville,FALSE
 2026-11-14,Mitchell,TRUE
 2026-11-14,Naperville,TRUE
+2026-11-14,New Holstein Family Eye Care,TRUE
 2026-11-14,New Holstein Family Eye Care (Churned),TRUE
 2026-11-14,Omaha,TRUE
 2026-11-14,Orange City,TRUE
@@ -8121,7 +8121,6 @@ date,location,completed
 2026-11-15,Geneva,TRUE
 2026-11-15,Glen Mills,TRUE
 2026-11-15,Grafton Family Eye Care,TRUE
-2026-11-15,Hebron,TRUE
 2026-11-15,Irving,TRUE
 2026-11-15,Lake Mills,TRUE
 2026-11-15,Lancaster,TRUE
@@ -8132,6 +8131,7 @@ date,location,completed
 2026-11-15,McConnelsville,FALSE
 2026-11-15,Mitchell,TRUE
 2026-11-15,Naperville,TRUE
+2026-11-15,New Holstein Family Eye Care,TRUE
 2026-11-15,New Holstein Family Eye Care (Churned),TRUE
 2026-11-15,Omaha,TRUE
 2026-11-15,Orange City,TRUE
@@ -8181,7 +8181,6 @@ date,location,completed
 2026-11-16,Geneva,TRUE
 2026-11-16,Glen Mills,TRUE
 2026-11-16,Grafton Family Eye Care,TRUE
-2026-11-16,Hebron,TRUE
 2026-11-16,Irving,TRUE
 2026-11-16,Lake Mills,TRUE
 2026-11-16,Lancaster,TRUE
@@ -8192,6 +8191,7 @@ date,location,completed
 2026-11-16,McConnelsville,TRUE
 2026-11-16,Mitchell,TRUE
 2026-11-16,Naperville,TRUE
+2026-11-16,New Holstein Family Eye Care,TRUE
 2026-11-16,New Holstein Family Eye Care (Churned),TRUE
 2026-11-16,Omaha,TRUE
 2026-11-16,Orange City,TRUE
@@ -8241,7 +8241,6 @@ date,location,completed
 2026-11-17,Geneva,TRUE
 2026-11-17,Glen Mills,TRUE
 2026-11-17,Grafton Family Eye Care,TRUE
-2026-11-17,Hebron,TRUE
 2026-11-17,Irving,TRUE
 2026-11-17,Lake Mills,TRUE
 2026-11-17,Lancaster,TRUE
@@ -8252,6 +8251,7 @@ date,location,completed
 2026-11-17,McConnelsville,TRUE
 2026-11-17,Mitchell,TRUE
 2026-11-17,Naperville,TRUE
+2026-11-17,New Holstein Family Eye Care,TRUE
 2026-11-17,New Holstein Family Eye Care (Churned),TRUE
 2026-11-17,Omaha,TRUE
 2026-11-17,Orange City,TRUE
@@ -8301,7 +8301,6 @@ date,location,completed
 2026-11-18,Geneva,TRUE
 2026-11-18,Glen Mills,TRUE
 2026-11-18,Grafton Family Eye Care,TRUE
-2026-11-18,Hebron,TRUE
 2026-11-18,Irving,TRUE
 2026-11-18,Lake Mills,FALSE
 2026-11-18,Lancaster,TRUE
@@ -8312,6 +8311,7 @@ date,location,completed
 2026-11-18,McConnelsville,TRUE
 2026-11-18,Mitchell,TRUE
 2026-11-18,Naperville,TRUE
+2026-11-18,New Holstein Family Eye Care,TRUE
 2026-11-18,New Holstein Family Eye Care (Churned),TRUE
 2026-11-18,Omaha,TRUE
 2026-11-18,Orange City,TRUE
@@ -8361,7 +8361,6 @@ date,location,completed
 2026-11-19,Geneva,TRUE
 2026-11-19,Glen Mills,FALSE
 2026-11-19,Grafton Family Eye Care,TRUE
-2026-11-19,Hebron,TRUE
 2026-11-19,Irving,TRUE
 2026-11-19,Lake Mills,TRUE
 2026-11-19,Lancaster,TRUE
@@ -8372,6 +8371,7 @@ date,location,completed
 2026-11-19,McConnelsville,TRUE
 2026-11-19,Mitchell,TRUE
 2026-11-19,Naperville,TRUE
+2026-11-19,New Holstein Family Eye Care,TRUE
 2026-11-19,New Holstein Family Eye Care (Churned),FALSE
 2026-11-19,Omaha,TRUE
 2026-11-19,Orange City,TRUE
@@ -8421,7 +8421,6 @@ date,location,completed
 2026-11-20,Geneva,TRUE
 2026-11-20,Glen Mills,TRUE
 2026-11-20,Grafton Family Eye Care,TRUE
-2026-11-20,Hebron,TRUE
 2026-11-20,Irving,TRUE
 2026-11-20,Lake Mills,TRUE
 2026-11-20,Lancaster,TRUE
@@ -8432,6 +8431,7 @@ date,location,completed
 2026-11-20,McConnelsville,TRUE
 2026-11-20,Mitchell,TRUE
 2026-11-20,Naperville,TRUE
+2026-11-20,New Holstein Family Eye Care,TRUE
 2026-11-20,New Holstein Family Eye Care (Churned),FALSE
 2026-11-20,Omaha,TRUE
 2026-11-20,Orange City,TRUE
@@ -8481,7 +8481,6 @@ date,location,completed
 2026-11-21,Geneva,TRUE
 2026-11-21,Glen Mills,TRUE
 2026-11-21,Grafton Family Eye Care,TRUE
-2026-11-21,Hebron,TRUE
 2026-11-21,Irving,TRUE
 2026-11-21,Lake Mills,TRUE
 2026-11-21,Lancaster,TRUE
@@ -8492,6 +8491,7 @@ date,location,completed
 2026-11-21,McConnelsville,TRUE
 2026-11-21,Mitchell,TRUE
 2026-11-21,Naperville,TRUE
+2026-11-21,New Holstein Family Eye Care,TRUE
 2026-11-21,New Holstein Family Eye Care (Churned),FALSE
 2026-11-21,Omaha,TRUE
 2026-11-21,Orange City,TRUE
@@ -8541,7 +8541,6 @@ date,location,completed
 2026-11-22,Geneva,TRUE
 2026-11-22,Glen Mills,TRUE
 2026-11-22,Grafton Family Eye Care,TRUE
-2026-11-22,Hebron,TRUE
 2026-11-22,Irving,TRUE
 2026-11-22,Lake Mills,TRUE
 2026-11-22,Lancaster,TRUE
@@ -8552,6 +8551,7 @@ date,location,completed
 2026-11-22,McConnelsville,TRUE
 2026-11-22,Mitchell,TRUE
 2026-11-22,Naperville,TRUE
+2026-11-22,New Holstein Family Eye Care,TRUE
 2026-11-22,New Holstein Family Eye Care (Churned),FALSE
 2026-11-22,Omaha,TRUE
 2026-11-22,Orange City,TRUE
@@ -8601,7 +8601,6 @@ date,location,completed
 2026-11-23,Geneva,TRUE
 2026-11-23,Glen Mills,FALSE
 2026-11-23,Grafton Family Eye Care,TRUE
-2026-11-23,Hebron,FALSE
 2026-11-23,Irving,TRUE
 2026-11-23,Lake Mills,TRUE
 2026-11-23,Lancaster,TRUE
@@ -8612,6 +8611,7 @@ date,location,completed
 2026-11-23,McConnelsville,TRUE
 2026-11-23,Mitchell,TRUE
 2026-11-23,Naperville,TRUE
+2026-11-23,New Holstein Family Eye Care,FALSE
 2026-11-23,New Holstein Family Eye Care (Churned),FALSE
 2026-11-23,Omaha,TRUE
 2026-11-23,Orange City,TRUE
@@ -8661,7 +8661,6 @@ date,location,completed
 2026-11-24,Geneva,TRUE
 2026-11-24,Glen Mills,TRUE
 2026-11-24,Grafton Family Eye Care,TRUE
-2026-11-24,Hebron,FALSE
 2026-11-24,Irving,TRUE
 2026-11-24,Lake Mills,TRUE
 2026-11-24,Lancaster,TRUE
@@ -8672,6 +8671,7 @@ date,location,completed
 2026-11-24,McConnelsville,TRUE
 2026-11-24,Mitchell,TRUE
 2026-11-24,Naperville,TRUE
+2026-11-24,New Holstein Family Eye Care,FALSE
 2026-11-24,New Holstein Family Eye Care (Churned),FALSE
 2026-11-24,Omaha,TRUE
 2026-11-24,Orange City,TRUE
@@ -8721,7 +8721,6 @@ date,location,completed
 2026-11-25,Geneva,TRUE
 2026-11-25,Glen Mills,TRUE
 2026-11-25,Grafton Family Eye Care,TRUE
-2026-11-25,Hebron,FALSE
 2026-11-25,Irving,TRUE
 2026-11-25,Lake Mills,TRUE
 2026-11-25,Lancaster,TRUE
@@ -8732,6 +8731,7 @@ date,location,completed
 2026-11-25,McConnelsville,TRUE
 2026-11-25,Mitchell,TRUE
 2026-11-25,Naperville,TRUE
+2026-11-25,New Holstein Family Eye Care,FALSE
 2026-11-25,New Holstein Family Eye Care (Churned),FALSE
 2026-11-25,Omaha,TRUE
 2026-11-25,Orange City,TRUE
@@ -8781,7 +8781,6 @@ date,location,completed
 2026-11-26,Geneva,TRUE
 2026-11-26,Glen Mills,TRUE
 2026-11-26,Grafton Family Eye Care,TRUE
-2026-11-26,Hebron,FALSE
 2026-11-26,Irving,TRUE
 2026-11-26,Lake Mills,TRUE
 2026-11-26,Lancaster,TRUE
@@ -8792,6 +8791,7 @@ date,location,completed
 2026-11-26,McConnelsville,TRUE
 2026-11-26,Mitchell,TRUE
 2026-11-26,Naperville,TRUE
+2026-11-26,New Holstein Family Eye Care,FALSE
 2026-11-26,New Holstein Family Eye Care (Churned),FALSE
 2026-11-26,Omaha,TRUE
 2026-11-26,Orange City,TRUE
@@ -8841,7 +8841,6 @@ date,location,completed
 2026-11-27,Geneva,TRUE
 2026-11-27,Glen Mills,TRUE
 2026-11-27,Grafton Family Eye Care,TRUE
-2026-11-27,Hebron,FALSE
 2026-11-27,Irving,TRUE
 2026-11-27,Lake Mills,TRUE
 2026-11-27,Lancaster,TRUE
@@ -8852,6 +8851,7 @@ date,location,completed
 2026-11-27,McConnelsville,TRUE
 2026-11-27,Mitchell,TRUE
 2026-11-27,Naperville,TRUE
+2026-11-27,New Holstein Family Eye Care,FALSE
 2026-11-27,New Holstein Family Eye Care (Churned),FALSE
 2026-11-27,Omaha,TRUE
 2026-11-27,Orange City,TRUE
@@ -8901,7 +8901,6 @@ date,location,completed
 2026-11-28,Geneva,TRUE
 2026-11-28,Glen Mills,TRUE
 2026-11-28,Grafton Family Eye Care,TRUE
-2026-11-28,Hebron,FALSE
 2026-11-28,Irving,TRUE
 2026-11-28,Lake Mills,TRUE
 2026-11-28,Lancaster,TRUE
@@ -8912,6 +8911,7 @@ date,location,completed
 2026-11-28,McConnelsville,TRUE
 2026-11-28,Mitchell,TRUE
 2026-11-28,Naperville,TRUE
+2026-11-28,New Holstein Family Eye Care,FALSE
 2026-11-28,New Holstein Family Eye Care (Churned),FALSE
 2026-11-28,Omaha,TRUE
 2026-11-28,Orange City,TRUE
@@ -8961,7 +8961,6 @@ date,location,completed
 2026-11-29,Geneva,TRUE
 2026-11-29,Glen Mills,TRUE
 2026-11-29,Grafton Family Eye Care,TRUE
-2026-11-29,Hebron,FALSE
 2026-11-29,Irving,TRUE
 2026-11-29,Lake Mills,TRUE
 2026-11-29,Lancaster,TRUE
@@ -8972,6 +8971,7 @@ date,location,completed
 2026-11-29,McConnelsville,TRUE
 2026-11-29,Mitchell,TRUE
 2026-11-29,Naperville,TRUE
+2026-11-29,New Holstein Family Eye Care,FALSE
 2026-11-29,New Holstein Family Eye Care (Churned),FALSE
 2026-11-29,Omaha,TRUE
 2026-11-29,Orange City,TRUE
@@ -9021,7 +9021,6 @@ date,location,completed
 2026-11-30,Geneva,TRUE
 2026-11-30,Glen Mills,TRUE
 2026-11-30,Grafton Family Eye Care,TRUE
-2026-11-30,Hebron,FALSE
 2026-11-30,Irving,TRUE
 2026-11-30,Lake Mills,TRUE
 2026-11-30,Lancaster,TRUE
@@ -9032,6 +9031,7 @@ date,location,completed
 2026-11-30,McConnelsville,TRUE
 2026-11-30,Mitchell,TRUE
 2026-11-30,Naperville,TRUE
+2026-11-30,New Holstein Family Eye Care,FALSE
 2026-11-30,New Holstein Family Eye Care (Churned),FALSE
 2026-11-30,Omaha,TRUE
 2026-11-30,Orange City,TRUE
@@ -9081,7 +9081,6 @@ date,location,completed
 2026-12-01,Geneva,TRUE
 2026-12-01,Glen Mills,TRUE
 2026-12-01,Grafton Family Eye Care,TRUE
-2026-12-01,Hebron,FALSE
 2026-12-01,Irving,TRUE
 2026-12-01,Lake Mills,TRUE
 2026-12-01,Lancaster,TRUE
@@ -9092,6 +9091,7 @@ date,location,completed
 2026-12-01,McConnelsville,TRUE
 2026-12-01,Mitchell,TRUE
 2026-12-01,Naperville,TRUE
+2026-12-01,New Holstein Family Eye Care,FALSE
 2026-12-01,New Holstein Family Eye Care (Churned),FALSE
 2026-12-01,Omaha,TRUE
 2026-12-01,Orange City,TRUE
@@ -9141,7 +9141,6 @@ date,location,completed
 2026-12-02,Geneva,TRUE
 2026-12-02,Glen Mills,TRUE
 2026-12-02,Grafton Family Eye Care,TRUE
-2026-12-02,Hebron,FALSE
 2026-12-02,Irving,TRUE
 2026-12-02,Lake Mills,TRUE
 2026-12-02,Lancaster,TRUE
@@ -9152,6 +9151,7 @@ date,location,completed
 2026-12-02,McConnelsville,TRUE
 2026-12-02,Mitchell,TRUE
 2026-12-02,Naperville,TRUE
+2026-12-02,New Holstein Family Eye Care,FALSE
 2026-12-02,New Holstein Family Eye Care (Churned),FALSE
 2026-12-02,Omaha,TRUE
 2026-12-02,Orange City,TRUE
@@ -9201,7 +9201,6 @@ date,location,completed
 2026-12-03,Geneva,TRUE
 2026-12-03,Glen Mills,TRUE
 2026-12-03,Grafton Family Eye Care,TRUE
-2026-12-03,Hebron,FALSE
 2026-12-03,Irving,TRUE
 2026-12-03,Lake Mills,TRUE
 2026-12-03,Lancaster,TRUE
@@ -9212,6 +9211,7 @@ date,location,completed
 2026-12-03,McConnelsville,TRUE
 2026-12-03,Mitchell,TRUE
 2026-12-03,Naperville,TRUE
+2026-12-03,New Holstein Family Eye Care,FALSE
 2026-12-03,New Holstein Family Eye Care (Churned),FALSE
 2026-12-03,Omaha,TRUE
 2026-12-03,Orange City,TRUE
@@ -9261,7 +9261,6 @@ date,location,completed
 2026-12-04,Geneva,TRUE
 2026-12-04,Glen Mills,TRUE
 2026-12-04,Grafton Family Eye Care,TRUE
-2026-12-04,Hebron,FALSE
 2026-12-04,Irving,TRUE
 2026-12-04,Lake Mills,TRUE
 2026-12-04,Lancaster,TRUE
@@ -9272,6 +9271,7 @@ date,location,completed
 2026-12-04,McConnelsville,TRUE
 2026-12-04,Mitchell,TRUE
 2026-12-04,Naperville,TRUE
+2026-12-04,New Holstein Family Eye Care,FALSE
 2026-12-04,New Holstein Family Eye Care (Churned),FALSE
 2026-12-04,Omaha,TRUE
 2026-12-04,Orange City,TRUE
@@ -9321,7 +9321,6 @@ date,location,completed
 2026-12-05,Geneva,TRUE
 2026-12-05,Glen Mills,TRUE
 2026-12-05,Grafton Family Eye Care,TRUE
-2026-12-05,Hebron,FALSE
 2026-12-05,Irving,TRUE
 2026-12-05,Lake Mills,TRUE
 2026-12-05,Lancaster,TRUE
@@ -9332,6 +9331,7 @@ date,location,completed
 2026-12-05,McConnelsville,TRUE
 2026-12-05,Mitchell,TRUE
 2026-12-05,Naperville,TRUE
+2026-12-05,New Holstein Family Eye Care,FALSE
 2026-12-05,New Holstein Family Eye Care (Churned),FALSE
 2026-12-05,Omaha,TRUE
 2026-12-05,Orange City,TRUE
@@ -9381,7 +9381,6 @@ date,location,completed
 2026-12-06,Geneva,TRUE
 2026-12-06,Glen Mills,TRUE
 2026-12-06,Grafton Family Eye Care,TRUE
-2026-12-06,Hebron,FALSE
 2026-12-06,Irving,TRUE
 2026-12-06,Lake Mills,TRUE
 2026-12-06,Lancaster,TRUE
@@ -9392,6 +9391,7 @@ date,location,completed
 2026-12-06,McConnelsville,TRUE
 2026-12-06,Mitchell,TRUE
 2026-12-06,Naperville,TRUE
+2026-12-06,New Holstein Family Eye Care,FALSE
 2026-12-06,New Holstein Family Eye Care (Churned),FALSE
 2026-12-06,Omaha,TRUE
 2026-12-06,Orange City,TRUE
@@ -9441,7 +9441,6 @@ date,location,completed
 2026-12-07,Geneva,TRUE
 2026-12-07,Glen Mills,TRUE
 2026-12-07,Grafton Family Eye Care,TRUE
-2026-12-07,Hebron,FALSE
 2026-12-07,Irving,TRUE
 2026-12-07,Lake Mills,TRUE
 2026-12-07,Lancaster,TRUE
@@ -9452,6 +9451,7 @@ date,location,completed
 2026-12-07,McConnelsville,TRUE
 2026-12-07,Mitchell,TRUE
 2026-12-07,Naperville,TRUE
+2026-12-07,New Holstein Family Eye Care,FALSE
 2026-12-07,New Holstein Family Eye Care (Churned),FALSE
 2026-12-07,Omaha,TRUE
 2026-12-07,Orange City,TRUE
@@ -9501,7 +9501,6 @@ date,location,completed
 2026-12-08,Geneva,TRUE
 2026-12-08,Glen Mills,TRUE
 2026-12-08,Grafton Family Eye Care,TRUE
-2026-12-08,Hebron,FALSE
 2026-12-08,Irving,TRUE
 2026-12-08,Lake Mills,TRUE
 2026-12-08,Lancaster,TRUE
@@ -9512,6 +9511,7 @@ date,location,completed
 2026-12-08,McConnelsville,TRUE
 2026-12-08,Mitchell,TRUE
 2026-12-08,Naperville,TRUE
+2026-12-08,New Holstein Family Eye Care,FALSE
 2026-12-08,New Holstein Family Eye Care (Churned),FALSE
 2026-12-08,Omaha,TRUE
 2026-12-08,Orange City,TRUE
@@ -9561,7 +9561,6 @@ date,location,completed
 2026-12-09,Geneva,TRUE
 2026-12-09,Glen Mills,TRUE
 2026-12-09,Grafton Family Eye Care,TRUE
-2026-12-09,Hebron,FALSE
 2026-12-09,Irving,TRUE
 2026-12-09,Lake Mills,TRUE
 2026-12-09,Lancaster,TRUE
@@ -9572,6 +9571,7 @@ date,location,completed
 2026-12-09,McConnelsville,TRUE
 2026-12-09,Mitchell,TRUE
 2026-12-09,Naperville,TRUE
+2026-12-09,New Holstein Family Eye Care,FALSE
 2026-12-09,New Holstein Family Eye Care (Churned),FALSE
 2026-12-09,Omaha,TRUE
 2026-12-09,Orange City,TRUE
@@ -9621,7 +9621,6 @@ date,location,completed
 2026-12-10,Geneva,TRUE
 2026-12-10,Glen Mills,TRUE
 2026-12-10,Grafton Family Eye Care,TRUE
-2026-12-10,Hebron,FALSE
 2026-12-10,Irving,TRUE
 2026-12-10,Lake Mills,FALSE
 2026-12-10,Lancaster,TRUE
@@ -9632,6 +9631,7 @@ date,location,completed
 2026-12-10,McConnelsville,TRUE
 2026-12-10,Mitchell,TRUE
 2026-12-10,Naperville,TRUE
+2026-12-10,New Holstein Family Eye Care,FALSE
 2026-12-10,New Holstein Family Eye Care (Churned),FALSE
 2026-12-10,Omaha,TRUE
 2026-12-10,Orange City,TRUE
@@ -9681,7 +9681,6 @@ date,location,completed
 2026-12-11,Geneva,TRUE
 2026-12-11,Glen Mills,TRUE
 2026-12-11,Grafton Family Eye Care,TRUE
-2026-12-11,Hebron,FALSE
 2026-12-11,Irving,TRUE
 2026-12-11,Lake Mills,TRUE
 2026-12-11,Lancaster,TRUE
@@ -9692,6 +9691,7 @@ date,location,completed
 2026-12-11,McConnelsville,TRUE
 2026-12-11,Mitchell,TRUE
 2026-12-11,Naperville,TRUE
+2026-12-11,New Holstein Family Eye Care,FALSE
 2026-12-11,New Holstein Family Eye Care (Churned),FALSE
 2026-12-11,Omaha,TRUE
 2026-12-11,Orange City,TRUE
@@ -9741,7 +9741,6 @@ date,location,completed
 2026-12-12,Geneva,TRUE
 2026-12-12,Glen Mills,TRUE
 2026-12-12,Grafton Family Eye Care,TRUE
-2026-12-12,Hebron,FALSE
 2026-12-12,Irving,TRUE
 2026-12-12,Lake Mills,TRUE
 2026-12-12,Lancaster,TRUE
@@ -9752,6 +9751,7 @@ date,location,completed
 2026-12-12,McConnelsville,TRUE
 2026-12-12,Mitchell,TRUE
 2026-12-12,Naperville,TRUE
+2026-12-12,New Holstein Family Eye Care,FALSE
 2026-12-12,New Holstein Family Eye Care (Churned),FALSE
 2026-12-12,Omaha,TRUE
 2026-12-12,Orange City,TRUE
@@ -9801,7 +9801,6 @@ date,location,completed
 2026-12-13,Geneva,TRUE
 2026-12-13,Glen Mills,TRUE
 2026-12-13,Grafton Family Eye Care,TRUE
-2026-12-13,Hebron,FALSE
 2026-12-13,Irving,TRUE
 2026-12-13,Lake Mills,TRUE
 2026-12-13,Lancaster,TRUE
@@ -9812,6 +9811,7 @@ date,location,completed
 2026-12-13,McConnelsville,TRUE
 2026-12-13,Mitchell,TRUE
 2026-12-13,Naperville,TRUE
+2026-12-13,New Holstein Family Eye Care,FALSE
 2026-12-13,New Holstein Family Eye Care (Churned),FALSE
 2026-12-13,Omaha,TRUE
 2026-12-13,Orange City,TRUE
@@ -9861,7 +9861,6 @@ date,location,completed
 2026-12-14,Geneva,TRUE
 2026-12-14,Glen Mills,TRUE
 2026-12-14,Grafton Family Eye Care,TRUE
-2026-12-14,Hebron,FALSE
 2026-12-14,Irving,TRUE
 2026-12-14,Lake Mills,TRUE
 2026-12-14,Lancaster,TRUE
@@ -9872,6 +9871,7 @@ date,location,completed
 2026-12-14,McConnelsville,TRUE
 2026-12-14,Mitchell,TRUE
 2026-12-14,Naperville,TRUE
+2026-12-14,New Holstein Family Eye Care,FALSE
 2026-12-14,New Holstein Family Eye Care (Churned),FALSE
 2026-12-14,Omaha,TRUE
 2026-12-14,Orange City,TRUE
@@ -9921,7 +9921,6 @@ date,location,completed
 2026-12-15,Geneva,TRUE
 2026-12-15,Glen Mills,TRUE
 2026-12-15,Grafton Family Eye Care,TRUE
-2026-12-15,Hebron,FALSE
 2026-12-15,Irving,TRUE
 2026-12-15,Lake Mills,TRUE
 2026-12-15,Lancaster,TRUE
@@ -9932,6 +9931,7 @@ date,location,completed
 2026-12-15,McConnelsville,TRUE
 2026-12-15,Mitchell,TRUE
 2026-12-15,Naperville,TRUE
+2026-12-15,New Holstein Family Eye Care,FALSE
 2026-12-15,New Holstein Family Eye Care (Churned),FALSE
 2026-12-15,Omaha,TRUE
 2026-12-15,Orange City,TRUE
@@ -9981,7 +9981,6 @@ date,location,completed
 2026-12-16,Geneva,TRUE
 2026-12-16,Glen Mills,TRUE
 2026-12-16,Grafton Family Eye Care,TRUE
-2026-12-16,Hebron,FALSE
 2026-12-16,Irving,TRUE
 2026-12-16,Lake Mills,FALSE
 2026-12-16,Lancaster,TRUE
@@ -9992,6 +9991,7 @@ date,location,completed
 2026-12-16,McConnelsville,TRUE
 2026-12-16,Mitchell,TRUE
 2026-12-16,Naperville,TRUE
+2026-12-16,New Holstein Family Eye Care,FALSE
 2026-12-16,New Holstein Family Eye Care (Churned),FALSE
 2026-12-16,Omaha,TRUE
 2026-12-16,Orange City,TRUE
@@ -10041,7 +10041,6 @@ date,location,completed
 2026-12-17,Geneva,TRUE
 2026-12-17,Glen Mills,TRUE
 2026-12-17,Grafton Family Eye Care,FALSE
-2026-12-17,Hebron,FALSE
 2026-12-17,Irving,FALSE
 2026-12-17,Lake Mills,TRUE
 2026-12-17,Lancaster,TRUE
@@ -10052,6 +10051,7 @@ date,location,completed
 2026-12-17,McConnelsville,TRUE
 2026-12-17,Mitchell,TRUE
 2026-12-17,Naperville,TRUE
+2026-12-17,New Holstein Family Eye Care,FALSE
 2026-12-17,New Holstein Family Eye Care (Churned),FALSE
 2026-12-17,Omaha,TRUE
 2026-12-17,Orange City,TRUE
@@ -10079,3 +10079,63 @@ date,location,completed
 2026-12-17,Waupun,TRUE
 2026-12-17,Wheaton,TRUE
 2026-12-17,Woodridge,TRUE
+2026-12-18,13th St,TRUE
+2026-12-18,Asheville,TRUE
+2026-12-18,Boston,TRUE
+2026-12-18,CLEAR eye doctors,TRUE
+2026-12-18,Chilton Family Eye Care,TRUE
+2026-12-18,Citrus Heights,TRUE
+2026-12-18,Colchester,FALSE
+2026-12-18,Colchester (Package changed),FALSE
+2026-12-18,Dallas,TRUE
+2026-12-18,Downtown,TRUE
+2026-12-18,East Northport,TRUE
+2026-12-18,Essex,FALSE
+2026-12-18,Eye Care Associates Jefferson,TRUE
+2026-12-18,Eye Care Associates Panora,TRUE
+2026-12-18,Eye Care Associates Perry,TRUE
+2026-12-18,Eye Care Associates Stuart,TRUE
+2026-12-18,Eyecare of Great Bend,TRUE
+2026-12-18,Eyes on Eastern,TRUE
+2026-12-18,Fort Collins,TRUE
+2026-12-18,Geneva,TRUE
+2026-12-18,Glen Mills,TRUE
+2026-12-18,Grafton Family Eye Care,FALSE
+2026-12-18,Irving,TRUE
+2026-12-18,Lake Mills,TRUE
+2026-12-18,Lancaster,TRUE
+2026-12-18,Larned Eye Health,TRUE
+2026-12-18,Longmont,TRUE
+2026-12-18,Madison,TRUE
+2026-12-18,Maple Grove,TRUE
+2026-12-18,McConnelsville,TRUE
+2026-12-18,Mitchell,TRUE
+2026-12-18,Naperville,TRUE
+2026-12-18,New Holstein Family Eye Care,TRUE
+2026-12-18,New Holstein Family Eye Care (Churned),FALSE
+2026-12-18,Omaha,TRUE
+2026-12-18,Orange City,TRUE
+2026-12-18,Orrville,TRUE
+2026-12-18,Park Hills,TRUE
+2026-12-18,Princeton,TRUE
+2026-12-18,Prosper,TRUE
+2026-12-18,Sheboygan Family Eye Care,TRUE
+2026-12-18,Tooele,TRUE
+2026-12-18,Tulsa,TRUE
+2026-12-18,Vision Source Atwood,FALSE
+2026-12-18,Vision Source Burlington,FALSE
+2026-12-18,Vision Source Colby,FALSE
+2026-12-18,Vision Source Eye Center of the Triad Greensboro (Churned),FALSE
+2026-12-18,Vision Source Eye Center of the Triad Oak Ridge (Churned),FALSE
+2026-12-18,Vision Source Goodland,FALSE
+2026-12-18,Vision Source Junction City,TRUE
+2026-12-18,Vision Source Manhattan (Churned),FALSE
+2026-12-18,Vision Source Oakley,FALSE
+2026-12-18,Vision Source St Francis,FALSE
+2026-12-18,Vision Source Wamego,TRUE
+2026-12-18,Vision Source Wray,FALSE
+2026-12-18,Vision Source Yuma,FALSE
+2026-12-18,WVEA,TRUE
+2026-12-18,Waupun,TRUE
+2026-12-18,Wheaton,TRUE
+2026-12-18,Woodridge,TRUE
